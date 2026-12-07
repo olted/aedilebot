@@ -110,10 +110,7 @@ def get_bunker_spec(string):
     tier_words = {
         "t1": 1,
         "t2": 2,
-        "t3": 3,
-        "tier 1": 1,
-        "tier 2": 2,
-        "tier 3": 3,
+        "t3": 3,  # "tier 3" / "tier3" are turned into "t3" below, before splitting into words
         "concrete": 3,
     }
     mod_words = {
@@ -168,6 +165,8 @@ def get_bunker_spec(string):
         "green": "green",
     }
     string = string.lower()
+    # "tier 3" / "tier3" -> "t3", so the tier is one word and its digit isn't read as a mod count
+    string = re.sub(r"\btier\s*([123])\b", r" t\1 ", string)
     # two-word radar names -> one token, keeping any count in front ("2 small radars" -> "2 radarsmall")
     string = re.sub(r"\bradars?\s*\(\s*(small|large)\s*\)", r" radar\1 ", string)
     string = re.sub(r"\bsmall\s+radars?\b|\bradars?\s+(?:garis?|garrisons?)\b", " radarsmall ", string)
