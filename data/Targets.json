@@ -2955,7 +2955,7 @@
     "DAE 5b \"Zeal\" (Unemplaced)": {
         "Name": "DAE 5b \"Zeal\" (Unemplaced)",
         "Additional Names": "colonial flak;Zeal;",
-        "Dev Name": "EmplacedAircraftC",
+        "Dev Name": "EmplacedAAC",
         "Cost": "175",
         "Health": "1250",
         "Mitigation Type": "Tier1Structure",
@@ -2965,7 +2965,7 @@
     "DAE 5b \"Zeal\" (Emplaced)": {
         "Name": "DAE 5b \"Zeal\" (Emplaced)",
         "Additional Names": "colonial flak Emplaced;Zeal emplaced",
-        "Dev Name": "EmplacedAircraftC",
+        "Dev Name": "EmplacedAAC",
         "Cost": "175",
         "Health": "1250",
         "Mitigation Type": "Tier1Structure",
@@ -3023,7 +3023,7 @@
     "Leary AA-70 Bolas (Unemplaced)": {
         "Name": "Leary AA-70 Bolas (Unemplaced)",
         "Additional Names": "warden flak;leary bolas;Bolas;",
-        "Dev Name": "EmplacedAircraftW",
+        "Dev Name": "EmplacedAAW",
         "Cost": "175",
         "Health": "1250",
         "Mitigation Type": "Tier1Structure",
@@ -3035,7 +3035,7 @@
     "Leary AA-70 Bolas (Emplaced)": {
         "Name": "Leary AA-70 Bolas (Emplaced)",
         "Additional Names": "warden flak Emplaced;leary bolas;Bolas Emplaced;",
-        "Dev Name": "EmplacedAircraftW",
+        "Dev Name": "EmplacedAAW",
         "Cost": "175",
         "Health": "1250",
         "Mitigation Type": "Tier1Structure",
@@ -8140,5 +8140,24 @@
         "Disable Level": "0.8",
         "Repair Cost": "75",
         "ObjectType": "Aircraft_Parts"
+    },
+    "Tümmler by VAC (Liquid Ship)": {
+        "Name": "Tümmler by VAC",
+        "Additional Names": "Fuelhead; tummler",
+        "Dev Name": "LargeShipLiquidShip",
+        "Cost": "150",
+        "Health": "55000",
+        "Armour Health": "55000",
+        "Min Base Penetration Chance": "0.1",
+        "Max Base Penetration Chance": "0.5",
+        "Mitigation Type": "Tier1LargeShip",
+        "Disable Level": "0.5",
+        "Repair Cost": "500",
+        "Slots": "15",
+        "Tracks Disable Chance": "0",
+        "Engine Disable Chance": "0",
+        "Main Gun Disable Chance": "0",
+        "Secondary Gun Disable Chance": "0",
+        "ObjectType": "Vehicles"
     }
 }

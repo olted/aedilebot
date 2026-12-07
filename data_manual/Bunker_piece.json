@@ -111,7 +111,14 @@
             "FortGarrisonStation"
         ]
     },
-    "radar": {
+    "radar(small)": {
+        "sources": [
+            "FortRadarT1",
+            "FortRadarT2",
+            "FortRadarT3"
+        ]
+    },
+    "radar(large)": {
         "sources": [
             null,
             null,

@@ -399,7 +399,7 @@
         "Name": "E681-B Hullbreaker Mine",
         "Dev Name": "SurfaceWaterMine",
         "ObjectType": "Weapons",
-        "Additional Names": "surface mine;small sea mine;small water mine;Hullbreaker;Emissary;Daedalus"
+        "Additional Names": "surface mine;small sea mine;small water mine;Hullbreaker"
     },
     "Moray Torpedo": {
         "Name": "Moray Torpedo",
@@ -424,7 +424,7 @@
         "Name": "Quillback Torpedo",
         "Dev Name": "MiniTorpedoAmmo",
         "ObjectType": "Weapons",
-        "Additional Names": "minitorpedo;mini torpedo;quillback;small torpedo;minitorp;mini torp;Perdix"
+        "Additional Names": "minitorpedo;mini torpedo;quillback;small torpedo;minitorp;mini torp"
     },
     "Incendiary Mortar Shell": {
         "Name": "Incendiary Mortar Shell",
@@ -722,5 +722,19 @@
         "Additional Names": "coastal ai;coastal gun",
         "_source_structure": "CoastalGun",
         "_source_field": "Weapon Damage"
+    },
+    "Aircraft Quillback Torpedo (-34% LV)": {
+        "Name": "Aircraft Quillback Torpedo (-34% LV)",
+        "Dev Name": "MiniTorpedoAmmo",
+        "Mount Dev Name": "AircraftScout2CBomber",
+        "ObjectType": "Weapons",
+        "Additional Names": "Perdix;perdix torpedo;herald torpedo;aircraft quillback;plane quillback;aircraft torpedo quillback"
+    },
+    "Aircraft Hullbreaker Mine (-34% LV)": {
+        "Name": "Aircraft Hullbreaker Mine (-34% LV)",
+        "Dev Name": "SurfaceWaterMine",
+        "Mount Dev Name": "AircraftScoutCBomber",
+        "ObjectType": "Weapons",
+        "Additional Names": "Emissary;emissary mine;daedalus mine;aircraft hullbreaker;plane hullbreaker;aircraft sea mine"
     }
 }

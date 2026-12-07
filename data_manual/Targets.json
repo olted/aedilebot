@@ -981,7 +981,7 @@
     "DAE 5b \"Zeal\" (Unemplaced)": {
         "ObjectType": "Emplacements",
         "_emplaced": false,
-        "Dev Name": "EmplacedAircraftC",
+        "Dev Name": "EmplacedAAC",
         "Name": "DAE 5b \"Zeal\" (Unemplaced)",
         "Additional Names": "colonial flak;Zeal;",
         "Mitigation Type": "Tier1Structure"
@@ -989,7 +989,7 @@
     "DAE 5b \"Zeal\" (Emplaced)": {
         "ObjectType": "Emplacements",
         "_emplaced": true,
-        "Dev Name": "EmplacedAircraftC",
+        "Dev Name": "EmplacedAAC",
         "Name": "DAE 5b \"Zeal\" (Emplaced)",
         "Additional Names": "colonial flak Emplaced;Zeal emplaced",
         "Mitigation Type": "Tier1Structure"
@@ -1037,7 +1037,7 @@
     "Leary AA-70 Bolas (Unemplaced)": {
         "ObjectType": "Emplacements",
         "_emplaced": false,
-        "Dev Name": "EmplacedAircraftW",
+        "Dev Name": "EmplacedAAW",
         "Name": "Leary AA-70 Bolas (Unemplaced)",
         "Additional Names": "warden flak;leary bolas;Bolas;",
         "Mitigation Type": "Tier1Structure",
@@ -1047,7 +1047,7 @@
     "Leary AA-70 Bolas (Emplaced)": {
         "ObjectType": "Emplacements",
         "_emplaced": true,
-        "Dev Name": "EmplacedAircraftW",
+        "Dev Name": "EmplacedAAW",
         "Name": "Leary AA-70 Bolas (Emplaced)",
         "Additional Names": "warden flak Emplaced;leary bolas;Bolas Emplaced;",
         "Mitigation Type": "Tier1Structure",
@@ -3708,5 +3708,10 @@
     "Tulka I1.9 White Raven Wing": {
         "ObjectType": "Aircraft_Parts",
         "Dev Name": "AircraftWaterWWing"
+    },
+    "Tümmler by VAC (Liquid Ship)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipLiquidShip",
+        "Additional Names": "Fuelhead; tummler"
     }
 }
