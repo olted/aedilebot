@@ -251,6 +251,7 @@ damages = load_json_to_dict(os.path.join("data", "Damage.json"))
 weapons = load_json_to_dict(os.path.join("data", "Weapons.json"))
 all = weapons | targets
 bunker_stats = load_json_to_dict(os.path.join("data", "Bunker_piece.json"))
+version_info = load_json_to_dict(os.path.join("data", "version.json"))
 
 
 targets_dictionary = get_all_names(targets)
