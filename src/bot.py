@@ -2,7 +2,6 @@ import asyncio
 import discord
 from discord.ext import commands
 from discord import app_commands
-import main
 import dotenv
 import os
 from dotenv import load_dotenv
@@ -15,6 +14,15 @@ import traceback
 import datetime
 import utils
 import string
+from errors import (
+    EntityNotFoundError,
+    InvalidTypeError,
+    TargetNotFoundError,
+    TargetOfTypeNotFoundError,
+    WeaponNotFoundError,
+    LocationNotFoundError,
+    BunkerSpecParseError,
+)
 
 load_dotenv()
 DEPLOYMENT_TOKEN = os.getenv("DEPLOYMENT_TOKEN")
@@ -24,72 +32,16 @@ MESSAGE_CONTENT_INTENT = os.getenv("MESSAGE_CONTENT_INTENT")
 HTTPS_PROXY = os.getenv("https_proxy")
 
 
-class EntityNotFoundError(Exception):
-    def __init__(
-        self,
-        name,
-        message="The requested entity was not found. Please try again.",
-    ):
-        self.name = name
-        self.message = message
-        super().__init__(self.message)
-
-    def show_message(self):
-        return self.message
+async def message_handler(message_, user_message):
+    response = handle_response(user_message)
+    if response:
+        await message_.reply(response, mention_author=False)
 
 
-class InvalidTypeError(EntityNotFoundError):
-    def __init__(
-        self,
-        name,
-        message="The entity was invalid for this operation. Please try again.",
-    ):
-        super().__init__(name, message)
-
-
-class TargetNotFoundError(EntityNotFoundError):
-    def __init__(
-        self,
-        name,
-        message=f"The detected target is not found in my data set. Please try again.",
-    ):
-        super().__init__(name, message)
-
-
-class TargetOfTypeNotFoundError(EntityNotFoundError):
-    def __init__(
-        self,
-        name,
-        message=f"The detected target for this operation is not found in my data set. Please try again.",
-    ):
-        super().__init__(name, message)
-
-
-class WeaponNotFoundError(EntityNotFoundError):
-    def __init__(
-        self,
-        name,
-        message=f"The detected weapon is not found in my data set. Please try again.",
-    ):
-        super().__init__(name, message)
-
-
-class LocationNotFoundError(EntityNotFoundError):
-    def __init__(
-        self,
-        name,
-        message="I could not process a request because the town/relic was not found. Please try again.",
-    ):
-        super().__init__(name, message)
-
-
-class BunkerSpecParseError(TargetNotFoundError):
-    def __init__(
-        self,
-        name,
-        message="Invalid bunker specification, please try again with this example format: \n`how many <weapon> to kill size <number> tier <1/2/3> bunker with <numer> <modification> ...`\nEx: `How many tremola to kill a size 15 t3 bunker with 2 mg 3 atg 3 howi 1 ramp`",
-    ):
-        super().__init__(name, message)
+def list_guilds(client):
+    print("Current discords: ")
+    for guild in client.guilds:
+        print(guild, end=" \n")
 
 
 def _statsheet_autocomplete_matches(current):
@@ -144,7 +96,7 @@ def run_discord_bot():
     intents = discord.Intents.default()
     if MESSAGE_CONTENT_INTENT and MESSAGE_CONTENT_INTENT.lower() == "true":
         intents.message_content = True
-    client = main.commands.Bot(
+    client = commands.Bot(
         command_prefix=commands.when_mentioned, intents=intents, proxy=HTTPS_PROXY
     )
 
@@ -156,7 +108,7 @@ def run_discord_bot():
             print(f"Synced {len(synced)} commands:")
             for cmd in synced:
                 print(f"  - {cmd.name}")
-            main.list_guilds(client)
+            list_guilds(client)
         except Exception as e:
             print(f"Sync error: {e}")
 
@@ -166,11 +118,14 @@ def run_discord_bot():
             title="__**Help and Commands**__",
             description="Welcome to the help section. Here you will be provided with a description of how the bot works and its commands.\n",
             color=0x992D22,
-            timestamp=datetime.datetime.utcnow(),
+            timestamp=datetime.datetime.now(datetime.timezone.utc),
         )
         embed.add_field(
             name="Version",
-            value="0.8.66 (Up to date with foxhole U66)",
+            value=(
+                f"{parse.version_info['bot']} "
+                f"(Up to date with foxhole {parse.version_info['game']})"
+            ),
             inline=False,
         )
         embed.set_thumbnail(
@@ -312,7 +267,19 @@ def run_discord_bot():
     @client.tree.command(name="statsheet")
     async def statsheet(interaction: discord.Interaction, entity: str):
         await interaction.response.defer(thinking=True)
-        data = await asyncio.to_thread(calculator.statsheet_handler, entity)
+        try:
+            data = await asyncio.to_thread(calculator.statsheet_handler, entity)
+        except EntityNotFoundError as e:
+            await interaction.edit_original_response(content=e.show_message())
+            return
+        except Exception:
+            traceback.print_exc()
+            log_error(Exception.__name__, f"statsheet query: entity = {entity}")
+            await interaction.edit_original_response(
+                content="Inner error happened during processing of your request. "
+                "Please, contact bot's devs about this."
+            )
+            return
         embed = discord.Embed(title=data[1], color=0x992D22)
         embed.set_thumbnail(
             url="https://media.discordapp.net/attachments/884587111624368158/1077553561010982922/g839.png?width=570&height=498"
@@ -325,8 +292,8 @@ def run_discord_bot():
         elif data[0] == "Structures":
             embed.add_field(name="Raw Health", value=data[2], inline=True)
             embed.add_field(name="Mitigation Type", value=data[3], inline=True)
-            embed.add_field(name="Repair Cost", value=data[5], inline=True)
-            # embed.add_field(name="Decay Start", value=data[4], inline=True)
+            embed.add_field(name="Repair Cost", value=data[4], inline=True)
+            # embed.add_field(name="Decay Start", value=data[5], inline=True)
             # embed.add_field(name="Time to Decay", value=data[6], inline=True)
         elif data[0] in ["Vehicles", "Tripods", "Emplacements","Aircraft_Parts"]:
             embed.add_field(name="Raw Health", value=data[2], inline=True)
@@ -477,7 +444,7 @@ def run_discord_bot():
         if message.author == client.user:
             return
         user_message = str(message.content)
-        await main.message_handler(message, user_message)
+        await message_handler(message, user_message)
 
     client.run(DEV_SERVER_TOKEN)
 
@@ -531,7 +498,7 @@ def handle_response_inner(
 def log_error(error_class, log_str):
     timestamp = datetime.datetime.now().isoformat()
     log_entry = f"[{timestamp}] {error_class}: {log_str}\n"
-    with open("error_log.txt", "a") as file:
+    with open("error_log.txt", "a", encoding="utf-8") as file:
         file.write(log_entry)
 
 

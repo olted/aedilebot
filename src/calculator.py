@@ -2,8 +2,7 @@ import math
 import parse
 import utils
 import fuzzy as fuzz
-import main
-import bot
+import errors
 
 
 def calculate_hits_to_reach_health(health, damage):
@@ -182,9 +181,14 @@ class DamageCalculator:
         return total
 
     def get_disable_health(self):
-        if "Disable Level" in self.target:
+        try:
             return self.health * (1.005 - float(self.target["Disable Level"]))
-        raise bot.InvalidTypeError
+        except (KeyError, TypeError, ValueError):
+            # missing or blank "Disable Level" in the data
+            raise errors.InvalidTypeError(
+                self.target_name,
+                f"no disable threshold found for {self.target_name} during disable calculation. Please contact the developers."
+            ) from None
 
     # returns rounded up hits to kill or a range of hits to kill for any non-kinetic damage
     # this is due to foxhole having inconsistency for impact fuse (non-hitscan) weapons, which can lower damage done as low as around 95%
@@ -220,12 +224,12 @@ class DamageCalculator:
         elif self.target_type == "Tripods" or self.target_type == "Structures":
             hits_to_kill = self.general_damage_calculator()
         else:
-            raise bot.InvalidTypeError(self.target_name,
+            raise errors.InvalidTypeError(self.target_name,
                                        "There was an unexpected error trying to find the entity. Please contact the "
                                        "developers.")
         
         if self.location_name:
-            name = f"{main.clean_capitalize(self.location_name)} ({self.target_name})"
+            name = f"{utils.clean_capitalize(self.location_name)} ({self.target_name})"
         else:
             name = self.target_name
 
@@ -256,12 +260,12 @@ class DamageCalculator:
         elif self.target_type == "Tripods" or self.target_type == "Structures":
             hits_to_kill = self.general_damage_calculator()
         else:
-            raise bot.InvalidTypeError(self.target_name,
+            raise errors.InvalidTypeError(self.target_name,
                                        "There was an unexpected error trying to find the entity. Please contact the "
                                        "developers.")
 
         if self.location_name:
-            name = f"{main.clean_capitalize(self.location_name)} ({self.target_name})"
+            name = f"{utils.clean_capitalize(self.location_name)} ({self.target_name})"
         else:
             name = self.target_name
 
@@ -272,7 +276,7 @@ class DamageCalculator:
 
     def get_disable_calculation(self):
         if self.target_type != "Vehicles" and self.target_type != "Aircraft_Parts":
-            raise bot.InvalidTypeError(self.target_name)
+            raise errors.InvalidTypeError(self.target_name)
         final_damage = self.calculate_damage()
         min_hits_to_disable = calculate_hits_to_reach_health(self.get_disable_health(), final_damage)
         # consider low roll possibility
@@ -368,7 +372,7 @@ def general_bunker_kill_handler(weapon_fuzzy_name, target_fuzzy_name):
     target_name = "meta"
     args["bunker_spec"] = parse.get_bunker_spec(target_fuzzy_name)
     if args["bunker_spec"] == None:
-        raise bot.BunkerSpecParseError(target_fuzzy_name)
+        raise errors.BunkerSpecParseError(target_fuzzy_name)
 
     return DamageCalculator(weapon_name, target_name, args).get_kill_calculation()
 
@@ -385,70 +389,62 @@ def command_bunker_kill_handler(weapon_fuzzy_name, bunker_spec):
     return DamageCalculator(weapon_name, target_name, args).get_kill_calculation()
 
 
-def statsheet_handler(entity_name):
+def _percent(entity, key):
+    """A 0-1 chance field as a whole-number percent, or "" if it is missing or blank."""
     try:
-        entity = fuzz.fuzzy_match_any(entity_name)
-        canonical_name = entity["max_value"]
-    
-        if entity["type"] == "Weapons":
-            entity = parse.weapons[canonical_name]
-            name = entity["Name"]
-            damage = entity["Damage"]
-            damage_type = entity["DamageType"]
-            entity_type = entity["ObjectType"]
-            return entity_type,name,damage,damage_type
-        else:
-            entity = parse.targets[canonical_name]
-            if entity["ObjectType"] == "Structures":
-                name = entity["Name"]
-                raw_hp = entity["Health"]
-                mitigation = entity["Mitigation Type"]
-                repair_cost = entity["RepairCost"]
-                decay_start = entity["DecayStartHours"]
-                decay_duration = entity["DecayDurationHours"]
-                entity_type = entity["ObjectType"]
-                return entity_type,name,raw_hp,mitigation,repair_cost,decay_start,decay_duration
-            elif entity["ObjectType"] == "Vehicles" or entity["ObjectType"] == "Aircraft_Parts" or entity["ObjectType"] == "Emplacements" or entity[
-                    "ObjectType"] == "Tripods":
-                    entity_type = entity["ObjectType"]
-                    name = entity["Name"]
-                    raw_hp = entity["Health"]
-                    mitigation = entity["Mitigation Type"]
-                    try:
-                        min_pen = int(float(entity["Min Base Penetration Chance"]) * 100)
-                    except:
-                        min_pen = ""
-                    try:
-                        max_pen = int(float(entity["Max Base Penetration Chance"]) * 100)  # note to self: make decimals into fractions, make timer into hours
-                    except:
-                        max_pen = ""
-                    armour_hp = entity["Armour Health"]
-                    reload = entity["Reload time (pre-reload+reload) (magazine size) (artillery spread?)"]
-                    try:
-                        main = entity["Main Weapon (damage bonus)(max range, reach)(artillery range)"]
-                    except:
-                        main = ""
-                    try:
-                        main_disable = int(float(entity["Main Gun Disable Chance"]) * 100)
-                    except:
-                        main_disable = ""
-                    try:
-                        track_disable = int(float(entity["Tracks Disable Chance"]) * 100)
-                    except:
-                        track_disable = ""
-                    return entity_type,name,raw_hp,mitigation,min_pen,max_pen,armour_hp,reload,main,main_disable,track_disable
-            elif entity["ObjectType"] == "Multitier_structures":
-                entity_type = entity["ObjectType"]
-                name = entity["Name"]
-                raw_hp = entity["Health"]
-                bmat_cost = entity["Bmat cost"]
-                repair_cost = entity["RepairCost"]
-                return entity_type,name,raw_hp,bmat_cost,repair_cost
-                
-                    
-        return "I could not process a request because the entity is not a valid weapon, structure or vehicle."
-    except:
-        return bot.EntityNotFoundError(entity_name)
+        return int(float(entity[key]) * 100)
+    except (KeyError, TypeError, ValueError):
+        return ""
+
+
+def statsheet_handler(entity_name):
+    """Return the stats for /statsheet as a tuple whose layout depends on the entity type.
+
+    Raises errors.EntityNotFoundError if the name matches nothing that can be shown.
+    """
+    match = fuzz.fuzzy_match_any(entity_name)  # raises EntityNotFoundError itself on no match
+    canonical_name = match["max_value"]
+
+    if match["type"] == "Weapons":
+        weapon = parse.weapons[canonical_name]
+        return weapon["ObjectType"], weapon["Name"], weapon["Damage"], weapon["DamageType"]
+
+    entity = parse.targets[canonical_name]
+    kind = entity["ObjectType"]
+
+    if kind == "Structures":
+        # 0 type, 1 name, 2 health, 3 mitigation, 4 repair cost, 5 decay start, 6 decay duration
+        return (
+            kind,
+            entity["Name"],
+            entity["Health"],
+            entity["Mitigation Type"],
+            entity.get("RepairCost", ""),
+            entity.get("DecayStartHours", ""),
+            entity.get("DecayDurationHours", ""),
+        )
+
+    if kind in ("Vehicles", "Aircraft_Parts", "Emplacements", "Tripods"):
+        # 0 type, 1 name, 2 health, 3 mitigation, 4 min pen %, 5 max pen %, 6 armour health,
+        # 7 reload, 8 main weapon, 9 turret disable %, 10 tracks disable %
+        return (
+            kind,
+            entity["Name"],
+            entity["Health"],
+            entity["Mitigation Type"],
+            _percent(entity, "Min Base Penetration Chance"),
+            _percent(entity, "Max Base Penetration Chance"),
+            entity.get("Armour Health") or "0",
+            entity.get("Reload time (pre-reload+reload) (magazine size) (artillery spread?)", ""),
+            entity.get("Main Weapon (damage bonus)(max range, reach)(artillery range)", ""),
+            _percent(entity, "Main Gun Disable Chance"),
+            _percent(entity, "Tracks Disable Chance"),
+        )
+
+    if kind == "Multitier_structures":
+        return kind, entity["Name"], entity["Health"], entity["Bmat cost"], entity.get("RepairCost", "")
+
+    raise errors.EntityNotFoundError(entity_name)
 
 # whimsy
 def easter_egg_check(weapon_fuzzy_name, target_fuzzy_name):

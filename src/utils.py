@@ -63,3 +63,7 @@ def normalize_alias(text: str) -> str:
 def singularize(word: str) -> str:
     result = inflector.singular_noun(word)
     return result if result else word
+
+def clean_capitalize(text):
+    """Capitalize each word and collapse whitespace; return the input unchanged if it has no words."""
+    return " ".join(word.capitalize() for word in text.split()) or text
