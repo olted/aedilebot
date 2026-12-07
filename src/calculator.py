@@ -362,6 +362,25 @@ def general_dehusk_handler(weapon_fuzzy_name, target_fuzzy_name):
 
     return DamageCalculator(weapon_name, target_name, args).get_kill_calculation()
 
+def check_bunker_spec_tiers(bunker_spec):
+    """Raise BunkerSpecParseError if a piece is used at a tier it doesn't exist at (health 0 there)."""
+    tier = bunker_spec["tier"]
+    missing = [mod for mod, count in bunker_spec.items()
+               if count and mod in parse.bunker_stats
+               and float(parse.bunker_stats[mod]["health"][tier - 1]) == 0]
+    if missing:
+        lines = []
+        for mod in missing:
+            tiers = [f"T{i + 1}" for i, h in enumerate(parse.bunker_stats[mod]["health"]) if float(h) != 0]
+            lines.append(f"`{mod}` only exists at {'/'.join(tiers)}")
+        raise errors.BunkerSpecParseError(
+            str(bunker_spec),
+            message=f"Invalid bunker specification for a tier {tier} bunker: " + "; ".join(lines) + "."
+                    + (" (Plain \"radar\" means the large radar; say \"small radar\" for the radar garrison.)"
+                       if "radar(large)" in missing else ""),
+        )
+
+
 def general_bunker_kill_handler(weapon_fuzzy_name, target_fuzzy_name):
     args = {}
     if weapon_fuzzy_name in parse.weapons_dictionary:
@@ -373,6 +392,7 @@ def general_bunker_kill_handler(weapon_fuzzy_name, target_fuzzy_name):
     args["bunker_spec"] = parse.get_bunker_spec(target_fuzzy_name)
     if args["bunker_spec"] == None:
         raise errors.BunkerSpecParseError(target_fuzzy_name)
+    check_bunker_spec_tiers(args["bunker_spec"])
 
     return DamageCalculator(weapon_name, target_name, args).get_kill_calculation()
 
@@ -385,6 +405,7 @@ def command_bunker_kill_handler(weapon_fuzzy_name, bunker_spec):
     
     target_name = "meta"
     args["bunker_spec"] = bunker_spec
+    check_bunker_spec_tiers(bunker_spec)
 
     return DamageCalculator(weapon_name, target_name, args).get_kill_calculation()
 

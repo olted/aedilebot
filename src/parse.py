@@ -1,6 +1,7 @@
 import json
 import os
 import csv
+import re
 from collections import defaultdict
 import utils
 
@@ -157,14 +158,22 @@ def get_bunker_spec(string):
         "uf": "fortress",
         "fort": "fortress",
         "underground": "fortress",
-        "radar": "radar",
-        "aerial": "radar",
-        "array": "radar",
+        # plain "radar" means the large one; small-radar phrases become "radarsmall" below
+        "radar": "radar(large)",
+        "radarlarge": "radar(large)",
+        "radarsmall": "radar(small)",
+        "aerial": "radar(large)",
+        "array": "radar(large)",
         "red": "red",
         "green": "green",
     }
+    string = string.lower()
+    # two-word radar names -> one token, keeping any count in front ("2 small radars" -> "2 radarsmall")
+    string = re.sub(r"\bradars?\s*\(\s*(small|large)\s*\)", r" radar\1 ", string)
+    string = re.sub(r"\bsmall\s+radars?\b|\bradars?\s+(?:garis?|garrisons?)\b", " radarsmall ", string)
+    string = re.sub(r"\blarge\s+radars?\b", " radarlarge ", string)
     words = (
-        string.lower()
+        string
         .replace(",", " ")
         .replace(";", " ")
         .replace("hr", "hour")
