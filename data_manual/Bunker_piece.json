@@ -124,5 +124,12 @@
             null,
             "FortLargeRadar"
         ]
+    },
+    "isg": {
+        "sources": [
+            "FortISGAIT1",
+            "FortISGAIT2",
+            "FortISGAIT3"
+        ]
     }
 }

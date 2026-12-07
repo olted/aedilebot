@@ -354,7 +354,7 @@
     "H5 \"Hatchet\" (LT)": {
         "ObjectType": "Vehicles",
         "Dev Name": "LightTankC",
-        "Additional Names": "lt;collie lt;colonial lt;colonial light tank",
+        "Additional Names": "lt;collie lt;colonial lt;colonial light tank;hatchet;hatchet lt",
         "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (40m)",
         "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s(2+5.5)"
     },
@@ -3465,7 +3465,7 @@
     "M925 Austringer Man-O-War": {
         "ObjectType": "Vehicles",
         "Dev Name": "AircraftTorpedoW",
-        "Additional Names": "warden torpedo bomber;torpedo bomber"
+        "Additional Names": "warden torpedo bomber;torpedo bomber;man-o-war;man o war;man of war;manowar;austringer"
     },
     "Tulka I1.9 White Raven": {
         "ObjectType": "Vehicles",
@@ -3713,5 +3713,92 @@
         "ObjectType": "Vehicles",
         "Dev Name": "LargeShipLiquidShip",
         "Additional Names": "Fuelhead; tummler"
+    },
+    "Tulka S2 Wyvern": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftRocketW",
+        "Additional Names": "wyvern;warden rocket plane;rocket plane"
+    },
+    "Tulka S2 Wyvern Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftRocketWEngine"
+    },
+    "Tulka S2 Wyvern Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftRocketWFuselage"
+    },
+    "Tulka S2 Wyvern Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftRocketWTail"
+    },
+    "Tulka S2 Wyvern Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftRocketWWing"
+    },
+    "Daimon eO-1 “Siren”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftTorpedoC",
+        "Additional Names": "siren;colonial torpedo bomber"
+    },
+    "Daimon eO-1 “Siren” Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftTorpedoCEngine"
+    },
+    "Daimon eO-1 “Siren” Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftTorpedoCFuselage"
+    },
+    "Daimon eO-1 “Siren” Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftTorpedoCTail"
+    },
+    "Daimon eO-1 “Siren” Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftTorpedoCWing"
+    },
+    "Lance-50 “Lampades” (AA BT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BattleTankAAC",
+        "Additional Names": "lampades;colonial aa bt;colonial aa battle tank"
+    },
+    "Flood Veilcleave Mk. X (AA BT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BattleTankAAW",
+        "Additional Names": "veilcleave;warden aa bt;warden aa battle tank"
+    },
+    "BMS - Stone Camel": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FlatbedTruckConcrete",
+        "Additional Names": "stone camel;camel"
+    },
+    "Type F - “Abyss Trawler” (Sonar Boat)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightBoatSonarC",
+        "Additional Names": "abyss trawler;trawler;colonial sonar boat"
+    },
+    "Rinnspeir Reefward Patrol Boat (Sonar Boat)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightBoatSonarW",
+        "Additional Names": "reefward;reefward patrol boat;warden sonar boat"
+    },
+    "Kb-12 “Oracle” (Intel Bike)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Motorcycle2IntelC",
+        "Additional Names": "oracle;colonial intel bike"
+    },
+    "Faden & Co. Augur Relay Bike (Intel Bike)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Motorcycle2IntelW",
+        "Additional Names": "augur;augur bike;relay bike;warden intel bike"
+    },
+    "AF-e “Palaemon” (Light Submarine)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "SubmarineLightC",
+        "Additional Names": "palaemon;colonial light sub;colonial mini sub"
+    },
+    "Hodari (Light Submarine)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "SubmarineLightW",
+        "Additional Names": "hodari;warden light sub;warden mini sub"
     }
 }

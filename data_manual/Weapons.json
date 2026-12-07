@@ -9,7 +9,7 @@
         "Name": "40mm",
         "Dev Name": "LightTankAmmo",
         "ObjectType": "Weapons",
-        "Additional Names": "spatha;collie lt;colonial light tank;colonial lt;devitt;falch;falchion;hac;ironhide;kran;kranesca;kranny;lt;mpt;phalanx;silverhand;svh;toaster;warden light tank;warden lt"
+        "Additional Names": "collie lt;colonial light tank;colonial lt;devitt;falch;falchion;hac;ironhide;kran;kranesca;kranny;lt;mpt;phalanx;silverhand;svh;toaster;warden light tank;warden lt"
     },
     "300mm": {
         "Name": "300mm",
@@ -207,16 +207,16 @@
         "Additional Names": "harpy 20mm;harpy 20mm ammo;harpy mg ammo;colonial heavy fighter 20mm;heavy fighter 20mm",
         "Mount Dev Name": "AircraftFighter2CTopGunner"
     },
-    "A51 Venti \"Daedalus\" 20mm (-33% LV)": {
-        "Name": "A51 Venti \"Daedalus\" 20mm (-33% LV)",
+    "A51 Venti \"Daedalus\" 20mm (-34% LV)": {
+        "Name": "A51 Venti \"Daedalus\" 20mm (-34% LV)",
         "Dev Name": "AircraftAmmo",
         "Vehicle Dev Name": "AircraftScoutC",
         "Mount Dev Name": "AircraftScoutC_HMG",
         "ObjectType": "Weapons",
         "Additional Names": "colonial scout 20mm;Daedalus 20mm;lv 20mm;Daedalus"
     },
-    "Luminary Mk. IV Herald 20mm (-33% LV)": {
-        "Name": "Luminary Mk. IV Herald 20mm (-33% LV)",
+    "Luminary Mk. IV Herald 20mm (-34% LV)": {
+        "Name": "Luminary Mk. IV Herald 20mm (-34% LV)",
         "Dev Name": "AircraftAmmo",
         "Vehicle Dev Name": "AircraftScoutW",
         "Mount Dev Name": "AircraftScoutW_HMG",
@@ -444,255 +444,255 @@
         "ObjectType": "Weapons",
         "Additional Names": "ap mine;infantry mine;anti personnel mine"
     },
-    "G40 “Sagittarii” (FMG) ammo": {
-        "Name": "G40 “Sagittarii” (FMG)",
+    "G40 “Sagittarii” (FMG) ammo (+20% HV)": {
+        "Name": "G40 “Sagittarii” (FMG) (+20% HV)",
         "Dev Name": "MGAmmo",
         "Vehicle Dev Name": "FieldMGC",
         "Mount Dev Name": "FieldMachineGunGunner",
         "ObjectType": "Weapons",
         "Additional Names": "collie fmg;fmg;field machine gun"
     },
-    "Swallowtail 988/127-2 (FMG) ammo": {
-        "Name": "Swallowtail 988/127-2 (FMG)",
+    "Swallowtail 988/127-2 (FMG) ammo (+20% HV)": {
+        "Name": "Swallowtail 988/127-2 (FMG) (+20% HV)",
         "Dev Name": "MGAmmo",
         "Vehicle Dev Name": "FieldMGW",
         "Mount Dev Name": "FieldMachineGunGunner",
         "ObjectType": "Weapons",
         "Additional Names": "warden fmg"
     },
-    "Noble Widow MK. XIV (HTD) ammo": {
-        "Name": "Noble Widow MK. XIV (HTD)",
+    "Noble Widow MK. XIV (HTD) ammo (+32.5% HV)": {
+        "Name": "Noble Widow MK. XIV (HTD) (+32.5% HV)",
         "Dev Name": "ATAmmo",
         "Vehicle Dev Name": "DestroyerTankW",
         "Mount Dev Name": "DestroyerTankWGunner",
         "ObjectType": "Weapons",
         "Additional Names": "htd;widow"
     },
-    "40-45 “Smelter” Heavy Field Gun (HVFAT) ammo": {
-        "Name": "40-45 “Smelter” Heavy Field Gun (HVFAT)",
+    "40-45 “Smelter” Heavy Field Gun (HVFAT) ammo (+35% HV)": {
+        "Name": "40-45 “Smelter” Heavy Field Gun (HVFAT) (+35% HV)",
         "Dev Name": "LightTankAmmo",
         "Vehicle Dev Name": "FieldCannonDamageC",
         "Mount Dev Name": "FieldCannonDamageCGunGunner",
         "ObjectType": "Weapons",
         "Additional Names": "hv40;hv40mm"
     },
-    "Balfour Rampart 68mm (HVFC) ammo": {
-        "Name": "Balfour Rampart 68mm (HVFC)",
+    "Balfour Rampart 68mm (HVFC) ammo (+25% HV)": {
+        "Name": "Balfour Rampart 68mm (HVFC) (+25% HV)",
         "Dev Name": "ATAmmo",
         "Vehicle Dev Name": "FieldATDamageW",
         "Mount Dev Name": "FieldATDamageWGunner",
         "ObjectType": "Weapons",
         "Additional Names": "hvfat"
     },
-    "Gallagher Outlaw Mk. II (Cruiser) ammo": {
-        "Name": "Gallagher Outlaw Mk. II (Cruiser)",
+    "Gallagher Outlaw Mk. II (Cruiser) ammo (+20% HV)": {
+        "Name": "Gallagher Outlaw Mk. II (Cruiser) (+20% HV)",
         "Dev Name": "LightTankAmmo",
         "Vehicle Dev Name": "MediumTank2RangeW",
         "Mount Dev Name": "MediumTank2RangeWGunner",
         "ObjectType": "Weapons",
         "Additional Names": "outlaw"
     },
-    "Cullen Predator Mk. III ammo": {
-        "Name": "Cullen Predator Mk. III",
+    "Cullen Predator Mk. III ammo (+25% HV)": {
+        "Name": "Cullen Predator Mk. III (+25% HV)",
         "Dev Name": "ATLargeAmmo",
         "Vehicle Dev Name": "SuperTankW",
         "Mount Dev Name": "SuperTankWGunner",
         "ObjectType": "Weapons",
         "Additional Names": "warden sht;sht;predator"
     },
-    "Silverhand Lordscar Mk. X ammo": {
-        "Name": "Silverhand Lordscar Mk. X",
+    "Silverhand Lordscar Mk. X ammo (-31.4% LV)": {
+        "Name": "Silverhand Lordscar Mk. X (-31.4% LV)",
         "Dev Name": "ATLargeAmmo",
         "Vehicle Dev Name": "MediumTankATW",
         "Mount Dev Name": "MediumTankATWGunner",
         "ObjectType": "Weapons",
         "Additional Names": "lordscar;std"
     },
-    "Duncan's Coin (ATR Field Gun) ammo": {
-        "Name": "Duncan's Coin (ATR Field Gun)",
+    "Duncan's Coin (ATR Field Gun) ammo (+25% HV)": {
+        "Name": "Duncan's Coin (ATR Field Gun) (+25% HV)",
         "Dev Name": "ATRifleAmmo",
         "Vehicle Dev Name": "FieldAT2W",
         "Mount Dev Name": "FieldAT2WGunner",
         "ObjectType": "Weapons",
         "Additional Names": "warden anti tank field gun;warden atr field gun"
     },
-    "945g “Stygian Bolt” ammo": {
-        "Name": "945g “Stygian Bolt”",
+    "945g “Stygian Bolt” ammo (+50% HV)": {
+        "Name": "945g “Stygian Bolt” (+50% HV)",
         "Dev Name": "ATLargeAmmo",
         "Vehicle Dev Name": "LargeFieldATC",
         "Mount Dev Name": "LargeFieldATCGunner",
         "ObjectType": "Weapons",
         "Additional Names": "styg;stygian"
     },
-    "Balfour Stockade 75mm ammo": {
-        "Name": "Balfour Stockade 75mm",
+    "Balfour Stockade 75mm ammo (+35% HV)": {
+        "Name": "Balfour Stockade 75mm (+35% HV)",
         "Dev Name": "BattleTankAmmo",
         "Vehicle Dev Name": "LargeFieldCannonW",
         "Mount Dev Name": "LargeFieldCannonWGunner",
         "ObjectType": "Weapons",
         "Additional Names": "stockade"
     },
-    "Blakerow 871 ammo": {
-        "Name": "Blakerow 871",
+    "Blakerow 871 ammo (-11.2% LV)": {
+        "Name": "Blakerow 871 (-11.2% LV)",
         "Dev Name": "RifleAmmo",
         "Infantry Weapon Dev Name": "RifleLightW",
         "ObjectType": "Weapons",
         "Additional Names": "Blakerow"
     },
-    "Catara mo.II ammo": {
-        "Name": "Catara mo.II",
+    "Catara mo.II ammo (-36% LV)": {
+        "Name": "Catara mo.II (-36% LV)",
         "Dev Name": "MGAmmo",
         "Infantry Weapon Dev Name": "AssaultRifleC",
         "ObjectType": "Weapons",
         "Additional Names": "catara"
     },
-    "Clancy-Raca M4 ammo": {
-        "Name": "Clancy-Raca M4",
+    "Clancy-Raca M4 ammo (+55% HV)": {
+        "Name": "Clancy-Raca M4 (+55% HV)",
         "Dev Name": "RifleAmmo",
         "Infantry Weapon Dev Name": "SniperRifleW",
         "ObjectType": "Weapons",
         "Additional Names": "Clancy-Raca;warden sniper"
     },
-    "KRR3-792 Auger ammo": {
-        "Name": "KRR3-792 Auger",
+    "KRR3-792 Auger ammo (+55% HV)": {
+        "Name": "KRR3-792 Auger (+55% HV)",
         "Dev Name": "RifleAmmo",
         "Infantry Weapon Dev Name": "SniperRifleC",
         "ObjectType": "Weapons",
         "Additional Names": "Auger;colonial sniper"
     },
-    "“The Pitch Gun” mc.V ammo": {
-        "Name": "“The Pitch Gun” mc.V",
+    "“The Pitch Gun” mc.V ammo (-25% LV)": {
+        "Name": "“The Pitch Gun” mc.V (-25% LV)",
         "Dev Name": "SMGAmmo",
         "Infantry Weapon Dev Name": "SMGC",
         "ObjectType": "Weapons",
         "Additional Names": "pitch gun;colonial smg"
     },
-    "Fuscina pi.I ammo": {
-        "Name": "Fuscina pi.I",
+    "Fuscina pi.I ammo (-11.2% LV)": {
+        "Name": "Fuscina pi.I (-11.2% LV)",
         "Dev Name": "RifleAmmo",
         "Infantry Weapon Dev Name": "RifleLightC",
         "ObjectType": "Weapons",
         "Additional Names": "fuscina"
     },
-    "Malone MK.2 ammo": {
-        "Name": "Malone MK.2",
+    "Malone MK.2 ammo (-36% LV)": {
+        "Name": "Malone MK.2 (-36% LV)",
         "Dev Name": "MGAmmo",
         "Infantry Weapon Dev Name": "MGW",
         "ObjectType": "Weapons",
         "Additional Names": "malone 12.7mm;malone12.7"
     },
-    "Cascadier 873 ammo": {
-        "Name": "Cascadier 873",
+    "Cascadier 873 ammo (-11.2% LV)": {
+        "Name": "Cascadier 873 (-11.2% LV)",
         "Dev Name": "PistolAmmo",
         "Infantry Weapon Dev Name": "PistolLightW",
         "ObjectType": "Weapons",
         "Additional Names": "cascadier;burst pistol"
     },
-    "Booker Storm Rifle Model 838 ammo": {
-        "Name": "Booker Storm Rifle Model 838",
+    "Booker Storm Rifle Model 838 ammo (+20% HV)": {
+        "Name": "Booker Storm Rifle Model 838 (+20% HV)",
         "Dev Name": "AssaultRifleAmmo",
         "Infantry Weapon Dev Name": "AssaultRifleHeavyW",
         "ObjectType": "Weapons",
         "Additional Names": "Hv792;booker"
     },
-    "Volta r.I Repeater ammo": {
-        "Name": "Volta r.I Repeater",
+    "Volta r.I Repeater ammo (+75% HV)": {
+        "Name": "Volta r.I Repeater (+75% HV)",
         "Dev Name": "RifleAmmo",
         "Infantry Weapon Dev Name": "RifleHeavyC",
         "ObjectType": "Weapons",
         "Additional Names": "volta"
     },
-    "The Hangman 757 ammo": {
-        "Name": "The Hangman 757",
+    "The Hangman 757 ammo (+30% HV)": {
+        "Name": "The Hangman 757 (+30% HV)",
         "Dev Name": "RevolverAmmo",
         "Infantry Weapon Dev Name": "RifleHeavyW",
         "ObjectType": "Weapons",
         "Additional Names": "hangman"
     },
-    "Sampo Auto-Rifle 77 (Auto) ammo": {
-        "Name": "Sampo Auto-Rifle 77 (Auto)",
+    "Sampo Auto-Rifle 77 (Auto) ammo (-20% LV)": {
+        "Name": "Sampo Auto-Rifle 77 (Auto) (-20% LV)",
         "Dev Name": "RifleAmmo",
         "Infantry Weapon Dev Name": "RifleAutomaticW",
         "ObjectType": "Weapons",
         "Additional Names": "sampo (auto)"
     },
-    "No.2B Hawthorne ammo": {
-        "Name": "No.2B Hawthorne",
+    "No.2B Hawthorne ammo (-11.2% LV)": {
+        "Name": "No.2B Hawthorne (-11.2% LV)",
         "Dev Name": "RifleAmmo",
         "Infantry Weapon Dev Name": "RifleShortW",
         "ObjectType": "Weapons",
         "Additional Names": "Howthorne"
     },
-    "228 Satterley Heavy Storm Rifle ammo": {
-        "Name": "228 Satterley Heavy Storm Rifle",
+    "228 Satterley Heavy Storm Rifle ammo (-25% LV)": {
+        "Name": "228 Satterley Heavy Storm Rifle (-25% LV)",
         "Dev Name": "ATRifleAmmo",
         "Infantry Weapon Dev Name": "ATRifleAssaultW",
         "ObjectType": "Weapons",
         "Additional Names": "warden burst atr"
     },
-    "Booker Greyhound Model 910 ammo": {
-        "Name": "Booker Greyhound Model 910",
+    "Booker Greyhound Model 910 ammo (-30% LV)": {
+        "Name": "Booker Greyhound Model 910 (-30% LV)",
         "Dev Name": "ATRifleAmmo",
         "Infantry Weapon Dev Name": "ATRifleAutomaticW",
         "ObjectType": "Weapons",
         "Additional Names": "warden storm atr;warden auto atr"
     },
-    "“Dawn” Ve.II ammo": {
-        "Name": "“Dawn” Ve.II",
+    "“Dawn” Ve.II ammo (-30% LV)": {
+        "Name": "“Dawn” Ve.II (-30% LV)",
         "Dev Name": "ATRifleAmmo",
         "Infantry Weapon Dev Name": "ATRifleLightC",
         "ObjectType": "Weapons",
         "Additional Names": "dawn;colonial burst atr"
     },
-    "No.4 The Pillory Scattergun ammo": {
-        "Name": "No.4 The Pillory Scattergun",
+    "No.4 The Pillory Scattergun ammo (-10% LV)": {
+        "Name": "No.4 The Pillory Scattergun (-10% LV)",
         "Dev Name": "ShotgunAmmo",
         "Infantry Weapon Dev Name": "ShotgunW",
         "ObjectType": "Weapons",
         "Additional Names": "Scattergun;warden shotgun;Pillory"
     },
-    "Leary Snare Trap 20 ammo": {
-        "Name": "Leary Snare Trap 20",
+    "Leary Snare Trap 20 ammo (+20% HV)": {
+        "Name": "Leary Snare Trap 20 (+20% HV)",
         "Dev Name": "AircraftAmmo",
         "Emplacement Dev Name": "EmplacedInfantryW",
         "Mount Dev Name": "EmplacedInfantryWGunner",
         "ObjectType": "Weapons",
         "Additional Names": "warden emg;emg;leary snare trap;warden emg unemplaced;emg unemplaced;leary snare trap unemplaced"
     },
-    "DAE 1b-2 “Serra” ammo": {
-        "Name": "DAE 1b-2 “Serra”",
+    "DAE 1b-2 “Serra” ammo (+20% HV)": {
+        "Name": "DAE 1b-2 “Serra” (+20% HV)",
         "Dev Name": "AircraftAmmo",
         "Emplacement Dev Name": "EmplacedInfantryC",
         "Mount Dev Name": "EmplacedInfantryCGunner",
         "ObjectType": "Weapons",
         "Additional Names": "collie emg emplaced;triple emg emplaced;serra emplaced"
     },
-    "Huber Starbreaker 94.5mm ammo": {
-        "Name": "Huber Starbreaker 94.5mm",
+    "Huber Starbreaker 94.5mm ammo (+50% HV)": {
+        "Name": "Huber Starbreaker 94.5mm (+50% HV)",
         "Dev Name": "ATLargeAmmo",
         "Emplacement Dev Name": "EmplacedATLargeW",
         "Mount Dev Name": "EmplacedATLargeWGunner",
         "ObjectType": "Weapons",
         "Additional Names": "starbreaker emplaced"
     },
-    "DAE 2a-1 “Ruptura” ammo": {
-        "Name": "DAE 2a-1 “Ruptura”",
+    "DAE 2a-1 “Ruptura” ammo (+35% HV)": {
+        "Name": "DAE 2a-1 “Ruptura” (+35% HV)",
         "Dev Name": "BattleTankAmmo",
         "Emplacement Dev Name": "EmplacedCannonLargeC",
         "Mount Dev Name": "EmplacedCannonLargeCGunner",
         "ObjectType": "Weapons",
         "Additional Names": "ruptura emplaced"
     },
-    "Lamentum mm.IV ammo": {
-        "Name": "Lamentum mm.IV",
+    "Lamentum mm.IV ammo (+50% HV)": {
+        "Name": "Lamentum mm.IV (+50% HV)",
         "Dev Name": "MGAmmo",
         "Tripod Dev Name": "DeployedMGTC",
         "Mount Dev Name": "MGTC",
         "ObjectType": "Weapons",
         "Additional Names": "lamentum"
     },
-    "“Typhon” ra.XII ammo": {
-        "Name": "“Typhon” ra.XII",
+    "“Typhon” ra.XII ammo (+20% HV)": {
+        "Name": "“Typhon” ra.XII (+20% HV)",
         "Dev Name": "ATRifleAmmo",
         "Tripod Dev Name": "DeployedATRifleTC",
         "Mount Dev Name": "ATRifleTC",
@@ -736,5 +736,136 @@
         "Mount Dev Name": "AircraftScoutCBomber",
         "ObjectType": "Weapons",
         "Additional Names": "Emissary;emissary mine;daedalus mine;aircraft hullbreaker;plane hullbreaker;aircraft sea mine"
+    },
+    "85K-a “Spatha” ammo (+20% HV)": {
+        "Name": "85K-a “Spatha” (+20% HV)",
+        "Dev Name": "LightTankAmmo",
+        "Vehicle Dev Name": "MediumTankOffensiveC",
+        "Mount Dev Name": "MediumTankOffensiveCGunner",
+        "ObjectType": "Weapons",
+        "Additional Names": "spatha;spatha 40mm"
+    },
+    "Bolt of Zeus": {
+        "Name": "Bolt of Zeus",
+        "Dev Name": "ATRPGShortCAmmo",
+        "Infantry Weapon Dev Name": "ATRPGShortC",
+        "ObjectType": "Weapons",
+        "Additional Names": "zeus;bolt;colonial short rpg"
+    },
+    "White Arrow": {
+        "Name": "White Arrow",
+        "Dev Name": "ATRocketAmmo",
+        "Infantry Weapon Dev Name": "ATRPGUtilityW",
+        "ObjectType": "Weapons",
+        "Additional Names": "bastard;bastard burst launcher;burst launcher;pac;p-a-c;white arrow rocket",
+        "Projectiles Per Shot": "3"
+    },
+    "White Ember Bomblet": {
+        "Name": "White Ember Bomblet",
+        "Dev Name": "MortarAmmoAT",
+        "Infantry Weapon Dev Name": "MortarAT",
+        "ObjectType": "Weapons",
+        "Additional Names": "manticore;manticore mortar;at mortar;ember;white ember",
+        "Projectiles Per Shot": "4"
+    },
+    "Cloud Tooth Rocket": {
+        "Name": "Cloud Tooth Rocket",
+        "Dev Name": "AircraftRocketAmmo",
+        "Vehicle Dev Name": "AircraftRocketW",
+        "Mount Dev Name": "AircraftRocketWDriver",
+        "ObjectType": "Weapons",
+        "Additional Names": "wyvern;wyvern rocket;cloud tooth;rocket plane rocket"
+    },
+    "921 Ogre Rocket": {
+        "Name": "921 Ogre Rocket",
+        "Dev Name": "BattleTankAAAmmo",
+        "ObjectType": "Weapons",
+        "Additional Names": "ogre;ogre rocket;921 ogre;aa bt rocket;aa battle tank rocket"
+    },
+    "Model-8 “Kappa”": {
+        "Name": "Model-8 “Kappa”",
+        "Dev Name": "MiniDepthChargeAmmo",
+        "ObjectType": "Weapons",
+        "Additional Names": "kappa;mini depth charge;small depth charge"
+    },
+    "T1 ISG Garrison Shell": {
+        "Name": "T1 ISG Garrison Shell",
+        "Dev Name": "ISGGarrisonT1Ammo",
+        "ObjectType": "Weapons",
+        "Additional Names": "t1 isg garrison;isg garrison t1;t1 overwatch garrison;overwatch garrison t1",
+        "_source_structure": "FortISGAIT1",
+        "_source_field": "Weapon Damage"
+    },
+    "T2 ISG Garrison Shell": {
+        "Name": "T2 ISG Garrison Shell",
+        "Dev Name": "ISGGarrisonT2Ammo",
+        "ObjectType": "Weapons",
+        "Additional Names": "t2 isg garrison;isg garrison t2;t2 overwatch garrison;overwatch garrison t2",
+        "_source_structure": "FortISGAIT2",
+        "_source_field": "Weapon Damage"
+    },
+    "T3 ISG Garrison Shell": {
+        "Name": "T3 ISG Garrison Shell",
+        "Dev Name": "ISGGarrisonT3Ammo",
+        "ObjectType": "Weapons",
+        "Additional Names": "t3 isg garrison;isg garrison t3;t3 overwatch garrison;overwatch garrison t3;isg garrison;overwatch garrison",
+        "_source_structure": "FortISGAIT3",
+        "_source_field": "Weapon Damage"
+    },
+    "Daimon eO-1 “Siren” Torpedo (-30% LV)": {
+        "Name": "Daimon eO-1 “Siren” Torpedo (-30% LV)",
+        "Dev Name": "AircraftTorpedoAmmo",
+        "Vehicle Dev Name": "AircraftTorpedoC",
+        "Mount Dev Name": "AircraftTorpedoCDriver",
+        "ObjectType": "Weapons",
+        "Additional Names": "siren;siren torpedo;colonial torpedo bomber"
+    },
+    "AF-e “Palaemon” Torpedo": {
+        "Name": "AF-e “Palaemon” Torpedo",
+        "Dev Name": "MiniTorpedoAmmo",
+        "Vehicle Dev Name": "SubmarineLightC",
+        "Mount Dev Name": "SubmarineLightCTorpedoGunner",
+        "ObjectType": "Weapons",
+        "Additional Names": "palaemon;palaemon torpedo;colonial light sub torpedo;colonial mini sub torpedo"
+    },
+    "Hodari Torpedo": {
+        "Name": "Hodari Torpedo",
+        "Dev Name": "MiniTorpedoAmmo",
+        "Vehicle Dev Name": "SubmarineLightW",
+        "Mount Dev Name": "SubmarineLightCTorpedoGunner",
+        "ObjectType": "Weapons",
+        "Additional Names": "hodari;hodari torpedo;warden light sub torpedo;warden mini sub torpedo"
+    },
+    "Lance-50 “Lampades” Ogre Rocket": {
+        "Name": "Lance-50 “Lampades” Ogre Rocket",
+        "Dev Name": "BattleTankAAAmmo",
+        "Vehicle Dev Name": "BattleTankAAC",
+        "Mount Dev Name": "BattleTankAACRocket",
+        "ObjectType": "Weapons",
+        "Additional Names": "lampades;lampades rocket;colonial aa bt rocket;lampades ogre"
+    },
+    "Flood Veilcleave Mk. X Ogre Rocket": {
+        "Name": "Flood Veilcleave Mk. X Ogre Rocket",
+        "Dev Name": "BattleTankAAAmmo",
+        "Vehicle Dev Name": "BattleTankAAW",
+        "Mount Dev Name": "BattleTankAAWRocket",
+        "ObjectType": "Weapons",
+        "Additional Names": "veilcleave;veilcleave rocket;warden aa bt rocket;veilcleave ogre"
+    },
+    "Type F - “Abyss Trawler” Kappa": {
+        "Name": "Type F - “Abyss Trawler” Kappa",
+        "Dev Name": "MiniDepthChargeAmmo",
+        "Vehicle Dev Name": "LightBoatSonarC",
+        "Mount Dev Name": "LightBoatSonarCDepthChargeGunner",
+        "ObjectType": "Weapons",
+        "Additional Names": "abyss trawler;trawler;abyss trawler kappa;colonial sonar boat depth charge"
+    },
+    "Rinnspeir Reefward Kappa": {
+        "Name": "Rinnspeir Reefward Kappa",
+        "Dev Name": "MiniDepthChargeAmmo",
+        "Vehicle Dev Name": "LightBoatSonarW",
+        "Mount Dev Name": "LightBoatSonarWDepthChargeGunner",
+        "ObjectType": "Weapons",
+        "Additional Names": "reefward;reefward kappa;warden sonar boat depth charge"
     }
 }

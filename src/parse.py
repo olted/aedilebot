@@ -161,6 +161,8 @@ def get_bunker_spec(string):
         "radarsmall": "radar(small)",
         "aerial": "radar(large)",
         "array": "radar(large)",
+        "isg": "isg",
+        "overwatch": "isg",
         "red": "red",
         "green": "green",
     }

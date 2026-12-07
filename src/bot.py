@@ -211,6 +211,7 @@ def run_discord_bot():
         fortress="underground fortress number (Optional)",
         radar_small="small radar garrison number (Optional)",
         radar_large="large radar (aerial interceptor array) number (Optional)",
+        isg="ISG overwatch garrison number (Optional)",
         wet="hours since the bunker has been upgraded to T3 (Optional)",
     )
     @app_commands.choices(
@@ -240,6 +241,7 @@ def run_discord_bot():
         fortress: int = 0,
         radar_small: int = 0,
         radar_large: int = 0,
+        isg: int = 0,
         wet: int = 24,
     ):
         await interaction.response.defer(thinking=True)
@@ -263,6 +265,7 @@ def run_discord_bot():
             fortress,
             radar_small,
             radar_large,
+            isg,
             wet,
         )
         await interaction.edit_original_response(content=result)
@@ -524,6 +527,7 @@ def handle_bunker_kill_command(
     fortress,
     radar_small,
     radar_large,
+    isg,
     wet,
 ):
     bunker_spec = {}
@@ -544,6 +548,7 @@ def handle_bunker_kill_command(
     bunker_spec["fortress"] = fortress
     bunker_spec["radar(small)"] = radar_small
     bunker_spec["radar(large)"] = radar_large
+    bunker_spec["isg"] = isg
     bunker_spec["wet"] = wet
     try:
         return calculator.command_bunker_kill_handler(weapon, bunker_spec)

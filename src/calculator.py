@@ -1,4 +1,5 @@
 import math
+import re
 import parse
 import utils
 import fuzzy as fuzz
@@ -7,6 +8,25 @@ import errors
 
 def calculate_hits_to_reach_health(health, damage):
     return math.ceil(float(health) / damage)
+
+
+def volley_note(weapon, hits):
+    """' (21 volleys of 3)' for weapons that fire several projectiles per trigger pull, else ''.
+
+    hits is what the calculators return: a number, "N to M", or the per-tier multitier string.
+    The hit maths stays per projectile (each one is mitigated separately); this only adds the
+    trigger-pull count next to it."""
+    try:
+        per_shot = int(float(weapon.get("Projectiles Per Shot") or 1))
+    except ValueError:
+        return ""
+    if per_shot <= 1:
+        return ""
+    # every hit count in the string, but not the "1" in "(Tier 1)"
+    volleys = re.sub(r"(?<!Tier )\b\d+\b", lambda m: str(math.ceil(int(m.group()) / per_shot)), str(hits))
+    volleys = re.sub(r"\b(\d+) to \1\b", r"\1", volleys)  # "5 to 5" -> "5"
+    noun = "volley" if volleys == "1" else "volleys"
+    return f" ({volleys} {noun} of {per_shot})"
 
 
 class DamageCalculator:
@@ -235,7 +255,7 @@ class DamageCalculator:
 
         
 
-        ret_str = f"It takes {hits_to_kill} {self.weapon_name} to kill a {name}"
+        ret_str = f"It takes {hits_to_kill} {self.weapon_name}{volley_note(self.weapon, hits_to_kill)} to kill a {name}"
         if self.target == "meta":
             ret_str += self.bunker_string
         return ret_str
@@ -269,7 +289,7 @@ class DamageCalculator:
         else:
             name = self.target_name
 
-        ret_str = f"It takes {hits_to_kill} {self.weapon_name2} to kill a {name} after {self.weapon1_hits} {self.weapon_name} hits."
+        ret_str = f"It takes {hits_to_kill} {self.weapon_name2}{volley_note(self.weapon, hits_to_kill)} to kill a {name} after {self.weapon1_hits} {self.weapon_name} hits."
         if self.target == "meta":
             ret_str += self.bunker_string
         return ret_str
@@ -284,7 +304,8 @@ class DamageCalculator:
             max_hits = calculate_hits_to_reach_health(self.get_disable_health(), final_damage*0.95)
             min_hits_to_disable = f"{min_hits_to_disable} to {max_hits}" if min_hits_to_disable < max_hits else min_hits_to_disable
         utils.debug_summary(self.weapon_name, self.target_name, final_damage, min_hits_to_disable)
-        return f"It takes {min_hits_to_disable} {self.weapon_name} to disable a {self.target_name}"
+        return (f"It takes {min_hits_to_disable} {self.weapon_name}{volley_note(self.weapon, min_hits_to_disable)}"
+                f" to disable a {self.target_name}")
 
 
 # general logic functions

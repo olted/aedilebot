@@ -126,6 +126,7 @@ celerybeat.pid
 # Environments
 .env
 tmp/
+.claude/
 .venv
 env/
 venv/

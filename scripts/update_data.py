@@ -160,6 +160,7 @@ SEED_BUNKER_SOURCES = {
     "fortress": [None, None, "FortGarrisonStation"],
     "radar(small)": ["FortRadarT1", "FortRadarT2", "FortRadarT3"],
     "radar(large)": [None, None, "FortLargeRadar"],
+    "isg": ["FortISGAIT1", "FortISGAIT2", "FortISGAIT3"],
 }
 
 
@@ -395,6 +396,16 @@ def gun_multiplier(entry, src):
     return 1.0, None
 
 
+VELOCITY_TAG = re.compile(r"\s*\([+-][\d.]+% (HV|LV)\)$")
+
+
+def velocity_tag(multiplier):
+    """'(+32.5% HV)' / '(-34% LV)' for a gun multiplier; None for x1. Weapon names end in this tag."""
+    if abs(multiplier - 1) < 1e-9:
+        return None
+    return f"({round((multiplier - 1) * 100, 2):+g}% {'HV' if multiplier > 1 else 'LV'})"
+
+
 def gun_ammo(file, key, src):
     """Ammo dev names the source says this gun fires (empty if it doesn't say)."""
     if file != "mounts":
@@ -493,8 +504,11 @@ def make_alias_lookup(targets_entries):
 
 def build(src, overrides):
     aliases_of = make_alias_lookup(overrides["targets"])
-    targets = {key: merge(derive_target(entry, src, aliases_of), entry)
-               for key, entry in overrides["targets"].items()}
+    # Aircraft parts go last on purpose: fuzzy matching takes the first best-scoring entry, and
+    # people rarely mean a part, so "harpy" should land on the aircraft, not "Harpy Wing".
+    # (sorted is stable, so everything else keeps the data_manual/ order.)
+    entries = sorted(overrides["targets"].items(), key=lambda kv: kv[1].get("ObjectType") == "Aircraft_Parts")
+    targets = {key: merge(derive_target(entry, src, aliases_of), entry) for key, entry in entries}
     weapons = {key: merge(derive_weapon(entry, src, overrides.get("config", {})), entry)
                for key, entry in overrides["weapons"].items()}
     return {
@@ -596,6 +610,8 @@ def validate(data):
             errors.append(f"weapon {key!r}: Damage {w.get('Damage')!r} is not a number")
         if w.get("DamageType") not in damage:
             errors.append(f"weapon {key!r}: DamageType {w.get('DamageType')!r} is not a Damage.json row")
+        if "Projectiles Per Shot" in w and not numeric(w["Projectiles Per Shot"]):
+            errors.append(f"weapon {key!r}: Projectiles Per Shot {w['Projectiles Per Shot']!r} is not a number")
     for key, piece in data["Bunker_piece.json"].items():
         if any(len(piece[f]) != 3 for f in ("health", "si", "repair")):
             errors.append(f"bunker piece {key!r}: needs 3 tiers")
@@ -659,6 +675,11 @@ def unlinked_report(src, overrides):
             fires = gun_ammo(file, gun, src) if file else set()
             if fires and e.get("Dev Name") not in fires:
                 lines.append(f"- weapon {key!r}: linked gun {gun!r} fires {sorted(fires)}, not {e.get('Dev Name')!r}")
+            expected = velocity_tag(gun_multiplier(e, src)[0])
+            actual = VELOCITY_TAG.search(key)
+            if (actual.group(0).strip() if actual else None) != expected:
+                lines.append(f"- weapon {key!r}: name should end in {expected!r} (gun multiplier)"
+                             if expected else f"- weapon {key!r}: name has a velocity tag but the gun multiplier is x1")
         if e.get("Dev Name") in src["ammo"]:
             linked["ammo"].add(e["Dev Name"])
         if e.get("_source_structure"):

@@ -95,10 +95,23 @@ def test_slash_commands_use_the_same_logic_as_typed_questions():
     assert custom.startswith("It takes") and "after 1 75mm hits" in custom
 
 
+def test_multi_projectile_weapon_also_reports_volleys():
+    # the Bastard fires 3 White Arrows per trigger pull; hits stay per rocket, volleys = ceil(hits / 3)
+    answer = ask("how many bastard to kill a lampades")
+    rockets = hits(answer)
+    assert f"White Arrow ({math.ceil(rockets / 3)} volleys of 3) to kill" in answer
+    assert "volley" not in ask("how many 68mm to kill a lampades")  # single-shot weapons unchanged
+    assert re.search(r"White Arrow \(\d+( to \d+)? volleys? of 3\) to disable", ask("how many bastard to disable a hatchet"))
+    assert calculator.volley_note({"Projectiles Per Shot": "3"}, "14 to 15") == " (5 volleys of 3)"
+    assert calculator.volley_note({"Projectiles Per Shot": "3"}, "7 (Tier 1) 10 (Tier 2) 13 (Tier 3)") \
+        == " (3 (Tier 1) 4 (Tier 2) 5 (Tier 3) volleys of 3)"
+    assert calculator.volley_note({"Projectiles Per Shot": "3"}, 2) == " (1 volley of 3)"
+
+
 # ------------------------------------------------------------------------- bunkers
 BUNKER = dict(size=15, tier=3, green=-1, red=-1, rg=0, mg=2, atg=1, hg=1, shelter=0,
               obs=0, core=0, ic=0, sc=0, ws=0, fortress=0,
-              **{"radar(small)": 0, "radar(large)": 0}, wet=24)
+              **{"radar(small)": 0, "radar(large)": 0}, isg=0, wet=24)
 
 
 def bunker(**changes):
@@ -138,10 +151,17 @@ def test_small_radar_bunker_is_counted():
     assert "radar(small)" in bunker(tier=1, **{"radar(small)": 1})  # unlike the large radar, it exists at T1
 
 
+def test_isg_garrison_bunker_piece():
+    spec = parse.get_bunker_spec("size 10 t2 bunker with 2 isg 1 overwatch 1 mg")
+    assert spec["isg"] == 3
+    with_isg = bunker(isg=1)
+    assert "1 isg" in with_isg and hits(with_isg) != hits(bunker())
+
+
 def test_piece_at_a_tier_it_does_not_exist_at_is_rejected():
     typed = ask("how many satchels to kill a size 10 t2 bunker with 1 radar 2 mg")
     assert typed.startswith("Invalid bunker specification") and "`radar(large)` only exists at T3" in typed
-    slash = bot.handle_bunker_kill_command("satchel", 10, 1, -1, -1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 24)
+    slash = bot.handle_bunker_kill_command("satchel", 10, 1, -1, -1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 24)
     assert slash.startswith("Invalid bunker specification") and "`ic` only exists at T3" in slash
     # every piece is fine at T3, and the small radar exists at every tier
     assert ask("how many satchels to kill a size 10 t1 bunker with 1 small radar").startswith("It takes")
@@ -202,12 +222,20 @@ def test_statsheet_works_for_every_entity_and_rejects_unknown_names():
 
 
 # ----------------------------------------------------------------------- data checks
+def test_aircraft_parts_come_last_so_fuzzy_ties_prefer_whole_targets():
+    types = [v["ObjectType"] for v in parse.targets.values()]
+    first_part = types.index("Aircraft_Parts")
+    assert all(t == "Aircraft_Parts" for t in types[first_part:])
+
+
 def test_game_data_is_internally_consistent():
     """Cheap tripwire for a bad data update."""
     columns = {c for row in parse.damages.values() for c in row} - {"Name", "-", "ObjectType"}
     problems = []
     problems += [f"weapon {k}: unknown DamageType" for k, v in parse.weapons.items() if v["DamageType"] not in parse.damages]
     problems += [f"weapon {k}: Damage not numeric" for k, v in parse.weapons.items() if not is_number(v["Damage"])]
+    problems += [f"weapon {k}: Projectiles Per Shot not numeric" for k, v in parse.weapons.items()
+                 if "Projectiles Per Shot" in v and not is_number(v["Projectiles Per Shot"])]
     problems += [f"target {k}: Health not numeric" for k, v in parse.targets.items() if not is_number(v.get("Health"))]
     problems += [f"target {k}: unknown Mitigation Type" for k, v in parse.targets.items()
                  if v["ObjectType"] != "Multitier_structures" and v.get("Mitigation Type") not in columns]
