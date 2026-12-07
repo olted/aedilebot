@@ -1,0 +1,121 @@
+{
+    "core": {
+        "sources": [
+            "FortBaseT1",
+            "FortBaseT2",
+            "FortBaseT3"
+        ]
+    },
+    "piece": {
+        "sources": [
+            "FortT1",
+            "FortT2",
+            "FortT3"
+        ]
+    },
+    "ramp": {
+        "sources": [
+            "FortRampT1",
+            "FortRampT2",
+            "FortRampT3"
+        ]
+    },
+    "med": {
+        "sources": [
+            "MedicalRoomT1",
+            "MedicalRoomT2",
+            "MedicalRoomT3"
+        ]
+    },
+    "shelter": {
+        "sources": [
+            "FortArtilleryShelterT1",
+            "FortArtilleryShelterT2",
+            "FortArtilleryShelterT3"
+        ]
+    },
+    "rg": {
+        "sources": [
+            "RifleAIT1",
+            "RifleAIT2",
+            "RifleAIT3"
+        ]
+    },
+    "mg": {
+        "sources": [
+            "MGAIT1",
+            "MGAIT2",
+            "MGAIT3"
+        ]
+    },
+    "obs": {
+        "sources": [
+            "ObservationBunkerT1",
+            "ObservationBunkerT2",
+            "ObservationBunkerT3"
+        ]
+    },
+    "atg": {
+        "sources": [
+            "ATGunAIT1",
+            "ATGunAIT2",
+            "ATGunAIT3"
+        ]
+    },
+    "hg": {
+        "sources": [
+            "ArtilleryAIT1",
+            "ArtilleryAIT2",
+            "ArtilleryAIT3"
+        ]
+    },
+    "eng": {
+        "sources": [
+            null,
+            "EngineRoomT2",
+            "EngineRoomT3"
+        ]
+    },
+    "ammo": {
+        "sources": [
+            null,
+            "AmmoRoomT2",
+            "AmmoRoomT3"
+        ]
+    },
+    "ic": {
+        "sources": [
+            null,
+            null,
+            "IntelCenter"
+        ]
+    },
+    "sc": {
+        "sources": [
+            null,
+            null,
+            "LRArtillery"
+        ]
+    },
+    "ws": {
+        "sources": [
+            null,
+            null,
+            "WeatherStation"
+        ]
+    },
+    "fortress": {
+        "sources": [
+            null,
+            null,
+            "FortGarrisonStation"
+        ]
+    },
+    "radar": {
+        "sources": [
+            null,
+            null,
+            "FortLargeRadar"
+        ]
+    }
+}

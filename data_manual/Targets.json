@@ -1,0 +1,3712 @@
+{
+    "00MS “Stinger” (MG bike)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MotorcycleOffensiveC",
+        "Additional Names": "MG Bike;",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "7.92mm(27m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "? (30r)"
+    },
+    "03MM “Caster” (bike)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MotorcycleC",
+        "Additional Names": "Colonial Bike;"
+    },
+    "120-68 “Koronides” Field Gun (FA)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeFieldLightArtilleryC",
+        "Additional Names": "collie 120;fa;colonial 120;push 120",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "120mm(100m-250m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.5s"
+    },
+    "40-250 “Alekto“ Heavy Cannon": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeFieldMortarC",
+        "Additional Names": "alekto",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "250mm “Fury“ Shell (30m-40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s"
+    },
+    "AU-A150 Taurine Rigger (Heavy Truck)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "HeavyTruckC",
+        "Additional Names": "heavy truck"
+    },
+    "Cnute Cliffwrest (Heavy Truck)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "HeavyTruckW",
+        "Additional Names": "warden heavy truck;cnute"
+    },
+    "40-45 “Smelter” Heavy Field Gun (HVFAT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldCannonDamageC",
+        "Additional Names": "hv40;hv40mm;smelter",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm(+35%)(45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4s (1+3)"
+    },
+    "BMS - Fabricator (Advanced CV)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ConstructionUtility",
+        "Additional Names": "acv;advanced cv;fabricator",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "big plonker"
+    },
+    "BMS - Mineseeker (Small Locomotive)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "SmallTrainEngine",
+        "Additional Names": "mineseeker"
+    },
+    "BMS - Tinderbox (Fuel Container Car)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "SmallTrainLiquid",
+        "Additional Names": "tinderbox;oil container cart;fuel container cart;liquid container cart"
+    },
+    "BMS - Linerunner (Material Container Car)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "SmallTrainMaterial",
+        "Additional Names": "linerunner;pallet cart"
+    },
+    "BMS - Railtruck (Resource Container Car)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "SmallTrainResource",
+        "Additional Names": "railtruck;resource cart"
+    },
+    "74b-1 Ronan Gunship (GB)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "GunboatW",
+        "Additional Names": "gb;warden gb;gunboat;ronan;warden gunboat"
+    },
+    "Titan Class Battleship": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipBattleshipC",
+        "Additional Names": "titan;colonial battleship;collie battleship"
+    },
+    "Callahan Class Battleship": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipBattleshipW",
+        "Additional Names": "callahan;warden battleship"
+    },
+    "Nakki Class Submarine": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipSubmarineW",
+        "Additional Names": "nakki;warden submarine;warden sub"
+    },
+    "MacConmara ShoreRunner (Warden Landing Craft)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LandingShipW",
+        "Additional Names": "warden landing craft;shorerunner"
+    },
+    "PA-12 Interceptor (Colonial Landing Craft)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LandingShipC",
+        "Additional Names": "colonial landing craft;interceptor;collie landing craft"
+    },
+    "BMS Longhook (Base Ship)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipBaseShip",
+        "Additional Names": "base ship;long hook"
+    },
+    "BMS Bowhead (Resource Ship)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipResourceShip",
+        "Additional Names": "resource ship; scrap ship"
+    },
+    "BMS Bluefin (Storage Ship)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipStorageShip",
+        "Additional Names": "storage ship;bluefin;supply ship"
+    },
+    "Conqueror Class Destroyer": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipDestroyerC",
+        "Additional Names": "conqeuror;destroyer;dd"
+    },
+    "90T-v “Nemesis”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTank3C",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.5s(0.5+3)",
+        "Additional Names": "nemesis"
+    },
+    "85K-a “Spatha”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTankOffensiveC",
+        "Additional Names": "spatha",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm(45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s(1.5+4)"
+    },
+    "85K-b “Falchion” (MPT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTankC",
+        "Additional Names": "mpt;falch;falchion",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s(2+5.5)"
+    },
+    "86K-a “Bardiche”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTank2C",
+        "Additional Names": "bard;",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm (35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.3s(0.8+4.5)",
+        "Secondary Weapon": "12.7mm(35m)"
+    },
+    "86K-c “Ranseur” (Quadiche)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTank2TwinC",
+        "Additional Names": "quadiche;lord farquad;rpg bard;ranseur",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "4xRPG (35m, 40m?)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "6.0s(0.5+5.5)",
+        "Secondary Weapon": "12.7mm(+20%)(35m,40m)(4.5s)(200r)"
+    },
+    "AA-2 Battering Ram (FAT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldATC",
+        "Additional Names": "fat;collie fat;",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4s(1+3)"
+    },
+    "AB-11 “Doru” (MGAPC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LandingCraftOffensiveC",
+        "Additional Names": "mgapc;doru",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "12.7mm(40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.5s (75r)"
+    },
+    "AB-8 “Acheron” (APC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LandingCraftC",
+        "Additional Names": "apc;collie apc;"
+    },
+    "Balfour Falconer 250mm": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldMortarW",
+        "Additional Names": "fm250;fm;push 250;falconer",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "250mm (6m-25m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.0s(?+5.0)"
+    },
+    "30-250 “Tisiphone“ Field Cannon": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldMortarC",
+        "Additional Names": "colonial fm250;colonial fm;tisiphone",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "250mm (6m-30m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s(?+5.5)"
+    },
+    "Balfour Rampart 68mm (HVFC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldATDamageW",
+        "Additional Names": "hvfat",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm(+25%)(45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4s(1+3)"
+    },
+    "Balfour Wolfhound 40mm (FC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldCannonW",
+        "Additional Names": "40fc;40mmfc;push40;40mm pushgun",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4s (1+3)"
+    },
+    "BMS - Aquatipper (Barge)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Barge",
+        "Additional Names": "Barge;"
+    },
+    "BMS - Class 2 Mobile Auto-Crane": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Crane",
+        "Additional Names": "crane;mobile crane"
+    },
+    "Motorboat": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Motorboat",
+        "Additional Names": "Rowboat;Boat"
+    },
+    "Ironship (freighter)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Freighter",
+        "Additional Names": "freighter;ironship"
+    },
+    "Flatbed": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FlatbedTruck",
+        "Additional Names": "fb"
+    },
+    "Harvester": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Harvester"
+    },
+    "Construction Vehicle (CV)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Construction",
+        "Additional Names": "cv"
+    },
+    "Collins Cannon 68mm (FAT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldATW",
+        "Additional Names": "warden fat;collins;",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4s(1+3)"
+    },
+    "Devitt Ironhide Mk. IV": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTankDefensiveW",
+        "Additional Names": "ironhide",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7s(2+5)"
+    },
+    "Devitt Mark III (LT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTankW",
+        "Additional Names": "warden lt;warden light tank;devitt",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7s(2+5)"
+    },
+    "Devitt-Caine Mk. IV (Mortar Light Tank)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTankArtilleryW",
+        "Additional Names": "mlt",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "mortar (45m-80m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.5s (2.5m-9.45m)"
+    },
+    "Drummond Loscann 55c (ALUV)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ScoutVehicleUtilityW",
+        "Additional Names": "aluv;duck jeep;duck car;"
+    },
+    "Drummond Spitfire 100d (MG Jeep)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ScoutVehicleOffensiveW",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "7.92mm(27m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "? (30r)"
+    },
+    "Dunne Caravaner 2f (Bus)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BusW",
+        "Additional Names": "bus"
+    },
+    "Dunne Fuelrunner 2d (Fuel tanker)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckLiquidW",
+        "Additional Names": "fuel truck;warden fuel truck"
+    },
+    "Dunne Landrunner 12c (Tracked)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckMobilityW"
+    },
+    "Dunne Leatherback 2a (Armored)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckDefensiveW"
+    },
+    "Dunne Loadlugger 3c (Raw Materials truck)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckResourceW"
+    },
+    "Dunne Responder 3e (Ambulance)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AmbulanceW",
+        "Additional Names": "warden ambulance"
+    },
+    "Dunne Transport (Truck)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckW",
+        "Additional Names": "warden truck;dunne;truck"
+    },
+    "G40 “Sagittarii” (FMG)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldMGC",
+        "Additional Names": "collie fmg;fmg;field machine gun",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "12.7mm(+20%)(35m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "? (200r)"
+    },
+    "Gallagher Brigand Mk. I": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTank2W",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "30mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.0s(1.5+2.5)",
+        "Additional Names": "brig"
+    },
+    "Gallagher Highwayman Mk. III": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTank2MultiW",
+        "Additional Names": "hwm;highwayman",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "14.5mm(-50%)(30m,35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "0.5s ((5+0.5)s) (16r)",
+        "Secondary Weapon": "7.92mm(40m+5m) (50 rounds)"
+    },
+    "Gallagher Outlaw Mk. II (Cruiser)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTank2RangeW",
+        "Additional Names": "outlaw;shitlaw",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm(+20%) (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.0s(2+5)",
+        "Secondary Weapon": "7.92mm(40m+5m) (50 rounds)"
+    },
+    "H-10 “Pelekys” (LTD)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTankOffensiveC",
+        "Additional Names": "ltd",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "6.5s(2+4.5)"
+    },
+    "H-8 “Kranesca” (Fastboi)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTankMobilityC",
+        "Additional Names": "kran;kranesca;kranny",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s(2+5.5)"
+    },
+    "H5 \"Hatchet\" (LT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTankC",
+        "Additional Names": "lt;collie lt;colonial lt;colonial light tank",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s(2+5.5)"
+    },
+    "Half-Track (Javelin, HT/MGHT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "HalfTrackC",
+        "Additional Names": "jav;javelin;collie halftrack"
+    },
+    "Niska Mk. III Scar Twin (Warden Heavy HT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "HalftrackTwinW",
+        "Additional Names": "scar twin;warden heavy ht;warden heavy halftrack"
+    },
+    "Rooster Lamploader (Fuel Trailer)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrailerLiquid",
+        "Additional Names": "lamploader;fuel trailer"
+    },
+    "Rooster Tumblebox (Material Trailer)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrailerMaterial",
+        "Additional Names": "tumblebox;material trailer"
+    },
+    "Rooster Junkwagon (Resource Trailer)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrailerResource",
+        "Additional Names": "junkwagon;resource trailer"
+    },
+    "Duncan's Coin (ATR Field Gun)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldAT2W",
+        "Additional Names": "warden anti tank field gun;warden atr field gun;duncans Coin"
+    },
+    "GA-6 Cestus (Double ATR Field Gun)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldAT2C",
+        "Additional Names": "collie anti tank field gun;colonial anti tank field gun;collie atr field gun;cestus"
+    },
+    "HC-2 “Scorpion” (IST)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTank2InfantryC",
+        "Additional Names": "ist",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "2x 12.7mm(+20%)(35m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5s (200r)"
+    },
+    "HA-1 “Sagaris”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTank3C",
+        "Additional Names": "Sagaris;colonial AA tank;colonial AA LT;colonial mobile AA"
+    },
+    "Sharkey-Devitt Birdeater Mk. I": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTank3W",
+        "Additional Names": "Birdeater;warden AA tank;warden AA LT;warden mobile AA"
+    },
+    "HC-7 \"Ballista\"": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MortarTankC",
+        "Additional Names": "ballista",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "250mm (6m-25m, 40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s(2+5.5)"
+    },
+    "HH-b “Hoplite” (AHT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "HalfTrackDefensiveC",
+        "Additional Names": "hoplite;collie heavy halftrack;colonial heavy halftrack"
+    },
+    "HH-d “Peltast” (MHT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "HalfTrackArtilleryC",
+        "Additional Names": "mht;mortar halftrack",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "mortar (45m-80m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3s (2.5m-9.45m)"
+    },
+    "King Gallant Mk. II (30mm ST)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ScoutTankOffensiveW",
+        "Additional Names": "30mmST;30mm scout tank;",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "30mm(35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7s(2+5)"
+    },
+    "King Spire Mk. I (MGST)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ScoutTankW",
+        "Additional Names": "mgst;scout tank;kingspire;king spire",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "12.7mm(-36%)(35m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.5s (125r)"
+    },
+    "King Jester - Mk. I-1 (rocket ST)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ScoutTankMultiW",
+        "Additional Names": "rocket st;rocket scout tank;jester",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Shatter Missile (20m-40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5s (4 rounds) (3m-7m)"
+    },
+    "Kivela Power Wheel 80-1 (bike)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MotorcycleW"
+    },
+    "Mulloy LPC (APC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LandingCraftW",
+        "Additional Names": "warden apc"
+    },
+    "Niska Mk. I Gun Motor Carriage (HT/MGHT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "HalfTrackW",
+        "Additional Names": "warden ht;warden halftrack"
+    },
+    "Niska Mk. II Blinder (ATHT)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "HalfTrackOffensiveW",
+        "Additional Names": "atht",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm(45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "6.0s(2+4)"
+    },
+    "Noble Widow MK. XIV (HTD)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "DestroyerTankW",
+        "Additional Names": "htd;widow",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm(+75%)(40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "6.5s(2+4.5)"
+    },
+    "O'Brien V.113 Gravekeeper (Bonecar/BAC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCarATW",
+        "Additional Names": "bonecar;bac;bonewagon",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "IATRPG (35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.5s(1+3.5)"
+    },
+    "O’Brien V.101 Freeman (HAC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCar2LargeW",
+        "Additional Names": "hac",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm(35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7s(2+5)"
+    },
+    "O’Brien v.110 (AC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCarW",
+        "Additional Names": "warden armoured car;warden ac",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "7.92mm(40m,45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4s (50r)"
+    },
+    "O’Brien v.121 Highlander (TAC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCarMobilityW",
+        "Additional Names": "tac",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "7.92mm(40m,45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4s (50r)"
+    },
+    "R-1 Hauler (Truck)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckC",
+        "Additional Names": "collie truck;colonial truck;hauler;r1"
+    },
+    "R-12 - “Salus” Ambulance": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AmbulanceC",
+        "Additional Names": "collie ambulance;"
+    },
+    "R-15 - “Chariot” (Bus)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BusC"
+    },
+    "R-5 “Atlas” Hauler (Raw Materials Truck)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckResourceC"
+    },
+    "R-5b “Sisyphus” Hauler (Fast)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckMobilityC",
+        "Additional Names": "boost truck"
+    },
+    "R-9 “Speartip” Escort (MG Truck)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckOffensiveC",
+        "Additional Names": "mg truck",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "7.92mm(27m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "? (30r)"
+    },
+    "RR-3 “Stolon” Tanker (Fuel Tanker)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckLiquidC",
+        "Additional Names": "collie fuel truck;colonial fuel truck"
+    },
+    "Silverhand - Mk. IV (SvH)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTankW",
+        "Additional Names": "svh; silverhand",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s(2+5.5)",
+        "Secondary Weapon": "68mm(35m)(7.5s)"
+    },
+    "Silverhand Chieftain - Mk. VI (SvB)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTankSiegeW",
+        "Additional Names": "chieftain;svb;chief;",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "250mm (6m-25m, 40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s(2+5.5)",
+        "Secondary Weapon": "12.7mm(+20%)(35m+5m) (4s)(200r)"
+    },
+    "Swallowtail 988/127-2 (FMG)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FieldMGW",
+        "Additional Names": "warden fmg",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "12.7mm(+20%)(35m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "? (200r)"
+    },
+    "T12 “Actaeon” Tankette (MG Tankette)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TanketteC",
+        "Additional Names": "tankette",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "12.7mm(40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.5 (75r)"
+    },
+    "T20 “Ixion” Tankette (Roofette)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TanketteOffensiveC",
+        "Additional Names": "30mm tankette;roofette;",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "30mm(35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "6.5s(2+4.5)"
+    },
+    "T3 “Xiphos” (AC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCarC",
+        "Additional Names": "colonial ac;ac;armoured car",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "7.92mm(40m,45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4s (50r)"
+    },
+    "T5 “Percutio” (ATAC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCarOffensiveC",
+        "Additional Names": "atac",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "14.5mm(34.5m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4s (8r)"
+    },
+    "T8 Gemini (RPGAC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCarTwinC",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "2xRPG (40m?)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "1.5s(2r)(2 * 5.5s)"
+    },
+    "Type C - “Charon” (GB)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "GunboatC",
+        "Additional Names": "collie gb;colonial gb;colonial gunboat;collie gunboat"
+    },
+    "UV-05a “Argonaut” (Jeep)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ScoutVehicleMobilityC",
+        "Additional Names": "argo"
+    },
+    "UV-24 “Icarus” (RPG Jeep)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ScoutVehicleOffensiveC",
+        "Additional Names": "icarus;rpjeep",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "RPG(27m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "?"
+    },
+    "UV-5c “Odyssey”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ScoutVehicleUtilityC",
+        "Additional Names": "ody;collie luv"
+    },
+    "Drummond 100a (Warden LUV)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ScoutVehicleW",
+        "Additional Names": "drummond;warden luv"
+    },
+    "Noble Firebrand Mk. XVII": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "DestroyerTankFlameW",
+        "Additional Names": "flame htd",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Flamethrower (18m, 20m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s (150 rounds)"
+    },
+    "T14 “Vesta” Tankette": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TanketteFlameC",
+        "Additional Names": "flame tankette",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Flamethrower (15m, 18m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s (100 rounds)"
+    },
+    "O’Brien V.130 Wild Jack (Flame AC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCarFlameW",
+        "Additional Names": "flame ac;flame armoured car;wild jack;wildjack",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Flamethrower (15m, 18m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s (100 rounds)"
+    },
+    "H-19 “Vulcan”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightTankFlameC",
+        "Additional Names": "flame lt",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Flamethrower (18m, 20m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s (100 rounds)"
+    },
+    "DAE 3b-2 “Hades Net” (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedMultiC",
+        "Name": "DAE 3b-2 “Hades’ Net” (Unemplaced)",
+        "Additional Names": "rocket emplacement;hades net;hades net unemplaced;emplaced rocket artillery",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "HE Rocket (300m-575m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.9s (3.5s+0.4s) (8 rounds) (35m-52m)"
+    },
+    "DAE 3b-2 Hades Net (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedMultiC",
+        "Name": "DAE 3b-2 “Hades’ Net” (Emplaced)",
+        "Additional Names": "hades net (emplaced)",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "HE Rocket (300m-575m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.9s (3.5s+0.4s) (8 rounds) (35m-52m)"
+    },
+    "85V-g \"Talos\"": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTankLargeC",
+        "Additional Names": "kv2",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "75mm (35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s (3.5s + 2s)"
+    },
+    "Cullen Predator Mk. III": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "SuperTankW",
+        "Additional Names": "warden sht;sht;predator;warden super heavy tank;super heavy tank",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "95mm (+25%) (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s (5.5s + 2s)",
+        "Secondary Weapon": "2x Grenade Launcher (40m) (3s) (4 rounds)"
+    },
+    "945g “Stygian Bolt”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeFieldATC",
+        "Additional Names": "styg;stygian",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "95mm (42.5m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.5s (3s + 1.5s)"
+    },
+    "Balfour Stockade 75mm": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeFieldCannonW",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "75mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.35s (3s + 1.35s)"
+    },
+    "Gallagher Thornfall Mk. VI": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTank2IndirectW",
+        "Additional Names": "bonelaw;",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "ATIRPG (13m-30m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "6.3s (0.8s + 5.5s) (8rounds)",
+        "Secondary Weapon": "7.92mm(40m,45m) (4s) (50 rounds)"
+    },
+    "Niska-Rycker Mk. IX Skycaller": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "HalfTrackMultiW",
+        "Additional Names": "rocket halftrack;rocket ht",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Incendiary Rocket (275-350m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.9s (3.5s+0.4s) (17 rounds) (37.5m-60m)"
+    },
+    "T13 “Deioneus” Rocket Battery": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TanketteMultiC",
+        "Additional Names": "rocket tankette;fire rocket tankette;rockette",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Incendiary Rocket (350m-400m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.9s (3.5s+0.4s) (9 rounds) (41.5m-57.5m)"
+    },
+    "R-17 “Retiarius” Skirmisher": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TruckMultiC",
+        "Additional Names": "rocket truck;katyusha;retariatus;retairus",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "HE Rocket (375-500m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.9s (3.5s+0.4s) (16 rounds) (37.5m-51m)"
+    },
+    "Rycker 4/3-F Wasp Nest": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeFieldMultiW",
+        "Additional Names": "field rocket artillery",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Incendiary Rocket (375-450m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.4s (5s+0.4s) (12 rounds) (37.5-60m)"
+    },
+    "O-75b \"Ares\"": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "SuperTankC",
+        "Additional Names": "colonial sht;collie sht",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "2x 75mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s (5.5s+2s)"
+    },
+    "Aegis Steelbreaker K5a": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrainCombatCarC",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s (5.5s+2s)",
+        "Secondary Weapon": "2x 12.7mm (40m) (5.5s) (75r)"
+    },
+    "Flood Mk. IX Stain": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BattleTankHeavyArtilleryW",
+        "Additional Names": "warden spg;stain;spg"
+    },
+    "Battle Tank Flood": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BattleTankW",
+        "Additional Names": "warden bt;flood bt;flood;bt",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "75mm (35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s (5.5s+2s)",
+        "Secondary Weapon": "12.7mm(-33%)(35m,40m)(3.5s)(125r)"
+    },
+    "Battle Tank Lance": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BattleTankC",
+        "Additional Names": "collie bt;colonial bt;lance;lance-36",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "75mm (35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s (5.5s+2s)",
+        "Secondary Weapon": "12.7mm(+20%)(35m,40m)(4.5s)(200r)"
+    },
+    "Lance-46 Sarissa": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BattleTankHeavyArtilleryC",
+        "Additional Names": "collie spg;colonial spg;sarissa"
+    },
+    "O’Brien Warsmith v.215": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrainCombatCarW",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "2x 40mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s(5.5s+2s)"
+    },
+    "BMS Black Bolt": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrainEngine",
+        "Additional Names": "train;locomotive;train head"
+    },
+    "BMS Holdout": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrainInfantry"
+    },
+    "Tempest Cannon RA-2": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrainLRArtillery",
+        "Additional Names": "rsc;rail cannon;rail sc",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "300mm (350-500m)"
+    },
+    "BMS Rockhold": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrainCoal",
+        "Additional Names": "coal cart"
+    },
+    "BMS Longrider": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrainFlatbed",
+        "Additional Names": "train flatbed;train cart;flatbed car;longrider"
+    },
+    "BMS Bloodtender (medical train car)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrainHospital",
+        "Additional Names": "medical train car;train hospital;blood tender"
+    },
+    "OilTanker": {
+        "ObjectType": "Vehicles",
+        "Name": "OilTanker",
+        "Cost": "-",
+        "Health": "1125",
+        "Armour Health": "0",
+        "Min Base Penetration Chance": "1",
+        "Max Base Penetration Chance": "1",
+        "Mitigation Type": "LightVehicle",
+        "Disable Level": "0.875",
+        "Repair Cost": "100",
+        "Slots": "2"
+    },
+    "BMS Stowheel (small shipping container cart)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "SmallTrainShipping",
+        "Additional Names": "small container cart;container cart"
+    },
+    "SmallTrainEngine": {
+        "ObjectType": "Vehicles",
+        "Name": "SmallTrainEngine",
+        "Additional Names": "small gauge train;small train",
+        "Cost": "-",
+        "Health": "1650",
+        "Armour Health": "0",
+        "Min Base Penetration Chance": "1",
+        "Max Base Penetration Chance": "1",
+        "Mitigation Type": "Tier1Tank",
+        "Disable Level": "0.75",
+        "Repair Cost": "100",
+        "Slots": "1"
+    },
+    "BMS Roadhouse": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "TrainCaboose",
+        "Additional Names": "caboose"
+    },
+    "SmallTrainDump": {
+        "ObjectType": "Vehicles",
+        "Name": "SmallTrainDump",
+        "Cost": "-",
+        "Health": "900",
+        "Armour Health": "0",
+        "Min Base Penetration Chance": "1",
+        "Max Base Penetration Chance": "1",
+        "Mitigation Type": "Tier1Tank",
+        "Disable Level": "0.75",
+        "Repair Cost": "100",
+        "Slots": "25"
+    },
+    "SmallTrainResourcePlatform": {
+        "ObjectType": "Vehicles",
+        "Name": "SmallTrainResourcePlatform",
+        "Cost": "-",
+        "Health": "900",
+        "Armour Health": "0",
+        "Min Base Penetration Chance": "1",
+        "Max Base Penetration Chance": "1",
+        "Mitigation Type": "Tier1Tank",
+        "Disable Level": "0.75",
+        "Repair Cost": "100",
+        "Slots": "1"
+    },
+    "BMS - Overseer Sky-Hauler (Large Crane)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeCrane",
+        "Additional Names": "large crane;sky hauler;big facility crane"
+    },
+    "Battle Tank Destoyer Hasta": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BattleTankATC",
+        "Additional Names": "btd;hasta;lance-25",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "94.5mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "8.5s (6.5s + 2s)"
+    },
+    "O'Brien V.190 Knave (GAC)": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCar2TwinW",
+        "Additional Names": "gac;grenade launcher armoured car;knave",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Grenade Launcher (???)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "0s?(2r)(2s)"
+    },
+    "O'Brien v.200 Squire": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "ArmoredCar2MultiW",
+        "Additional Names": "rocket armored car",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "3C-High Explosive Rocket (375-500m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.5s (10 rounds) (39-51m)"
+    },
+    "Silverhand Lordscar Mk. X": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumTankATW",
+        "Additional Names": "lordscar;std",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "94.5mm(-31%)(40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "8.5s(2+6.5s)"
+    },
+    "Grenade Launcher Tripod": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedGrenadeLauncherTC",
+        "Name": "Grenade Launcher Tripod",
+        "Cost": "40",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "Grenade Launcher (40m?)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "0.5s(4r)(3s)"
+    },
+    "Deployed Air Raid Siren": {
+        "ObjectType": "Tripods",
+        "Name": "Deployed Air Raid Siren",
+        "Cost": "20",
+        "Health": "1200",
+        "Armour Health": "0",
+        "Min Base Penetration Chance": "1",
+        "Max Base Penetration Chance": "1",
+        "Mitigation Type": "Tier1Tank",
+        "Disable Level": "0",
+        "Repair Cost": "20",
+        "Slots": "3"
+    },
+    "Battle Tank Juggernaut": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "BattleTankDefensiveW",
+        "Additional Names": "jugg;flame bt;juggernaut",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "75mm (35m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "7.5s (5.5s+2s)",
+        "Secondary Weapon": "Flamethrower (18m, 20m) 5.5s (150 rounds)"
+    },
+    "20mm Anti Infantry Flak Gun (EMG) (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedInfantryW",
+        "Name": "20mm Anti Infantry Flak Gun (EMG) (Unemplaced)",
+        "Additional Names": "warden emg;emg;leary snare trap;warden emg unemplaced;emg unemplaced;leary snare trap unemplaced",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "20mm (+20%) (40m,45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.5s (200r)"
+    },
+    "20mm Anti Infantry Flak Gun (EMG) (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedInfantryW",
+        "Name": "20mm Anti Infantry Flak Gun (EMG) (Emplaced)",
+        "Additional Names": "warden emg emplaced;emg emplaced",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "20mm (+20%) (40m,45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3.5s (200r)"
+    },
+    "50-500 \"Thunderbolt\" Cannon (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedHeavyArtilleryC",
+        "Name": "50-500 \"Thunderbolt\" Cannon (Unemplaced)",
+        "Additional Names": "collie 150;thunderbolt 150mm;thunderbolt",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "150mm(200m-350m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s"
+    },
+    "50-500 \"Thunderbolt\" Cannon (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedHeavyArtilleryC",
+        "Name": "50-500 \"Thunderbolt\" Cannon (Emplaced)",
+        "Additional Names": "collie 150 emplaced;thunderbolt 150mm emplaced",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "150mm(200m-350m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s"
+    },
+    "DAE 5b \"Zeal\" (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedAircraftC",
+        "Name": "DAE 5b \"Zeal\" (Unemplaced)",
+        "Additional Names": "colonial flak;Zeal;",
+        "Mitigation Type": "Tier1Structure"
+    },
+    "DAE 5b \"Zeal\" (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedAircraftC",
+        "Name": "DAE 5b \"Zeal\" (Emplaced)",
+        "Additional Names": "colonial flak Emplaced;Zeal emplaced",
+        "Mitigation Type": "Tier1Structure"
+    },
+    "68mm Anti-Tank Cannon (EAT) (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedATW",
+        "Name": "68mm Anti-Tank Cannon (EAT) (Unemplaced)",
+        "Additional Names": "eat;",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "2.5s"
+    },
+    "68mm Anti-Tank Cannon (EAT) (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedATW",
+        "Name": "68mm Anti-Tank Cannon (EAT) (Emplaced)",
+        "Additional Names": "eat emplaced",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "68mm (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "2.5s"
+    },
+    "Huber Exalt 150mm (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedHeavyArtilleryW",
+        "Name": "Huber Exalt 150mm (Unemplaced)",
+        "Additional Names": "warden 150;exalt;exalt;huber",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "150mm(100m-300m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.5s"
+    },
+    "Huber Exalt 150mm (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedHeavyArtilleryW",
+        "Name": "Huber Exalt 150mm (Emplaced)",
+        "Additional Names": "warden 150 emplaced;exalt emplaced;huber emplaced",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "150mm(100m-300m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.5s"
+    },
+    "Leary AA-70 Bolas (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedAircraftW",
+        "Name": "Leary AA-70 Bolas (Unemplaced)",
+        "Additional Names": "warden flak;leary bolas;Bolas;",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "150mm(100m-300m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.5s"
+    },
+    "Leary AA-70 Bolas (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedAircraftW",
+        "Name": "Leary AA-70 Bolas (Emplaced)",
+        "Additional Names": "warden flak Emplaced;leary bolas;Bolas Emplaced;",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "150mm(100m-300m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.5s"
+    },
+    "Huber Lariat 120mm (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedLightArtilleryW",
+        "Name": "Huber Lariat 120mm (Unemplaced)",
+        "Additional Names": "warden 120;lariat",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "120mm(100m-300m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.5s"
+    },
+    "Huber Lariat 120mm (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedLightArtilleryW",
+        "Name": "Huber Lariat 120mm (Emplaced)",
+        "Additional Names": "warden 120 emplaced;lariat emplaced",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "120mm(100m-300m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "4.5s"
+    },
+    "DAE 1o-3 “Polybolos” (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedIndirectC",
+        "Name": "DAE 1o-3 “Polybolos” (Unemplaced)",
+        "Additional Names": "beat;polybolos;beat unemplaced;polybolos unemplaced",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "ATIRPG (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3s (2 rounds)"
+    },
+    "DAE 1o-3 “Polybolos” (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedIndirectC",
+        "Name": "DAE 1o-3 “Polybolos” (Emplaced)",
+        "Additional Names": "beat emplaced;polybolos emplaced",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "ATIRPG (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3s (2 rounds)"
+    },
+    "DAE 2a-1 “Ruptura” (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedCannonLargeC",
+        "Name": "DAE 2a-1 “Ruptura” (Unemplaced)",
+        "Additional Names": "ruptura",
+        "Cost": "-",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "75mm (+35%) (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3s"
+    },
+    "DAE 2a-1 “Ruptura” (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedCannonLargeC",
+        "Name": "DAE 2a-1 “Ruptura” (Emplaced)",
+        "Additional Names": "ruptura emplaced",
+        "Cost": "-",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "75mm (+35%) (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3s"
+    },
+    "Huber Starbreaker 94.5mm (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedATLargeW",
+        "Name": "Huber Starbreaker 94.5mm (Unemplaced)",
+        "Additional Names": "starbreaker",
+        "Cost": "-",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "95mm (+50%) (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3s"
+    },
+    "Huber Starbreaker 94.5mm (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedATLargeW",
+        "Name": "Huber Starbreaker 94.5mm (Emplaced)",
+        "Additional Names": "starbreaker emplaced",
+        "Cost": "-",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "95mm (+50%) (45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3s"
+    },
+    "DAE 1b-2 “Serra” (Unemplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": false,
+        "Dev Name": "EmplacedInfantryC",
+        "Name": "DAE 1b-2 “Serra” (Unemplaced)",
+        "Additional Names": "collie emg;triple emg;collie emg unemplaced;triple emg unemplaced;serra unemplaced;serra",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "20mm (+20%) (40m,45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "6s (300 rounds)"
+    },
+    "DAE 1b-2 “Serra” (Emplaced)": {
+        "ObjectType": "Emplacements",
+        "_emplaced": true,
+        "Dev Name": "EmplacedInfantryC",
+        "Name": "DAE 1b-2 “Serra” (Emplaced)",
+        "Additional Names": "collie emg emplaced;triple emg emplaced;serra emplaced",
+        "Mitigation Type": "Tier1Structure",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "20mm (+20%) (40m,45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "6s (300 rounds)"
+    },
+    "Cutler Foebreaker (Double RPG)": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedRPGTW",
+        "Name": "Cutler Foebreaker (Double RPG)",
+        "Cost": "40",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "RPG(35m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "1.5s(2r)(2 * 4s)"
+    },
+    "Infantry Support Gun (ISG)": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedISG",
+        "Name": "Infantry Support Gun (ISG)",
+        "Additional Names": "30mmgun;moidawg gun;",
+        "Cost": "30",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "30mm(40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3s(1+2)"
+    },
+    "Lamentum (HMG)": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedMGTC",
+        "Name": "Lamentum (HMG)",
+        "Cost": "30",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "12.7mm(+50%)(37.5m, 45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "?(250r)(2s+5s)"
+    },
+    "Malone Ratcatcher (HMG)": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedMGTW",
+        "Name": "Malone Ratcatcher (HMG)",
+        "Cost": "30",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "12.7mm(37.5m,45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "?(175r)(2s+4.5s)"
+    },
+    "Mounted Bonesaw (MBSAW)": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedATRPGTW",
+        "Name": "Mounted Bonesaw (MBSAW)",
+        "Cost": "40",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "IATRPG(35m, 40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "3s(0.5+2.5)"
+    },
+    "Typhon ra.VII (HVATR)": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedATRifleTC",
+        "Name": "Typhon ra.VII (HVATR)",
+        "Cost": "30",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "14.5mm(+50%)(34.5m,40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "2s(10r)(3.5s)"
+    },
+    "Wind Sock": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedWindsockT",
+        "Name": "Wind Sock",
+        "Additional Names": "windsock",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "why are u looking at data of a wind sock",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "its a wind sock"
+    },
+    "Anti-Tank Rifle Pillbox": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATPillbox",
+        "Name": "Anti-Tank Rifle Pillbox",
+        "Additional Names": "at pillbox"
+    },
+    "Aircraft Crate (packaged frame)": {
+        "ObjectType": "Structures",
+        "Dev Name": "AircraftCrate",
+        "Name": "Aircraft Crate",
+        "Additional Names": "packaged aircraft frame;aircraft crate",
+        "Mitigation Type": "Tier2Structure"
+    },
+    "Barbed Wire Wall": {
+        "ObjectType": "Structures",
+        "Dev Name": "BarbedWireWallSpline",
+        "Name": "Barbed Wire Wall",
+        "Additional Names": "wire fence",
+        "Mitigation Type": "Tier2BStructure"
+    },
+    "Border base": {
+        "ObjectType": "Structures",
+        "Dev Name": "BorderBase",
+        "Name": "Border base",
+        "Additional Names": "borderbase"
+    },
+    "Anti-Air Gun": {
+        "ObjectType": "Structures",
+        "Dev Name": "AAGunAI",
+        "Name": "Anti-Air Gun",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Coastal Gun": {
+        "ObjectType": "Structures",
+        "Dev Name": "CoastalGun",
+        "Name": "Coastal Gun",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Component Mine": {
+        "ObjectType": "Structures",
+        "Dev Name": "ComponentMine",
+        "Name": "Component Mine"
+    },
+    "Concrete Mixer": {
+        "ObjectType": "Structures",
+        "Dev Name": "ConcreteMixer",
+        "Name": "Concrete Mixer"
+    },
+    "Construction Equipment": {
+        "ObjectType": "Structures",
+        "Dev Name": "ConstructionEquipment",
+        "Name": "Construction Equipment"
+    },
+    "Construction Yard": {
+        "ObjectType": "Structures",
+        "Dev Name": "ConstructionYard",
+        "Name": "Construction Yard",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Deployed Listening Kit": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedListeningKit",
+        "Name": "Deployed Listening Kit"
+    },
+    "Deployed Tripod": {
+        "ObjectType": "Tripods",
+        "Dev Name": "DeployedTripod",
+        "Name": "Deployed Tripod",
+        "Additional Names": "tripod"
+    },
+    "Forward Base (Husk) (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "DestroyedForwardBase1",
+        "Name": "Forward Base (Husk) (T1)",
+        "Additional Names": "fob husk;encampment husk"
+    },
+    "Bridge": {
+        "ObjectType": "Structures",
+        "Dev Name": "Drawbridge",
+        "Name": "Bridge",
+        "Health": "4200",
+        "Mitigation Type": "Tier2BStructure",
+        "Rmat cost": "0",
+        "Bmat cost": "250",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "300",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "0",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "Engineering Center": {
+        "ObjectType": "Structures",
+        "Dev Name": "EngineeringCenter",
+        "Name": "Engineering Center",
+        "Additional Names": "ec",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Factory": {
+        "ObjectType": "Structures",
+        "Dev Name": "Factory",
+        "Name": "Factory",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Large Bridge": {
+        "ObjectType": "Structures",
+        "Dev Name": "DrawbridgeC",
+        "Name": "Large Bridge",
+        "Additional Names": "large bridge;big bridge;concrete bridge",
+        "Mitigation Type": "Tier2BStructure"
+    },
+    "Field Bridge": {
+        "ObjectType": "Structures",
+        "Dev Name": "FieldBridge",
+        "Name": "Field Bridge"
+    },
+    "Field Hospital": {
+        "ObjectType": "Structures",
+        "Dev Name": "FieldHospital",
+        "Name": "Field Hospital"
+    },
+    "Fire Pit": {
+        "ObjectType": "Structures",
+        "Dev Name": "FirePit",
+        "Name": "Fire Pit",
+        "Health": "400",
+        "Mitigation Type": "Nomitigation",
+        "Rmat cost": "0",
+        "Bmat cost": "35",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "24",
+        "DecayDurationHours": "24",
+        "RepairCost": "35",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "0",
+        "RamDamageReceivedFlags": "1",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "FALSE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "Field Range (T2 fire pit)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FirePitT2",
+        "Name": "Field Range (T2 fire pit)",
+        "Additional Names": "trashcan; T2 fire pit"
+    },
+    "Forward Base (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ForwardBase1",
+        "Name": "Forward Base",
+        "Additional Names": "fob;encampment"
+    },
+    "Garage": {
+        "ObjectType": "Structures",
+        "Dev Name": "Garage",
+        "Name": "Garage",
+        "Health": "2000",
+        "Mitigation Type": "Tier3Structure",
+        "Rmat cost": "0",
+        "Bmat cost": "400",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "400",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "15",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "Gate (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "GateT1",
+        "Name": "Gate (T1)",
+        "Additional Names": "gate t1"
+    },
+    "Gate (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "GateT2",
+        "Name": "Gate (T2)",
+        "Additional Names": "gate t2"
+    },
+    "Gate (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "GateT3",
+        "Name": "Gate (T3)",
+        "Additional Names": "gate t3"
+    },
+    "Crow’s Foot Minefield (AP minefield)": {
+        "ObjectType": "Structures",
+        "Dev Name": "InfantryMineSpline",
+        "Name": "Crow’s Foot Minefield (AP minefield)",
+        "Additional Names": "ap mine field;ap minefield;infantry minefield"
+    },
+    "Abisme AT-99 Minefield (AT minefield)": {
+        "ObjectType": "Structures",
+        "Dev Name": "InfantryMineSpline",
+        "Name": "Abisme AT-99 Minefield (AT minefield)",
+        "Additional Names": "at mine field;at minefield;antitank minefield"
+    },
+    "Crespine Netting": {
+        "ObjectType": "Structures",
+        "Dev Name": "WaterWallSplineT1",
+        "Name": "Crespine Netting",
+        "Additional Names": "crespine netting;torpedo netting;torpedo net;torp net"
+    },
+    "E680-S Rudder Lock Minefield (deep water minefield)": {
+        "ObjectType": "Structures",
+        "Dev Name": "WaterMineSpline",
+        "Name": "E680-S Rudder Lock Minefield",
+        "Additional Names": "Rudder Lock minefield;Rudder Lock mine field;deep water mine field;deep water minefield;deep seamine field"
+    },
+    "E681-B Hullbreaker Minefield (surface water minefield)": {
+        "ObjectType": "Structures",
+        "Dev Name": "SurfaceWaterMineSpline",
+        "Name": "E681-B Hullbreaker Minefield",
+        "Additional Names": "hullbreaker minefield;hullbreaker mine field;surface water mine field;surface water minefield;surface seamine field"
+    },
+    "Hospital": {
+        "ObjectType": "Structures",
+        "Dev Name": "Hospital",
+        "Name": "Hospital",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Keep": {
+        "ObjectType": "Structures",
+        "Dev Name": "Keep",
+        "Name": "Keep",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Mass Production Factory": {
+        "ObjectType": "Structures",
+        "Dev Name": "MassProduction",
+        "Name": "Mass Production Factory",
+        "Additional Names": "mpf",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Machine Gun Pillbox": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGPillbox",
+        "Name": "Machine Gun Pillbox",
+        "Additional Names": "mg pillbox;mg pill;"
+    },
+    "Observation Tower": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationTower",
+        "Name": "Observation Tower",
+        "Additional Names": "obs tower"
+    },
+    "Oil Well": {
+        "ObjectType": "Structures",
+        "Dev Name": "OilWell",
+        "Name": "Oil Well",
+        "Health": "1000",
+        "Mitigation Type": "Tier2Structure",
+        "Rmat cost": "0",
+        "Bmat cost": "200",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "200",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "15",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "FALSE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "Refinery": {
+        "ObjectType": "Structures",
+        "Dev Name": "Refinery",
+        "Name": "Refinery",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Small Relic Base": {
+        "ObjectType": "Structures",
+        "Dev Name": "RelicBase1",
+        "Name": "Small Relic Base",
+        "Additional Names": "small relic",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Medium Relic Base": {
+        "ObjectType": "Structures",
+        "Dev Name": "RelicBase2",
+        "Name": "Medium Relic Base",
+        "Additional Names": "medium relic;med relic",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Large Relic Base": {
+        "ObjectType": "Structures",
+        "Dev Name": "RelicBase3",
+        "Name": "Large Relic Base",
+        "Additional Names": "large relic",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Resource Container": {
+        "ObjectType": "Structures",
+        "Dev Name": "ResourceContainer",
+        "Name": "Resource Container",
+        "Mitigation Type": "Tier1Structure"
+    },
+    "Rifle Pillbox": {
+        "ObjectType": "Structures",
+        "Dev Name": "RiflePillbox",
+        "Name": "Rifle Pillbox"
+    },
+    "A0E-9 Rocket Platform": {
+        "ObjectType": "Structures",
+        "Dev Name": "RocketSite",
+        "Name": "A0E-9 Rocket Platform",
+        "Additional Names": "nuke site;nuke platform;nuke;rocket",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "A0E-9 Rocket Platform Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "RocketSite",
+        "Name": "A0E-9 Rocket Platform Husk",
+        "Additional Names": "nuke site husk;nuke platform husk;",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Navy Pier": {
+        "ObjectType": "Structures",
+        "Name": "Navy Pier",
+        "Additional Names": "pier",
+        "Health": "1500",
+        "Mitigation Type": "Tier2BStructure",
+        "Bmat cost": "0",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "StructuralIntegrity": "1",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "Sandbag Wall": {
+        "ObjectType": "Structures",
+        "Dev Name": "SandbagFullSpline",
+        "Name": "Sandbag Wall"
+    },
+    "Dragon's Teeth": {
+        "ObjectType": "Structures",
+        "Dev Name": "Tier3BStructure",
+        "Name": "Dragon's Teeth",
+        "Health": "3000",
+        "Mitigation Type": "Tier3BStructure",
+        "Rmat cost": "0",
+        "Bmat cost": "0",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "3",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "66",
+        "DecayDurationHours": "40",
+        "RepairCost": "30",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "0",
+        "RamDamageReceivedFlags": "1",
+        "bCanBeHarvested": "TRUE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "Sandbag Cover": {
+        "ObjectType": "Structures",
+        "Dev Name": "SandbagHalfSpline",
+        "Name": "Sandbag Cover"
+    },
+    "Salvage Mine": {
+        "ObjectType": "Structures",
+        "Dev Name": "ScrapMine",
+        "Name": "Salvage Mine",
+        "Additional Names": "scrap mine"
+    },
+    "Seaport": {
+        "ObjectType": "Structures",
+        "Dev Name": "Seaport",
+        "Name": "Seaport",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Naval Hull Segments": {
+        "ObjectType": "Structures",
+        "Dev Name": "ShippingContainer",
+        "Name": "Naval Hull Segments",
+        "Additional Names": "hull segment",
+        "Mitigation Type": "Tier2Structure"
+    },
+    "Naval Shell Plating": {
+        "ObjectType": "Structures",
+        "Dev Name": "ShippingContainer",
+        "Name": "Naval Shell Plating",
+        "Additional Names": "shell plating",
+        "Mitigation Type": "Tier2Structure"
+    },
+    "Naval Turbine Components": {
+        "ObjectType": "Structures",
+        "Dev Name": "ShippingContainer",
+        "Name": "Naval Turbine Components",
+        "Additional Names": "turbine Component;turbine",
+        "Mitigation Type": "Tier2Structure"
+    },
+    "A0E-9 Rocket Booster": {
+        "ObjectType": "Structures",
+        "Dev Name": "RocketPartBottom",
+        "Name": "A0E-9 Rocket Booster",
+        "Additional Names": "nuke booster"
+    },
+    "A0E-9 Rocket Body": {
+        "ObjectType": "Structures",
+        "Dev Name": "RocketPartCenter",
+        "Name": "A0E-9 Rocket Body",
+        "Additional Names": "nuke body"
+    },
+    "A0E-9 Rocket Warhead": {
+        "ObjectType": "Structures",
+        "Dev Name": "RocketPartTop",
+        "Name": "A0E-9 Rocket Warhead",
+        "Additional Names": "nuke warhead"
+    },
+    "Construction Parts": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortConstructionPart",
+        "Name": "Construction Parts"
+    },
+    "Underground Fortress Parts": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortGarrisonStationPart",
+        "Name": "Underground Fortress Parts"
+    },
+    "Intelligence Center Parts": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortIntelCenterPart",
+        "Name": "Intelligence Center Parts"
+    },
+    "Storm Cannon Parts": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortLRArtilleryPart",
+        "Name": "Storm Cannon Parts"
+    },
+    "Aircraft Radar Parts": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortLargeRadarPart",
+        "Name": "Aircraft Radar Parts"
+    },
+    "Structure Parts": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortStructurePart",
+        "Name": "Structure Parts"
+    },
+    "Weather Station Parts": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortWeatherStationPart",
+        "Name": "Weather Station Parts"
+    },
+    "Shipping Container": {
+        "ObjectType": "Structures",
+        "Dev Name": "ShippingContainer",
+        "Name": "Shipping Container",
+        "Mitigation Type": "Tier1Structure"
+    },
+    "Liquid Container": {
+        "ObjectType": "Structures",
+        "Dev Name": "FuelContainer",
+        "Name": "Liquid Container",
+        "Additional Names": "fuel container",
+        "Health": "1000",
+        "Mitigation Type": "Tier1Structure",
+        "Rmat cost": "0",
+        "Bmat cost": "100",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "12.000001",
+        "DecayDurationHours": "24",
+        "RepairCost": "100",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "2",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "FALSE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "Shipyard": {
+        "ObjectType": "Structures",
+        "Dev Name": "Shipyard",
+        "Name": "Shipyard",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Dry Dock": {
+        "ObjectType": "Structures",
+        "Dev Name": "Shipyard",
+        "Name": "Dry Dock",
+        "Additional Names": "drydock",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Dry Dock Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "Shipyard",
+        "Name": "Dry Dock Husk",
+        "Additional Names": "drydock husk",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Offshore Platform": {
+        "ObjectType": "Structures",
+        "Dev Name": "Shipyard",
+        "Name": "Offshore Platform",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Small Shipping Container": {
+        "ObjectType": "Structures",
+        "Dev Name": "SmallShippingContainer",
+        "Name": "Small Shipping Container",
+        "Health": "1000",
+        "Mitigation Type": "Tier1Structure",
+        "Rmat cost": "0",
+        "Bmat cost": "100",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "12.000001",
+        "DecayDurationHours": "24",
+        "RepairCost": "100",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "15",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "Depot Crane": {
+        "ObjectType": "Structures",
+        "Dev Name": "DepotCrane",
+        "Name": "Depot Crane",
+        "Health": "1000",
+        "Mitigation Type": "Tier3Structure",
+        "Rmat cost": "0",
+        "Bmat cost": "100",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "100",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "0",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "Storage Box": {
+        "ObjectType": "Structures",
+        "Dev Name": "StorageBox",
+        "Name": "Storage Box",
+        "Mitigation Type": "Tier1Structure"
+    },
+    "Storage Depot": {
+        "ObjectType": "Structures",
+        "Dev Name": "StorageFacility",
+        "Name": "Storage Depot",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Aircraft Depot": {
+        "ObjectType": "Structures",
+        "Dev Name": "AircraftDepot",
+        "Name": "Aircraft Depot",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Aircraft Hangar": {
+        "ObjectType": "Structures",
+        "Dev Name": "AircraftFactory",
+        "Name": "Aircraft Hangar",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Aircraft Runway (Tier 1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "AircraftRunwayT1",
+        "Name": "Aircraft Runway (Tier 1)",
+        "Additional Names": "t1 runway;runway t1;airfield t1;t1 airfield"
+    },
+    "Aircraft Runway (Tier 2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "AircraftRunwayT2",
+        "Name": "Aircraft Runway (Tier 2)",
+        "Additional Names": "t2 runway;runway t2;runway;airfield t2;t2 airfield;airfield"
+    },
+    "Infantry Support Gun Pillbox (ISG Pill)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATPillbox",
+        "Name": "Infantry Support Gun Pillbox (ISG Pill)",
+        "Additional Names": "isg pillbox;isg pill"
+    },
+    "Sulfur Mine": {
+        "ObjectType": "Structures",
+        "Dev Name": "SulfurMine",
+        "Name": "Sulfur Mine"
+    },
+    "Vehicle Crate": {
+        "ObjectType": "Structures",
+        "Dev Name": "VehicleCrate",
+        "Name": "Vehicle Crate",
+        "Mitigation Type": "Tier1Structure"
+    },
+    "Vehicle Factory": {
+        "ObjectType": "Structures",
+        "Dev Name": "VehicleFactory",
+        "Name": "Vehicle Factory",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Wall (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "WallSplineT1",
+        "Name": "Wall (T1)",
+        "Additional Names": "wall t1"
+    },
+    "Wall (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "WallSplineT2",
+        "Name": "Wall (T2)",
+        "Additional Names": "wall t2"
+    },
+    "Wall (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "WallSplineT3",
+        "Name": "Wall (T3)",
+        "Additional Names": "wall t3",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Watchtower": {
+        "ObjectType": "Structures",
+        "Dev Name": "WatchTower",
+        "Name": "Watchtower",
+        "Additional Names": "wt;watch tower",
+        "Mitigation Type": "Tier1Structure"
+    },
+    "Wood bridge": {
+        "ObjectType": "Structures",
+        "Dev Name": "WoodBridge",
+        "Name": "Wood bridge",
+        "Health": "1200",
+        "Mitigation Type": "Tier2BStructure",
+        "Rmat cost": "0",
+        "Bmat cost": "150",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "150",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "0",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "TrainBridge": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrainBridgeA",
+        "Name": "Train Bridge",
+        "Additional Names": "rail bridge;trainbridge;train bridge",
+        "Mitigation Type": "Tier2BStructure"
+    },
+    "Maintenance Tunnel": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilitySupplyStation",
+        "Name": "Maintenance Tunnel",
+        "Additional Names": "maintenance tunnel",
+        "Health": "3000",
+        "Mitigation Type": "Tier2Structure",
+        "DecayStartHours": "38",
+        "DecayDurationHours": "24",
+        "RepairCost": "100",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "1",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "FALSE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "FALSE"
+    },
+    "FacilityPipe": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityPipe",
+        "Name": "Facility Pipe",
+        "Additional Names": "pipe"
+    },
+    "Liquid Silo": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilitySiloOil",
+        "Name": "Liquid Silo",
+        "Additional Names": "oil silo;fuel silo"
+    },
+    "FacilityPipeUnderground": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityPipeUnderground",
+        "Name": "FacilityPipeUnderground",
+        "Additional Names": "underground pipe"
+    },
+    "Railway Track": {
+        "ObjectType": "Structures",
+        "Dev Name": "RailTrackSpline",
+        "Name": "Railway Track",
+        "Additional Names": "rail;train track;large rail"
+    },
+    "PowerPole": {
+        "ObjectType": "Structures",
+        "Dev Name": "PowerPole",
+        "Name": "PowerPole",
+        "Additional Names": "power pole"
+    },
+    "Concrete Foundation (all sizes)": {
+        "ObjectType": "Structures",
+        "Dev Name": "Foundation012x2T3",
+        "Name": "Concrete Foundation (all sizes)",
+        "Additional Names": "concrete foundation;concrete foundation 2x2;conc foundation"
+    },
+    "Material Pallet": {
+        "ObjectType": "Structures",
+        "Dev Name": "MaterialPlatform",
+        "Name": "Material Pallet",
+        "Additional Names": "pallet"
+    },
+    "Materials Factory": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityRefinery1",
+        "Name": "Materials Factory"
+    },
+    "Oil Refinery": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityRefineryOil",
+        "Name": "Oil Refinery"
+    },
+    "Coal Refinery": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityRefineryCoal",
+        "Name": "Coal Refinery"
+    },
+    "Metalworks Factory": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityRefinery2",
+        "Name": "Metalworks Factory",
+        "Additional Names": "metalworks factory;"
+    },
+    "Metalworks Factory Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityRefinery2",
+        "Name": "Metalworks Factory Husk"
+    },
+    "Light Vehicle Assembly Station": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityVehicleFactory1",
+        "Name": "Light Vehicle Assembly Station",
+        "Additional Names": "small pad"
+    },
+    "Light Vehicle Assembly Station Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityVehicleFactory1Destroyed",
+        "Name": "Light Vehicle Assembly Station Husk",
+        "Additional Names": "small pad husk"
+    },
+    "Heavy Assembly Station": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityVehicleFactory2",
+        "Name": "Heavy Assembly Station",
+        "Additional Names": "bt pad;sht pad;large assembly station;large pad"
+    },
+    "Heavy Assembly Station Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityVehicleFactory2",
+        "Name": "Heavy Assembly Station Husk",
+        "Additional Names": "bt pad husk;sht pad husk;large assembly station husk;large pad husk"
+    },
+    "Stationary Harvester (Scrap)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityMineResource1",
+        "Name": "Stationary Harvester (Scrap)"
+    },
+    "Stationary Harvester (Components)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityMineResource2",
+        "Name": "Stationary Harvester (Components)"
+    },
+    "Stationary Harvester (Sulfur)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityMineResource3",
+        "Name": "Stationary Harvester (Sulfur)"
+    },
+    "Stationary Harvester (Coal)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityMineResource4",
+        "Name": "Stationary Harvester (Coal)"
+    },
+    "Facility Oil Well": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityMineOil",
+        "Name": "Facility Oil Well"
+    },
+    "Water Pump": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityMineWater",
+        "Name": "Water Pump"
+    },
+    "Power Plant": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityPowerDiesel",
+        "Name": "Power Plant",
+        "Additional Names": "diesel power plant;oil power plant;coal power plant"
+    },
+    "Power Plant Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityPowerDieselDestroyed",
+        "Name": "Power Plant Husk",
+        "Additional Names": "diesel power plant husk;oil power plant husk;coal power plant husk"
+    },
+    "Power Station": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityPowerOil",
+        "Name": "Power Station"
+    },
+    "Power Station Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityPowerOilDestroyed",
+        "Name": "Power Station Husk"
+    },
+    "Ammunition Factory": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityFactoryAmmo",
+        "Name": "Ammunition Factory",
+        "Additional Names": "ammo fac;large shell factory;lsf;Rocket Battery Workshop"
+    },
+    "Ammunition Factory Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityFactoryAmmoDestroyed",
+        "Name": "Ammunition Factory Husk",
+        "Additional Names": "ammo fac husk;large shell factory husk;lsf husk;Rocket Battery Workshop husk"
+    },
+    "Aircraft Maintenance Factory": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityFactoryAircraft",
+        "Name": "Aircraft Maintenance Factory",
+        "Additional Names": "aircraft fac"
+    },
+    "Aircraft Maintenance Factory Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityFactoryAircraftDestroyed",
+        "Name": "Aircraft Maintenance Factory Husk",
+        "Additional Names": "aircraft fac husk"
+    },
+    "Infantry Kit Factory": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityFactorySmallArms",
+        "Name": "Infantry Kit Factory",
+        "Additional Names": "IKF;infantry arms factory"
+    },
+    "Infantry Kit Factory Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityFactorySmallArmsDestroyed",
+        "Name": "Infantry Kit Factory Husk",
+        "Additional Names": "IKF husk;infantry arms factory husk"
+    },
+    "Resource Transfer Station": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityTransferResource",
+        "Name": "Resource Transfer Station",
+        "Additional Names": "RTS"
+    },
+    "Resource Transfer Station Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityTransferResourceDestroyed",
+        "Name": "Resource Transfer Station Husk",
+        "Additional Names": "RTS husk"
+    },
+    "Material Transfer Station": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityTransferMaterial",
+        "Name": "Material Transfer Station",
+        "Additional Names": "MTS"
+    },
+    "Material Transfer Station Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityTransferMaterialDestroyed",
+        "Name": "Material Transfer Station Husk",
+        "Additional Names": "MTS husk"
+    },
+    "Field Modification Center": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityModificationCenter",
+        "Name": "Field Modification Center"
+    },
+    "Field Modification Center Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityModificationCenterDestroyed",
+        "Name": "Field Modification Center Husk"
+    },
+    "Foundation (NOT concrete) (all sizes)": {
+        "ObjectType": "Structures",
+        "Dev Name": "Foundation012x2T1",
+        "Name": "Foundation (NOT concrete) (all sizes)",
+        "Additional Names": "foundation; foundation 2x2"
+    },
+    "Provisional Road": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityRoad",
+        "Name": "Provisional Road"
+    },
+    "Small Gauge Railway Track": {
+        "ObjectType": "Structures",
+        "Dev Name": "SmallRailTrackSpline",
+        "Name": "Small Gauge Railway Track",
+        "Additional Names": "small rail;small train track"
+    },
+    "Small Gauge Railway Track (Biarc)": {
+        "ObjectType": "Structures",
+        "Dev Name": "SmallRailTrackSplineBiarc",
+        "Name": "Small Gauge Railway Track (Biarc)"
+    },
+    "BMS Foreman Stacker (Facility Crane)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityCrane",
+        "Name": "BMS Foreman Stacker (Facility Crane)",
+        "Additional Names": "facility crane;static crane;stationary crane;BMS Foreman Stacker;foreman stacker"
+    },
+    "Tank Trap": {
+        "ObjectType": "Structures",
+        "Dev Name": "TankStop",
+        "Name": "Tank Trap"
+    },
+    "CraneRailTrackSpline": {
+        "ObjectType": "Structures",
+        "Dev Name": "CraneRailTrackSpline",
+        "Name": "CraneRailTrackSpline"
+    },
+    "FacilityPipeOverhead": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityPipeOverhead",
+        "Name": "Facility Overhead Pipe"
+    },
+    "Crate Transfer Station": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityTransferCrate",
+        "Name": "Crate Transfer Station",
+        "Additional Names": "cts"
+    },
+    "Crate Transfer Station Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityTransferCrateDestroyed",
+        "Name": "Crate Transfer Station Husk",
+        "Additional Names": "cts husk"
+    },
+    "Liquid Transfer Station": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityTransferLiquid",
+        "Name": "Liquid Transfer Station",
+        "Additional Names": "lts"
+    },
+    "Liquid Transfer Station Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityTransferLiquidDestroyed",
+        "Name": "Liquid Transfer Station Husk",
+        "Additional Names": "lts husk"
+    },
+    "FacilityPipeValve": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityPipeValve",
+        "Name": "Facility Pipe Valve"
+    },
+    "FacilityCatwalkBridge": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityCatwalkBridge",
+        "Name": "Facility Catwalk Bridge"
+    },
+    "RailTrackSplineFoundation": {
+        "ObjectType": "Structures",
+        "Dev Name": "RailTrackSplineFoundation",
+        "Name": "RailTrackSplineFoundation"
+    },
+    "FacilityCatwalkStairs": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityCatwalkStairs",
+        "Name": "Facility Catwalk Stairs"
+    },
+    "FacilityCatwalkPlatform": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityCatwalkPlatform",
+        "Name": "Facility Catwalk Platform"
+    },
+    "SmallRailTrackSplineFoundation": {
+        "ObjectType": "Structures",
+        "Dev Name": "SmallRailTrackSplineFoundation",
+        "Name": "SmallRailTrackSplineFoundation"
+    },
+    "Emplacement House (Mortar house)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TownWSmall1",
+        "Name": "Mortar House",
+        "Mitigation Type": "Tier3GarrisonHouse"
+    },
+    "Safe House": {
+        "ObjectType": "Multitier_structures",
+        "Dev Name": "GarrisonStation",
+        "Name": "Safe House",
+        "Additional Names": "sh;safehouse"
+    },
+    "Town Base (Post Office)": {
+        "ObjectType": "Multitier_structures",
+        "Dev Name": "TownBase1",
+        "Name": "Town Base (Post Office)",
+        "Additional Names": "town hall;th;town hall post office;townhall;th post office"
+    },
+    "Town Base (School)": {
+        "ObjectType": "Multitier_structures",
+        "Dev Name": "TownBase2",
+        "Name": "Town Base (School)",
+        "Additional Names": "town hall school;th school"
+    },
+    "Town Base (Town Centre)": {
+        "ObjectType": "Multitier_structures",
+        "Dev Name": "TownBase3",
+        "Name": "Town Base (Town Centre)",
+        "Additional Names": "town hall town centre;th town centre;aw;gwd"
+    },
+    "Staff Car": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "RelicScoutVehicle",
+        "Additional Names": "relic jeep",
+        "Cost": "80"
+    },
+    "Repurposed Truck": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "RelicTruck",
+        "Additional Names": "relic truck",
+        "Cost": "80"
+    },
+    "Armoured Fighting Tractor": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "RelicArmouredCar",
+        "Additional Names": "aft;armored ac",
+        "Cost": "120",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "7.92mm(40m,45m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "6.5s (75r)"
+    },
+    "Storm Tank": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "RelicLightTank",
+        "Cost": "125",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "40mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.5s(2+3.5)"
+    },
+    "PL-1 \"Phalanx\"": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "RelicMediumTank",
+        "Additional Names": "phalanx;toaster",
+        "Cost": "600",
+        "Main Weapon (damage bonus)(max range, reach)(artillery range)": "2x 40mm (40m)",
+        "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "5.75s (3.75s+2s)"
+    },
+    "Blacksteele": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipDestroyerW",
+        "Additional Names": "frigate;warden frigate"
+    },
+    "AC-b \"Trident\"": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipSubmarineC",
+        "Additional Names": "trident;colonial submarine;colonial sub"
+    },
+    "Garrison House (Medium)": {
+        "ObjectType": "Multitier_structures",
+        "Dev Name": "TownCMedGarrisonG1",
+        "Name": "Medium Garrison House",
+        "Additional Names": "medium ghouse;ghouse"
+    },
+    "Garrison House (Small)": {
+        "ObjectType": "Multitier_structures",
+        "Dev Name": "TownCSmallG1",
+        "Name": "Small Garrison House",
+        "Additional Names": "small ghouse"
+    },
+    "Garrison House (Large)": {
+        "ObjectType": "Multitier_structures",
+        "Dev Name": "TownWLargeG2",
+        "Name": "Large Garrison House",
+        "Additional Names": "large ghouse"
+    },
+    "AT Gun Garrison (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATGunAIT1",
+        "Name": "AT Gun Garrison (T1)",
+        "Additional Names": "atg t1",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Base (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortBaseT1",
+        "Name": "Bunker Base",
+        "Additional Names": "bb 1x1 t1;bob 1x1 t1;bob core 1x1 t1;bunker base 1x1 t1;bunker core 1x1 t1;bunker core t1;bunker base t1;t1 bunker core;t1 bunker base;t1 bob;bob t1",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Base (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortBaseT2",
+        "Name": "Bunker Base",
+        "Additional Names": "bb 1x1 t2;bob 1x1 t2;bob core 1x1 t2;bunker base 1x1 t2;bunker core 1x1 t2;bunker core t2;bunker base t2;t2 bunker core;t2 bunker base;t2 bob;bob t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Base (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortBaseT3",
+        "Name": "Bunker Base",
+        "Additional Names": "bb 1x1 t3;bob 1x1 t3;bob core 1x1 t3;bunker base 1x1 t3;bunker core 1x1 t3;bunker core t3;bunker base t3;t3 bunker core;t3 bunker base;t3 bob;bob t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Base Core (T1) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "DestroyedFortForwardBaseT1",
+        "Name": "Bunker Base Core (T1) Destroyed Husk",
+        "Additional Names": "bunker base husk t1;bunker core husk t1;t1 bunker core husk;t1 bunker base husk;t1 bob husk;bob husk t1",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "40.0"
+    },
+    "Bunker Base Core (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "DestroyedFortForwardBaseT2",
+        "Name": "Bunker Base Core (T2) Destroyed Husk",
+        "Additional Names": "bunker base husk t2;bunker core husk t2;t2 bunker core husk;t2 bunker base husk;t2 bob husk;bob husk t2",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "40.0"
+    },
+    "Bunker Base Core (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "DestroyedFortForwardBaseT3",
+        "Name": "Bunker Base Core (T3) Destroyed Husk",
+        "Additional Names": "bunker base husk t3;bunker core husk t3;t3 bunker core husk;t3 bunker base husk;t3 bob husk;bob husk t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "40.0"
+    },
+    "AT Gun Garrison (T1) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATGunAIT1Breached",
+        "Name": "AT Gun Garrison (T1) Breached Husk",
+        "Additional Names": "atg t1 breached;t1 atg breached",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "AT Gun Garrison (T1) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATGunAIT1Destroyed",
+        "Name": "AT Gun Garrison (T1) Destroyed Husk",
+        "Additional Names": "atg t1 husk;t1 atg husk",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "AT Gun Garrison (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATGunAIT2",
+        "Name": "AT Gun Garrison (T2)",
+        "Additional Names": "atg t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "AT Gun Garrison (T2) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATGunAIT2Breached",
+        "Name": "AT Gun Garrison (T2) Breached Husk",
+        "Additional Names": "atg t2 breached;t2 atg breached",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "AT Gun Garrison (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATGunAIT2Destroyed",
+        "Name": "AT Gun Garrison (T2) Destroyed Husk",
+        "Additional Names": "atg t2 husk;t2 atg husk",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "AT Gun Garrison (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATGunAIT3",
+        "Name": "AT Gun Garrison (T3)",
+        "Additional Names": "atg t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "AT Gun Garrison (T3) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATGunAIT3Breached",
+        "Name": "AT Gun Garrison (T3) Breached Husk",
+        "Additional Names": "atg t3 breached;t3 atg breached",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "AT Gun Garrison (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ATGunAIT3Destroyed",
+        "Name": "AT Gun Garrison (T3) Destroyed Husk",
+        "Additional Names": "atg t3 husk;t3 atg husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Storage Room (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "AmmoRoomT2",
+        "Name": "Storage Room (T2)",
+        "Additional Names": "ammo room t2;t2 ammo room",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Storage Room (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "AmmoRoomT3",
+        "Name": "Storage Room (T3)",
+        "Additional Names": "ammo room t3;t3 ammo room",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Garrison (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ArtilleryAIT1",
+        "Name": "Artillery Garrison (T1)",
+        "Additional Names": "howi t1;t1 howi",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Garrison (T1) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ArtilleryAIT1Breached",
+        "Name": "Artillery Garrison (T1) Breached Husk",
+        "Additional Names": "howi t1 breached;t1 howi breached",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Artillery Garrison (T1) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ArtilleryAIT1Destroyed",
+        "Name": "Artillery Garrison (T1) Destroyed Husk",
+        "Additional Names": "howi t1 husk;t1 howi husk",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Garrison (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ArtilleryAIT2",
+        "Name": "Artillery Garrison (T2)",
+        "Additional Names": "howi t2;t2 howi",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Garrison (T2) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ArtilleryAIT2Breached",
+        "Name": "Artillery Garrison (T2) Breached Husk",
+        "Additional Names": "howi t2 breached;t2 howi breached",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Garrison (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ArtilleryAIT2Destroyed",
+        "Name": "Artillery Garrison (T2) Destroyed Husk",
+        "Additional Names": "howi t2 husk;t2 howi husk",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Garrison (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ArtilleryAIT3",
+        "Name": "Artillery Garrison (T3)",
+        "Additional Names": "howi t3;t3 howi",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Garrison (T3) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ArtilleryAIT3Breached",
+        "Name": "Artillery Garrison (T3) Breached Husk",
+        "Additional Names": "howi t3 breached;t3 howi breached",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Garrison (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ArtilleryAIT3Destroyed",
+        "Name": "Artillery Garrison (T3) Destroyed Husk",
+        "Additional Names": "howi t3 husk;t3 howi husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Engine Room (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "EngineRoomT2",
+        "Name": "Engine Room (T2)",
+        "Additional Names": "engine room t2;t2 engine room",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Engine Room (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "EngineRoomT3",
+        "Name": "Engine Room (T3)",
+        "Additional Names": "engine room t3;t3 engine room",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Shelter Room (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortArtilleryShelterT1",
+        "Name": "Artillery Shelter Room (T1)",
+        "Additional Names": "arty shelter t1;t1 arty shelter",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Shelter Room (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortArtilleryShelterT2",
+        "Name": "Artillery Shelter Room (T2)",
+        "Additional Names": "arty shelter t2;t2 arty shelter",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Artillery Shelter Room (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortArtilleryShelterT3",
+        "Name": "Artillery Shelter Room (T3)",
+        "Additional Names": "arty shelter t3;t3 arty shelter",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Corner (T3) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortCornerBreachedT3",
+        "Name": "Bunker Corner (T3) Breached Husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Corner (T1) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortCornerDestroyedT1",
+        "Name": "Bunker Corner (T1) Destroyed Husk",
+        "Additional Names": "bunker corner husk t1",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Bunker Corner (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortCornerDestroyedT2",
+        "Name": "Bunker Corner (T2) Destroyed Husk",
+        "Additional Names": "bunker corner husk t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Corner (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortCornerDestroyedT3",
+        "Name": "Bunker Corner (T3) Destroyed Husk",
+        "Additional Names": "bunker corner husk t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Corner (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortCornerT1",
+        "Name": "Bunker Corner (T1)",
+        "Additional Names": "bunker corner t1",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Bunker Corner (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortCornerT2",
+        "Name": "Bunker Corner (T2)",
+        "Additional Names": "bunker corner t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Corner (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortCornerT3",
+        "Name": "Bunker Corner (T3)",
+        "Additional Names": "bunker corner t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Blank (T1) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortDestroyedT1",
+        "Name": "Bunker Blank (T1) Destroyed Husk",
+        "Additional Names": "bunker husk t1",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Bunker Blank (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortDestroyedT2",
+        "Name": "Bunker Blank (T2) Destroyed Husk",
+        "Additional Names": "bunker husk t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Blank (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortDestroyedT3",
+        "Name": "Bunker Blank (T3) Destroyed Husk",
+        "Additional Names": "bunker husk t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Large Structure Foundation": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortEmpT3",
+        "Name": "Large Structure Foundation",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Hearth (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortFirePitT1",
+        "Name": "Bunker Hearth (T1)",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Hearth (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortFirePitT2",
+        "Name": "Bunker Hearth (T2)",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Hearth (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortFirePitT3",
+        "Name": "Bunker Hearth (T3)",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Fire Suppression Room (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortFlameT2",
+        "Name": "Fire Suppression Room (T2)",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Fire Suppression Room (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortFlameT3",
+        "Name": "Fire Suppression Room (T3)",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Underground Fortress": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortGarrisonStation",
+        "Name": "Underground Fortress",
+        "Additional Names": "fortress;uf",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "SC-3 Aerial Interceptor Array 1x1": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortLargeRadar",
+        "Name": "SC-3 Aerial Interceptor Array",
+        "Additional Names": "radar array;large radar;radar",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "SC-3 Aerial Interceptor Array Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortLargeRadarDestroyed",
+        "Name": "SC-3 Aerial Interceptor Array Husk",
+        "Additional Names": "radar array husk;large radar husk;radar husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Ramp (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortRampT1",
+        "Name": "Bunker Ramp (T1)",
+        "Additional Names": "bunker ramp t1",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Ramp (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortRampT2",
+        "Name": "Bunker Ramp (T2)",
+        "Additional Names": "bunker ramp t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Ramp (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortRampT3",
+        "Name": "Bunker Ramp (T3)",
+        "Additional Names": "bunker ramp t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Square (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortT1",
+        "Name": "Bunker (T1)",
+        "Additional Names": "blank bunker t1",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Bunker Square (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortT2",
+        "Name": "Bunker (T2)",
+        "Additional Names": "blank bunker t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Bunker Square (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FortT3",
+        "Name": "Bunker (T3)",
+        "Additional Names": "blank bunker t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Foxhole": {
+        "ObjectType": "Structures",
+        "Dev Name": "Foxhole",
+        "Name": "Foxhole",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Intelligence Center 1x1": {
+        "ObjectType": "Structures",
+        "Dev Name": "IntelCenter",
+        "Name": "Intelligence Center",
+        "Additional Names": "intel center;ic",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Storm Cannon 1x1": {
+        "ObjectType": "Structures",
+        "Dev Name": "LRArtillery",
+        "Name": "Storm Cannon",
+        "Additional Names": "stormcannon;sc",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Storm Cannon Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "LRArtilleryDestroyed",
+        "Name": "Storm Cannon Destroyed Husk",
+        "Additional Names": "stormcannon husk;sc husk;storm cannon husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Machine Gun Garrison (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGAIT1",
+        "Name": "Machine Gun Garrison (T1)",
+        "Additional Names": "mg garrison t1",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Machine Gun Garrison (T1) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGAIT1Breached",
+        "Name": "Machine Gun Garrison (T1) Breached Husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Machine Gun Garrison (T1) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGAIT1Destroyed",
+        "Name": "Machine Gun Garrison (T1) Destroyed Husk",
+        "Additional Names": "mg garrison husk t1;t1 mg garrison husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Machine Gun Garrison (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGAIT2",
+        "Name": "Machine Gun Garrison (T2)",
+        "Additional Names": "mg garrison t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Machine Gun Garrison (T2) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGAIT2Breached",
+        "Name": "Machine Gun Garrison (T2) Breached Husk",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Machine Gun Garrison (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGAIT2Destroyed",
+        "Name": "Machine Gun Garrison (T2) Destroyed Husk",
+        "Additional Names": "mg garrison husk t2;t2 mg husk",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Machine Gun Garrison (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGAIT3",
+        "Name": "Machine Gun Garrison (T3)",
+        "Additional Names": "mg garrison t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Machine Gun Garrison (T3) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGAIT3Breached",
+        "Name": "Machine Gun Garrison (T3) Breached Husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Machine Gun Garrison (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "MGAIT3Destroyed",
+        "Name": "Machine Gun Garrison (T3) Destroyed Husk",
+        "Additional Names": "mg garrison t3 husk;t3 mg husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Medical Room (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "MedicalRoomT1",
+        "Name": "Medical Room (T1)",
+        "Additional Names": "medical bunker t1;t1 medical bunker",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Medical Room (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "MedicalRoomT2",
+        "Name": "Medical Room (T2)",
+        "Additional Names": "medical bunker t2;t2 medical bunker",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Medical Room (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "MedicalRoomT3",
+        "Name": "Medical Room (T3)",
+        "Additional Names": "medical bunker t3;t3 medical bunker",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Observation Bunker (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationBunkerT1",
+        "Name": "Observation Bunker (T1)",
+        "Additional Names": "obs bunker t1;t1 obs bunker",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Observation Bunker (T1) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationBunkerT1Breached",
+        "Name": "Observation Bunker (T1) Breached Husk",
+        "Additional Names": "obs bunker t1 breached;t1 obs bunker breached",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Observation Bunker (T1) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationBunkerT1Destroyed",
+        "Name": "Observation Bunker (T1) Destroyed Husk",
+        "Additional Names": "obs bunker t1 husk;t1 obs bunker husk",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Observation Bunker (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationBunkerT2",
+        "Name": "Observation Bunker (T2)",
+        "Additional Names": "obs bunker t2;t2 obs bunker",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Observation Bunker (T2) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationBunkerT2Breached",
+        "Name": "Observation Bunker (T2) Breached Husk",
+        "Additional Names": "obs bunker t2 breached;t2 obs bunker breached",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Observation Bunker (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationBunkerT2Destroyed",
+        "Name": "Observation Bunker (T2) Destroyed Husk",
+        "Additional Names": "obs bunker t2 husk;t2 obs husk",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Observation Bunker (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationBunkerT3",
+        "Name": "Observation Bunker (T3)",
+        "Additional Names": "obs bunker t3;t3 obs bunker",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Observation Bunker (T3) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationBunkerT3Breached",
+        "Name": "Observation Bunker (T3) Breached Husk",
+        "Additional Names": "obs bunker t3 breached;t3 obs bunker breached",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Observation Bunker (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "ObservationBunkerT3Destroyed",
+        "Name": "Observation Bunker (T3) Destroyed Husk",
+        "Additional Names": "obs bunker t3 husk;t3 obs husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Rifle Garrison (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "RifleAIT1",
+        "Name": "Rifle Garrison (T1)",
+        "Additional Names": "rg t1;t1 rg",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Rifle Garrison (T1) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "RifleAIT1Breached",
+        "Name": "Rifle Garrison (T1) Breached Husk",
+        "Additional Names": "rg t1 breached;t1 rg breached",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Rifle Garrison (T1) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "RifleAIT1Destroyed",
+        "Name": "Rifle Garrison (T1) Destroyed Husk",
+        "Additional Names": "rg t1 husk;t1 rg husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Rifle Garrison (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "RifleAIT2",
+        "Name": "Rifle Garrison (T2)",
+        "Additional Names": "rg t2;t2 rg",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Rifle Garrison (T2) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "RifleAIT2Breached",
+        "Name": "Rifle Garrison (T2) Breached Husk",
+        "Additional Names": "rg t2 breached;t2 rg breached",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Rifle Garrison (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "RifleAIT2Destroyed",
+        "Name": "Rifle Garrison (T2) Destroyed Husk",
+        "Additional Names": "rg t2 husk;t2 rg husk",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Rifle Garrison (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "RifleAIT3",
+        "Name": "Rifle Garrison (T3)",
+        "Additional Names": "rg t3;t3 rg",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Rifle Garrison (T3) Breached Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "RifleAIT3Breached",
+        "Name": "Rifle Garrison (T3) Breached Husk",
+        "Additional Names": "rg t3 breached;t3 rg breached",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Rifle Garrison (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "RifleAIT3Destroyed",
+        "Name": "Rifle Garrison (T3) Destroyed Husk",
+        "Additional Names": "rg t3 husk;t3 rg husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Destroyed Trench Connector (T1) Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchConnectorDestroyedT1",
+        "Name": "Destroyed Trench Connector (T1) Husk",
+        "Additional Names": "t1 tench connector husk;trench connector husk t1",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Destroyed Trench Connector (T2) Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchConnectorDestroyedT2",
+        "Name": "Destroyed Trench Connector (T2) Husk",
+        "Additional Names": "t2 tench connector husk;trench connector husk t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Destroyed Trench Connector (T3) Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchConnectorDestroyedT3",
+        "Name": "Destroyed Trench Connector (T3) Husk",
+        "Additional Names": "t3 tench connector husk;trench connector husk t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Trench Connector (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchConnectorT1",
+        "Name": "Trench Connector (T1)",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Connector (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchConnectorT2",
+        "Name": "Trench Connector (T2)",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Trench Connector (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchConnectorT3",
+        "Name": "Trench Connector (T3)",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Destroyed Trench (T1) Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchDestroyedT1",
+        "Name": "Destroyed Trench (T1) Husk",
+        "Additional Names": "trench husk;trench t1 husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Destroyed Trench (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchDestroyedT2",
+        "Name": "Destroyed Trench (T2) Destroyed Husk",
+        "Additional Names": "trench t2 husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Destroyed Trench (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchDestroyedT3",
+        "Name": "Destroyed Trench (T3) Destroyed Husk",
+        "Additional Names": "trench t3 husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Emplacement (Husk) (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchEmpDestroyedT1",
+        "Name": "Trench Emplacement (Husk) (T1)",
+        "Additional Names": "trench hex husk;trench hexagon husk;trench octagon husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Emplacement (Husk) (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchEmpDestroyedT2",
+        "Name": "Trench Emplacement (Husk) (T2)",
+        "Additional Names": "trench hex husk t2;trench hexagon husk t2;trench octagon husk t2",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Emplacement (Husk) (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchEmpDestroyedT3",
+        "Name": "Trench Emplacement (Husk) (T3)",
+        "Additional Names": "trench hex husk t3;trench hexagon husk t3;trench octagon husk t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Emplacement (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchEmpT1",
+        "Name": "Trench Emplacement (T1)",
+        "Additional Names": "octagon;trench emplacement t1;trench hex t1;trench hexagon t1;trench octagon t1",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Emplacement (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchEmpT2",
+        "Name": "Trench Emplacement (T2)",
+        "Additional Names": "octagon t2;trench emplacement t2;trench hex t2;trench hexagon t2;trench octagon t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Trench Emplacement (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchEmpT3",
+        "Name": "Trench Emplacement (T3)",
+        "Additional Names": "hexagon t3;octagon t3;trench emplacement t3;trench hex t3;trench octagon t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Trench Intersection (T1) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchIntDestroyedT1",
+        "Name": "Trench Intersection (T1) Destroyed Husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Intersection (T2) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchIntDestroyedT2",
+        "Name": "Trench Intersection (T2) Destroyed Husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Intersection (T3) Destroyed Husk": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchIntDestroyedT3",
+        "Name": "Trench Intersection (T3) Destroyed Husk",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Intersection (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchIntT1",
+        "Name": "Trench Intersection (T1)",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench Intersection (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchIntT2",
+        "Name": "Trench Intersection (T2)",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Trench Intersection (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchIntT3",
+        "Name": "Trench Intersection (T3)",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Trench (T1)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchT1",
+        "Name": "Trench (T1)",
+        "Additional Names": "trench;trench t1",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Concrete": "0"
+    },
+    "Trench (T2)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchT2",
+        "Name": "Trench (T2)",
+        "Additional Names": "trench t2",
+        "Cost: Rmat": "0",
+        "Cost: Concrete": "0",
+        "Cost: Excavation": "0"
+    },
+    "Trench (T3)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrenchT3",
+        "Name": "Trench (T3)",
+        "Additional Names": "trench t3",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Weather Station 1x1": {
+        "ObjectType": "Structures",
+        "Dev Name": "WeatherStation",
+        "Name": "Weather Station",
+        "Cost: Rmat": "0",
+        "Cost: Bmat": "0",
+        "Cost: Excavation": "0"
+    },
+    "Warden": {
+        "ObjectType": "Structures",
+        "Dev Name": "Player",
+        "Name": "Warden",
+        "Additional Names": "blueberry;warden;player",
+        "Health": "100",
+        "Mitigation Type": "Nomitigation",
+        "Rmat cost": "0",
+        "Bmat cost": "0",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "0",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "7",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "TRUE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "TRUE"
+    },
+    "Colonial": {
+        "ObjectType": "Structures",
+        "Dev Name": "Colonial Player",
+        "Name": "Colonial",
+        "Additional Names": "collie;goblin;colonial",
+        "Health": "100",
+        "Mitigation Type": "Nomitigation",
+        "Rmat cost": "0",
+        "Bmat cost": "0",
+        "Concrete cost": "0",
+        "Shovel digs": "0",
+        "Sandbag cost": "0",
+        "Barbed wire cost": "0",
+        "Metal beam cost": "0",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "0",
+        "StructuralIntegrity": "1",
+        "StoredItemCapacity": "7",
+        "RamDamageReceivedFlags": "0",
+        "bCanBeHarvested": "TRUE",
+        "IsVaultable": "TRUE",
+        "bIsDamagedWhileDrivingOver": "TRUE"
+    },
+    "V-1 Tzykalia": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftBomberC",
+        "Additional Names": "colonial bomber",
+        "Cost": "-"
+    },
+    "Tulka P4 Welkinrive": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftBomberW",
+        "Additional Names": "warden bomber;bomber",
+        "Cost": "-"
+    },
+    "Mergo-4 “Myrmidon”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftDiveC",
+        "Additional Names": "colonial dive bomber;dive bomber"
+    },
+    "Toxot-902 “Blind Silver”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftFighterC",
+        "Additional Names": "colonial fighter"
+    },
+    "Daimon aK-5 “Harpy”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftFighter2C",
+        "Additional Names": "colonial heavy fighter;heavy fighter;harpy"
+    },
+    "Luminary Mk. II Harbinger": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftFighterW",
+        "Additional Names": "warden fighter"
+    },
+    "V-5b Pegasus": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftParatrooperC",
+        "Additional Names": "colonial paratrooper;collie paratrooper;colonial paratrooper transport",
+        "Cost": "-"
+    },
+    "Rinnspeir Mk. I Zealot": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftParatrooperW",
+        "Additional Names": "warden paratrooper;warden paratrooper transport",
+        "Cost": "-"
+    },
+    "A59 Venti “Perdix”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftScout2C",
+        "Additional Names": "Perdix;colonial torp scout;colonial torpedo scout plane"
+    },
+    "A51 Venti “Daedalus”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftScoutC",
+        "Additional Names": "Daedalus;colonial scout aircraft;collie scout aircraft;colonial scout plane;collie scout plane"
+    },
+    "Luminary Mk. IV Herald": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftScoutW",
+        "Additional Names": "warden scout aircraft;warden scout plane;Herald"
+    },
+    "Luminary Mk. VI Emissary": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftScout2W",
+        "Additional Names": "Emissary;warden mine scout plane"
+    },
+    "M925 Austringer Man-O-War": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftTorpedoW",
+        "Additional Names": "warden torpedo bomber;torpedo bomber"
+    },
+    "Tulka I1.9 White Raven": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AircraftWaterW",
+        "Additional Names": "warden light fighter aircraft;white raven;amphibious fighter;warden sea fighter"
+    },
+    "R-12b - “Salva” Flame Truck": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AmbulanceFlameC",
+        "Additional Names": "colonial fire truck;colonial fire engine"
+    },
+    "Dunne Dousing Engine 3r": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "AmbulanceFlameW",
+        "Additional Names": "warden fire truck;warden fire engine"
+    },
+    "Das Krokodil by VAC": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "FreighterLight",
+        "Additional Names": "krokodil;korkodil;Das Krokodil"
+    },
+    "Type B - “Lucian”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Gunboat2C",
+        "Additional Names": "colonial siege boat;lucian;rocket boat"
+    },
+    "81f-f Ronan Blackguard": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Gunboat2W",
+        "Additional Names": "warden siege boat;250 boat"
+    },
+    "Poseidon": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipAircraftC",
+        "Additional Names": "colonial aircraft carrier"
+    },
+    "Mercy": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LargeShipBattleshipAircraftW",
+        "Additional Names": "warden aircraft carrier"
+    },
+    "K-81e “Sombre”": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightBoatInfantryC",
+        "Additional Names": "colonial infantry boat;colonial AA boat;Sombre"
+    },
+    "68A-4 Ronan Fathomer": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "LightBoatInfantryW",
+        "Additional Names": "warden infantry boat;warden AA boat;Fathomer;aa boat"
+    },
+    "Strider": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumBoatC",
+        "Additional Names": "colonial gunship;colonial medium boat"
+    },
+    "Rinnspeir Ornitier-Class Gunship": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MediumBoatW",
+        "Additional Names": "warden gunship;warden medium boat;medium boat"
+    },
+    "Bellweather by VAC": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MineBoat",
+        "Additional Names": "colonial mine boat;colonial mine layer"
+    },
+    "Blumfield LK205": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Bicycle"
+    },
+    "Centurion MV-2": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "Mech"
+    },
+    "Herne QMW 1a Scourge Hunter": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "MechW"
+    },
+    "Heavy Infantry Carrier": {
+        "ObjectType": "Vehicles",
+        "Dev Name": "RelicAPC",
+        "Cost": "-"
+    },
+    "V-1 Tzykalia Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftBomberCEngine"
+    },
+    "V-1 Tzykalia Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftBomberCFuselage"
+    },
+    "V-1 Tzykalia Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftBomberCTail"
+    },
+    "V-1 Tzykalia Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftBomberCWing"
+    },
+    "Tulka P4 Welkinrive Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftBomberWEngine"
+    },
+    "Tulka P4 Welkinrive Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftBomberWFuselage"
+    },
+    "Tulka P4 Welkinrive Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftBomberWTail"
+    },
+    "Tulka P4 Welkinrive Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftBomberWWing"
+    },
+    "Mergo-4 “Myrmidon” Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftDiveCEngine"
+    },
+    "Mergo-4 “Myrmidon” Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftDiveCFuselage"
+    },
+    "Mergo-4 “Myrmidon” Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftDiveCTail"
+    },
+    "Mergo-4 “Myrmidon” Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftDiveCWing"
+    },
+    "Toxot-902 “Blind Silver” Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighterCEngine"
+    },
+    "Toxot-902 “Blind Silver” Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighterCFuselage"
+    },
+    "Toxot-902 “Blind Silver” Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighterCTail"
+    },
+    "Toxot-902 “Blind Silver” Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighterCWing"
+    },
+    "Daimon aK-5 “Harpy” Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighter2CEngine"
+    },
+    "Daimon aK-5 “Harpy” Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighter2CFuselage"
+    },
+    "Daimon aK-5 “Harpy” Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighter2CTail"
+    },
+    "Daimon aK-5 “Harpy” Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighter2CWing"
+    },
+    "Luminary Mk. II Harbinger Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighterWEngine"
+    },
+    "Luminary Mk. II Harbinger Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighterWFuselage"
+    },
+    "Luminary Mk. II Harbinger Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighterWTail"
+    },
+    "Luminary Mk. II Harbinger Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftFighterWWing"
+    },
+    "V-5b Pegasus Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftParatrooperCEngine"
+    },
+    "V-5b Pegasus Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftParatrooperCFuselage"
+    },
+    "V-5b Pegasus Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftParatrooperCTail"
+    },
+    "V-5b Pegasus Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftParatrooperCWing"
+    },
+    "Rinnspeir Mk. I Zealot Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftParatrooperWEngine"
+    },
+    "Rinnspeir Mk. I Zealot Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftParatrooperWFuselage"
+    },
+    "Rinnspeir Mk. I Zealot Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftParatrooperWTail"
+    },
+    "Rinnspeir Mk. I Zealot Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftParatrooperWWing"
+    },
+    "M925 Austringer Man-O-War Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftTorpedoWEngine"
+    },
+    "M925 Austringer Man-O-War Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftTorpedoWFuselage"
+    },
+    "M925 Austringer Man-O-War Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftTorpedoWTail"
+    },
+    "M925 Austringer Man-O-War Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftTorpedoWWing"
+    },
+    "Tulka I1.9 White Raven Engine": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftWaterWEngine"
+    },
+    "Tulka I1.9 White Raven Fuselage": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftWaterWFuselage"
+    },
+    "Tulka I1.9 White Raven Tail": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftWaterWTail"
+    },
+    "Tulka I1.9 White Raven Wing": {
+        "ObjectType": "Aircraft_Parts",
+        "Dev Name": "AircraftWaterWWing"
+    }
+}

@@ -1,917 +1,920 @@
 {
     "75mm": {
         "Name": "75mm",
+        "Additional Names": "bt;collie bt;collie sht;colonial bt;colonial sht;flame bt;flood;flood bt;jugg;juggernaut;kv2;lance;warden bt",
         "Dev Name": "BattleTankAmmo",
-        "Damage": "1750.0",
+        "Damage": "1750",
         "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "bt;collie bt;collie sht;colonial bt;colonial sht;flame bt;flood;flood bt;jugg;juggernaut;kv2;lance;warden bt"
+        "ObjectType": "Weapons"
     },
     "40mm": {
         "Name": "40mm",
+        "Additional Names": "spatha;collie lt;colonial light tank;colonial lt;devitt;falch;falchion;hac;ironhide;kran;kranesca;kranny;lt;mpt;phalanx;silverhand;svh;toaster;warden light tank;warden lt",
         "Dev Name": "LightTankAmmo",
-        "Damage": "600.0",
+        "Damage": "600",
         "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "spatha;collie lt;colonial light tank;colonial lt;devitt;falch;falchion;hac;ironhide;kran;kranesca;kranny;lt;mpt;phalanx;silverhand;svh;toaster;warden light tank;warden lt"
+        "ObjectType": "Weapons"
     },
     "300mm": {
         "Name": "300mm",
+        "Additional Names": "rail cannon;rail sc;rsc;sc",
         "Dev Name": "LRArtilleryAmmo",
-        "Damage": "3000.0",
+        "Damage": "3000",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "rail cannon;rail sc;rsc;sc"
+        "ObjectType": "Weapons"
     },
     "Mortar Shell": {
         "Name": "Mortar Shell",
+        "Additional Names": "collie gb;collie gunboat;colonial gb;colonial gunboat;gb;gunboat;he mortar;mht;mlt;mortar;mortar halftrack;ronan;warden gb;warden gunboat",
         "Dev Name": "MortarAmmo",
-        "Damage": "300.0",
+        "Damage": "300",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "collie gb;collie gunboat;colonial gb;colonial gunboat;gb;gunboat;he mortar;mht;mlt;mortar;mortar halftrack;ronan;warden gb;warden gunboat"
+        "ObjectType": "Weapons"
     },
     "Shrapnel Mortar Shell": {
         "Name": "Shrapnel Mortar Shell",
         "Dev Name": "MortarAmmoSH",
-        "Damage": "125.0",
+        "Damage": "125",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": ""
+        "ObjectType": "Weapons"
     },
-    "250mm \u201cPurity\u201c Shell": {
-        "Name": "250mm \u201cPurity\u201c Shell",
+    "250mm “Purity“ Shell": {
+        "Name": "250mm “Purity“ Shell",
+        "Additional Names": "ballista;chief;chieftain;fm;fm250;svb;250mm",
         "Dev Name": "MortarTankAmmo",
-        "Damage": "800.0",
+        "Damage": "800",
         "DamageType": "Demolition",
-        "ObjectType": "Weapons",
-        "Additional Names": "ballista;chief;chieftain;fm;fm250;svb;250mm"
+        "ObjectType": "Weapons"
     },
-    "250mm \u201cFury\u201c Shell": {
-        "Name": "250mm \u201cFury\u201c Shell",
+    "250mm “Fury“ Shell": {
+        "Name": "250mm “Fury“ Shell",
+        "Additional Names": "fury shell;fury;alekto",
         "Dev Name": "MortarTankAmmoBR",
-        "Damage": "800.0",
+        "Damage": "800",
         "DamageType": "Demolition",
-        "ObjectType": "Weapons",
-        "Additional Names": "fury shell;fury;alekto"
+        "ObjectType": "Weapons"
     },
     "Shatter Missile": {
         "Name": "Shatter Missile",
+        "Additional Names": "King Jester - Mk. I-1;King Jester;rocket st;rocket scout tank;jester",
         "Dev Name": "DemolitionRocketAmmo",
-        "Damage": "250.0",
+        "Damage": "250",
         "DamageType": "Demolition",
-        "ObjectType": "Weapons",
-        "Additional Names": "King Jester - Mk. I-1;King Jester;rocket st;rocket scout tank;jester"
+        "ObjectType": "Weapons"
     },
     "Abisme AT-99 Mine": {
         "Name": "Abisme AT-99 Mine",
+        "Additional Names": "at mine",
         "Dev Name": "TankMine",
-        "Damage": "850.0",
+        "Damage": "850",
         "DamageType": "AntiTankExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "at mine"
+        "ObjectType": "Weapons"
     },
     "Alligator Charge": {
         "Name": "Alligator Charge",
+        "Additional Names": "satchel",
         "Dev Name": "SatchelChargeW",
-        "Damage": "550.0",
+        "Damage": "550",
         "DamageType": "Demolition",
-        "ObjectType": "Weapons",
-        "Additional Names": "satchel"
+        "ObjectType": "Weapons"
     },
     "Anti-Tank Sticky Bomb": {
         "Name": "Anti-Tank Sticky Bomb",
+        "Additional Names": "sticky;stickies",
         "Dev Name": "StickyBomb",
-        "Damage": "450.0",
+        "Damage": "450",
         "DamageType": "AntiTankExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "sticky;stickies"
+        "ObjectType": "Weapons"
     },
     "A3 Harpa Fragmentation Grenade": {
         "Name": "A3 Harpa Fragmentation Grenade",
+        "Additional Names": "harpa",
         "Dev Name": "GrenadeW",
-        "Damage": "250.0",
+        "Damage": "250",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "harpa"
+        "ObjectType": "Weapons"
     },
     "Mammon 91-b": {
         "Name": "Mammon 91-b",
+        "Additional Names": "mammon;HE grenade",
         "Dev Name": "HEGrenade",
-        "Damage": "240.0",
+        "Damage": "240",
         "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "mammon;HE grenade"
+        "ObjectType": "Weapons"
     },
     "RPG": {
         "Name": "RPG",
+        "Additional Names": "cutler;foebreaker;gemini;icarus;quadiche;ranseur;rpg;rpg bard;rpjeep",
         "Dev Name": "RpgAmmo",
-        "Damage": "550.0",
+        "Damage": "550",
         "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "cutler;foebreaker;gemini;icarus;quadiche;ranseur;rpg;rpg bard;rpjeep"
+        "ObjectType": "Weapons"
     },
     "120mm": {
         "Name": "120mm",
+        "Additional Names": "collie 120;colonial 120;conqeuror;dd;destroyer;fa;frigate;lariat emplaced;push 120;warden 120 emplaced;warden frigate",
         "Dev Name": "LightArtilleryAmmo",
-        "Damage": "400.0",
+        "Damage": "400",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "collie 120;colonial 120;conqeuror;dd;destroyer;fa;frigate;lariat emplaced;push 120;warden 120 emplaced;warden frigate"
+        "ObjectType": "Weapons"
     },
     "30mm": {
         "Name": "30mm",
+        "Additional Names": "30mm scout tank;30mm tankette;30mmST;brig;isg;roofette;ghouse;garrison house;ISG pill;ISG pillbox;infantry support gun pillbox",
         "Dev Name": "MiniTankAmmo",
-        "Damage": "400.0",
+        "Damage": "400",
         "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "30mm scout tank;30mm tankette;30mmST;brig;isg;roofette;ghouse;garrison house;ISG pill;ISG pillbox;infantry support gun pillbox"
+        "ObjectType": "Weapons"
     },
     "68mm": {
         "Name": "68mm",
+        "Additional Names": "Leary Shellbore 68mm;atht;bard;collie fat;collins;fat;ltd;nemesis;warden fat;at garrison;AT Garrison Shell",
         "Dev Name": "ATAmmo",
-        "Damage": "600.0",
+        "Damage": "600",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "Leary Shellbore 68mm;atht;bard;collie fat;collins;fat;ltd;nemesis;warden fat;at garrison;AT Garrison Shell"
+        "ObjectType": "Weapons"
     },
     "Anti-Tank Rifle Pillbox Ammo": {
         "Name": "Anti-Tank Rifle Pillbox Ammo",
+        "Additional Names": "AT pill;AT pillbox;anti-tank pillbox",
         "Dev Name": "ATPillboxAmmo",
-        "Damage": "81",
+        "Damage": "81.25",
         "DamageType": "AntiTankKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "AT pill;AT pillbox;anti-tank pillbox"
+        "ObjectType": "Weapons"
     },
     "T1 ATG Shell": {
         "Name": "T1 ATG Shell",
+        "Additional Names": "t1 atg;t1 at garrison;t1 AT Garrison Shell;atg t1;at garrison t1;AT Garrison Shell t1",
         "Dev Name": "ATGT1Ammo",
-        "Damage": "300.0",
+        "Damage": "300",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "t1 atg;t1 at garrison;t1 AT Garrison Shell;atg t1;at garrison t1;AT Garrison Shell t1"
+        "ObjectType": "Weapons"
     },
     "T2 ATG Shell": {
         "Name": "T2 ATG Shell",
+        "Additional Names": "t2 atg;t2 at garrison;t2 AT Garrison Shell;atg t2;at garrison t2;AT Garrison Shell t2",
         "Dev Name": "ATGT2Ammo",
-        "Damage": "600.0",
+        "Damage": "600",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "t2 atg;t2 at garrison;t2 AT Garrison Shell;atg t2;at garrison t2;AT Garrison Shell t2"
+        "ObjectType": "Weapons"
     },
     "T3 ATG Shell": {
         "Name": "T3 ATG Shell",
+        "Additional Names": "atg;t3 atg;t3 at garrison;t3 AT Garrison Shell;atg t3;at garrison t3;AT Garrison Shell t3",
         "Dev Name": "ATGT3Ammo",
-        "Damage": "600.0",
+        "Damage": "600",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "atg;t3 atg;t3 at garrison;t3 AT Garrison Shell;atg t3;at garrison t3;AT Garrison Shell t3"
+        "ObjectType": "Weapons"
     },
     "Rifle Garrison ammo": {
         "Name": "Rifle Garrison ammo",
+        "Additional Names": "rg;rifle garrison;rifle garrison ammo;rg ammo",
         "Dev Name": "RGammo",
-        "Damage": "50.0",
+        "Damage": "50",
         "DamageType": "HeavyKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "rg;rifle garrison;rifle garrison ammo;rg ammo"
+        "ObjectType": "Weapons"
     },
     "Howitzer Garrison Shell": {
         "Name": "Howitzer Garrison Shell",
-        "Dev Name": "HowitzerAmmo",
         "Additional Names": "howi garrison shell;howie",
-        "Damage": "500.0",
-        "DamageType":"HighExplosive",
+        "Dev Name": "HowitzerAmmo",
+        "Damage": "500",
+        "DamageType": "HighExplosive",
         "ObjectType": "Weapons"
     },
     "7.62mm": {
         "Name": "7.62mm",
+        "Additional Names": "762;Catena;Clancy Cinder;Omen;argenti;loughcaster",
         "Dev Name": "RifleAmmo",
         "Damage": "56.25",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "762;Catena;Clancy Cinder;Omen;argenti;loughcaster"
+        "ObjectType": "Weapons"
     },
     "12.7mm": {
         "Name": "12.7mm",
+        "Additional Names": "12.7;127;gast;hmg;ratcatcher;mg garrison;machine gun garrison",
         "Dev Name": "MGAmmo",
         "Damage": "68.75",
         "DamageType": "HeavyKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "12.7;127;gast;hmg;ratcatcher;mg garrison;machine gun garrison"
+        "ObjectType": "Weapons"
     },
     "Ship 12.7mm (+20% HV)": {
         "Name": "Ship 12.7mm (+20% HV)",
+        "Additional Names": "hv 12.7;ship mg;ship 12.7;boat 12.7",
         "Dev Name": "MGAmmo",
         "Damage": "82.5",
         "DamageType": "HeavyKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "hv 12.7;ship mg;ship 12.7;boat 12.7"
+        "Mount Dev Name": "LargeShipBaseShipMachineGunner",
+        "ObjectType": "Weapons"
     },
     "7.92mm": {
         "Name": "7.92mm",
+        "Additional Names": "792;Aalto (Auto);ac;aft;armored ac;armoured car;colonial ac;dusk;scar twin;tac;warden ac;warden armoured car;warden heavy halftrack;warden heavy ht",
         "Dev Name": "AssaultRifleAmmo",
         "Damage": "43.75",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "792;Aalto (Auto);ac;aft;armored ac;armoured car;colonial ac;dusk;scar twin;tac;warden ac;warden armoured car;warden heavy halftrack;warden heavy ht"
+        "ObjectType": "Weapons"
     },
     "AssaultRifleSingleShotAmmo": {
         "Name": "7.92mm",
+        "Additional Names": "Aalto (Semi);Aalto (single)",
         "Dev Name": "AssaultRifleSingleShotAmmo",
         "Damage": "52.5",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "Aalto (Semi);Aalto (single)"
+        "ObjectType": "Weapons"
     },
     "14.5mm": {
         "Name": "14.5mm",
+        "Additional Names": "14.5;atac;atr;cestus;collie anti tank field gun;collie atr field gun;colonial anti tank field gun;colonial sniper atr;rail rifle;quickhatch;highwayman;hwm;sniper atr;warden atr",
         "Dev Name": "ATRifleAmmo",
         "Damage": "187.5",
         "DamageType": "AntiTankKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "14.5;atac;atr;cestus;collie anti tank field gun;collie atr field gun;colonial anti tank field gun;colonial sniper atr;rail rifle;quickhatch;highwayman;hwm;sniper atr;warden atr"
+        "ObjectType": "Weapons"
     },
     "20mm": {
         "Name": "20mm",
+        "Additional Names": "aircraft ammo;warden fighter 20mm;luminary harbinger 20mm;harbinger 20mm;harbringer;colonial fighter 20mm;blind silver 20mm;blind silver",
         "Dev Name": "AircraftAmmo",
         "Damage": "81.25",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "aircraft ammo;warden fighter 20mm;luminary harbinger 20mm;harbinger 20mm;harbringer;colonial fighter 20mm;blind silver 20mm;blind silver"
+        "ObjectType": "Weapons"
     },
     "Ship 20mm (+20% HV)": {
         "Name": "Ship 20mm (+20% HV)",
+        "Additional Names": "ship 20mm;ship AA ammo;boat 20mm;hv20mm;HV 20mm",
         "Dev Name": "AircraftAmmo",
         "Damage": "97.5",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "ship 20mm;ship AA ammo;boat 20mm;hv20mm;HV 20mm"
+        "Mount Dev Name": "LargeShipBattleShipAircraftWHeavyMGPort",
+        "ObjectType": "Weapons"
     },
     "Daimon aK-5 “Harpy” 20mm (+25% HV)": {
         "Name": "Daimon aK-5 “Harpy” 20mm (+25% HV)",
+        "Additional Names": "harpy 20mm;harpy 20mm ammo;harpy mg ammo;colonial heavy fighter 20mm;heavy fighter 20mm",
         "Dev Name": "AircraftAmmo",
         "Damage": "101.5625",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "harpy 20mm;harpy 20mm ammo;harpy mg ammo;colonial heavy fighter 20mm;heavy fighter 20mm"
+        "Mount Dev Name": "AircraftFighter2CTopGunner",
+        "ObjectType": "Weapons"
     },
     "A51 Venti \"Daedalus\" 20mm (-33% LV)": {
         "Name": "A51 Venti \"Daedalus\" 20mm (-33% LV)",
+        "Additional Names": "colonial scout 20mm;Daedalus 20mm;lv 20mm;Daedalus",
         "Dev Name": "AircraftAmmo",
-        "Vehicle Dev Name": "AircraftScoutC",
-        "Mount Dev Name": "AircraftScoutC_HMG",
         "Damage": "53.625",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "colonial scout 20mm;Daedalus 20mm;lv 20mm;Daedalus"
+        "Vehicle Dev Name": "AircraftScoutC",
+        "Mount Dev Name": "AircraftScoutC_HMG",
+        "ObjectType": "Weapons"
     },
     "Luminary Mk. IV Herald 20mm (-33% LV)": {
         "Name": "Luminary Mk. IV Herald 20mm (-33% LV)",
+        "Additional Names": "warden scout 20mm;Herald 20mm;Herald",
         "Dev Name": "AircraftAmmo",
-        "Vehicle Dev Name": "AircraftScoutW",
-        "Mount Dev Name": "AircraftScoutW_HMG",
         "Damage": "53.625",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "warden scout 20mm;Herald 20mm;Herald"
+        "Vehicle Dev Name": "AircraftScoutW",
+        "Mount Dev Name": "AircraftScoutW_HMG",
+        "ObjectType": "Weapons"
     },
     "Tulka I1.9 White Raven 20mm (+25% HV)": {
         "Name": "Tulka I1.9 White Raven 20mm (+25% HV)",
+        "Additional Names": "warden sea fighter 20mm;White Raven 20mm;warden light fighter aircraft;white raven;amphibious fighter;warden sea fighter",
         "Dev Name": "AircraftAmmo",
-        "Vehicle Dev Name": "AircraftFighterW",
-        "Mount Dev Name": "AircraftFighterW_Cannon",
         "Damage": "101.5625",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "warden sea fighter 20mm;White Raven 20mm;warden light fighter aircraft;white raven;amphibious fighter;warden sea fighter"
+        "Vehicle Dev Name": "AircraftWaterW",
+        "Mount Dev Name": "AircraftWaterW_HMG",
+        "ObjectType": "Weapons"
     },
     "Daimon aK-5 “Harpy” 14.5mm (+25% HV)": {
         "Name": "Daimon aK-5 “Harpy” 14.5mm (+25% HV)",
+        "Additional Names": "harpy 14.5mm;harpy 14.5mm ammo;harpy atr ammo;harpy at;colonial heavy fighter 14.5mm;heavy fighter 14.5mm",
         "Dev Name": "ATRifleAmmo",
         "Damage": "234.375",
         "DamageType": "AntiTankKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "harpy 14.5mm;harpy 14.5mm ammo;harpy atr ammo;harpy at;colonial heavy fighter 14.5mm;heavy fighter 14.5mm"
+        "Mount Dev Name": "AircraftFighter2C_Cannon",
+        "ObjectType": "Weapons"
     },
     "Luminary Mk. II Harbinger 14.5mm (+50% HV)": {
         "Name": "Luminary Mk. II Harbinger 14.5mm (+50% HV)",
+        "Additional Names": "warden fighter 14.5mm;luminary harbinger 14.5mm;harbinger 14.5mm;harbinger 14.5;",
         "Dev Name": "ATRifleAmmo",
-        "Vehicle Dev Name": "AircraftFighterW",
-        "Mount Dev Name": "AircraftFighterW_HMG",
         "Damage": "281.25",
         "DamageType": "AntiTankKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "warden fighter 14.5mm;luminary harbinger 14.5mm;harbinger 14.5mm;harbinger 14.5;"
+        "Vehicle Dev Name": "AircraftFighterW",
+        "Mount Dev Name": "AircraftFighterW_Cannon",
+        "ObjectType": "Weapons"
     },
     "Anti-Aircraft Shell": {
         "Name": "Anti-Aircraft Shell",
+        "Additional Names": "AA shell;zeal;bolas;flak shell;flak",
         "Dev Name": "AAAmmo",
         "Damage": "1200",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "AA shell;zeal;bolas;flak shell;flak"
+        "ObjectType": "Weapons"
     },
     "Absol Anti-Aircraft Rounds": {
         "Name": "Absol Anti-Aircraft Rounds",
+        "Additional Names": "light AA shell;light flak shell;light AA;mobile AA;Absol;Sagaris;colonial AA tank;colonial AA LT;colonial mobile AA;Birdeater;warden AA tank;warden AA LT;warden mobile AA;mobile AA;AA tank",
         "Dev Name": "LightAAAmmo",
         "Damage": "600",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "light AA shell;light flak shell;light AA;mobile AA;Absol;Sagaris;colonial AA tank;colonial AA LT;colonial mobile AA;Birdeater;warden AA tank;warden AA LT;warden mobile AA;mobile AA;AA tank"
+        "ObjectType": "Weapons"
     },
     "Mark II Raidbreaker": {
         "Name": "Mark II Raidbreaker",
+        "Additional Names": "bomber ammo;bomber shell;raidbreaker;raid breaker",
         "Dev Name": "BomberAmmo",
         "Damage": "1200",
         "DamageType": "BombHighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "bomber ammo;bomber shell;raidbreaker;raid breaker"
+        "ObjectType": "Weapons"
     },
     "912 Shrike Rounds": {
         "Name": "912 Shrike Rounds",
+        "Additional Names": "dive bomb;dive bomber ammo;shrike rounds;divebomb",
         "Dev Name": "DiveBomberAmmo",
         "Damage": "950",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "dive bomb;dive bomber ammo;shrike rounds;divebomb"
+        "ObjectType": "Weapons"
     },
     "8mm": {
         "Name": "8mm",
+        "Additional Names": "Ahti;colonial pistol;ferro;warden pistol",
         "Dev Name": "PistolAmmo",
         "Damage": "37.5",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "Ahti;colonial pistol;ferro;warden pistol"
+        "ObjectType": "Weapons"
     },
     ".44": {
         "Name": ".44",
+        "Additional Names": "44;cometa;revolver",
         "Dev Name": "RevolverAmmo",
-        "Damage": "75.0",
+        "Damage": "75",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "44;cometa;revolver"
+        "ObjectType": "Weapons"
     },
     "Buckshot": {
         "Name": "Buckshot",
+        "Additional Names": "Dragonfly;colonial shotgun",
         "Dev Name": "ShotgunAmmo",
         "Damage": "87.5",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "Dragonfly;colonial shotgun"
+        "ObjectType": "Weapons"
     },
     "9mm": {
         "Name": "9mm",
+        "Additional Names": "colonial heavy smg;colonial hsmg;fiddler;liar;lionclaw;warden heavy smg;warden hsmg;warden smg",
         "Dev Name": "SMGAmmo",
         "Damage": "33.75",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "colonial heavy smg;colonial hsmg;fiddler;liar;lionclaw;warden heavy smg;warden hsmg;warden smg"
+        "ObjectType": "Weapons"
     },
     "Bomastone Grenade": {
         "Name": "Bomastone Grenade",
         "Dev Name": "GrenadeC",
-        "Damage": "125.0",
+        "Damage": "125",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": ""
+        "ObjectType": "Weapons"
     },
     "AP/RPG": {
         "Name": "AP/RPG",
+        "Additional Names": "at rocket;atrpg;bane;venom;carnyx;aprpg",
         "Dev Name": "ATRPGAmmo",
-        "Damage": "550.0",
+        "Damage": "550",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "at rocket;atrpg;bane;venom;carnyx;aprpg"
+        "ObjectType": "Weapons"
     },
     "Ignifist 30": {
         "Name": "Ignifist 30",
+        "Additional Names": "igni;ignifist",
         "Dev Name": "ATRPGLightCAmmo",
-        "Damage": "375.0",
+        "Damage": "375",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "igni;ignifist"
+        "ObjectType": "Weapons"
     },
     "150mm": {
         "Name": "150mm",
+        "Additional Names": "callahan;collie 150 emplaced;collie battleship;collie spg;colonial battleship;colonial spg;exalt emplaced;huber emplaced;sarissa;stain;thunderbolt 150mm emplaced;titan;warden 150 emplaced;warden battleship;warden spg",
         "Dev Name": "HeavyArtilleryAmmo",
-        "Damage": "900.0",
+        "Damage": "900",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "callahan;collie 150 emplaced;collie battleship;collie spg;colonial battleship;colonial spg;exalt emplaced;huber emplaced;sarissa;stain;thunderbolt 150mm emplaced;titan;warden 150 emplaced;warden battleship;warden spg"
+        "ObjectType": "Weapons"
     },
     "ARC/RPG": {
         "Name": "ARC/RPG",
+        "Additional Names": "arc;arcrpg;bac;beat emplaced;bonecar;bonelaw;bonesaw;bonewagon;mounted bonesaw;polybolos emplaced",
         "Dev Name": "ATRPGIndirectAmmo",
-        "Damage": "675.0",
+        "Damage": "675",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "arc;arcrpg;bac;beat emplaced;bonecar;bonelaw;bonesaw;bonewagon;mounted bonesaw;polybolos emplaced"
+        "ObjectType": "Weapons"
     },
-    "Hydra\u2019s Whisper": {
-        "Name": "Hydra\u2019s Whisper",
+    "Hydra’s Whisper": {
+        "Name": "Hydra’s Whisper",
+        "Additional Names": "hydra",
         "Dev Name": "ExplosiveLightC",
-        "Damage": "550.0",
+        "Damage": "550",
         "DamageType": "Demolition",
-        "ObjectType": "Weapons",
-        "Additional Names": "hydra"
+        "ObjectType": "Weapons"
     },
     "BF5 White Ash Flask Grenade": {
         "Name": "BF5 White Ash Flask Grenade",
+        "Additional Names": "flask",
         "Dev Name": "ATGrenadeW",
-        "Damage": "300.0",
+        "Damage": "300",
         "DamageType": "AntiTankExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "flask"
+        "ObjectType": "Weapons"
     },
     "RifleAutomaticWSingleShotAmmo": {
         "Name": "7.62mm",
+        "Additional Names": "sampo (semi);sampo (single)",
         "Dev Name": "RifleAutomaticWSingleShotAmmo",
         "Damage": "56.25",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "sampo (semi);sampo (single)"
+        "ObjectType": "Weapons"
     },
     "Tremola Grenade GPb-1": {
         "Name": "Tremola Grenade GPb-1",
+        "Additional Names": "tremola;fissura;gac;grenade launcher armoured car;knave;lunaire",
         "Dev Name": "HELaunchedGrenade",
-        "Damage": "400.0",
+        "Damage": "400",
         "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "tremola;fissura;gac;grenade launcher armoured car;knave;lunaire"
+        "ObjectType": "Weapons"
     },
     "94.5mm": {
         "Name": "94.5mm",
+        "Additional Names": "btd;hasta",
         "Dev Name": "ATLargeAmmo",
-        "Damage": "1750.0",
+        "Damage": "1750",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "btd;hasta"
+        "ObjectType": "Weapons"
     },
     "4C-Fire Rocket": {
         "Name": "4C-Fire Rocket",
+        "Additional Names": "rocket halftrack;rocket ht;fire rockets;4c rockets;4c",
         "Dev Name": "FireRocketAmmo",
-        "Damage": "145.0",
+        "Damage": "145",
         "DamageType": "IncendiaryHighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "rocket halftrack;rocket ht;fire rockets;4c rockets;4c"
+        "ObjectType": "Weapons"
     },
     "3C-High Explosive Rocket": {
         "Name": "3C-High Explosive Rocket",
+        "Additional Names": "hades net (emplaced);katyusha;rocket scout tank;rocket st;rocket truck;3C rockets;3C;HE rockets",
         "Dev Name": "HERocketAmmo",
-        "Damage": "700.0",
+        "Damage": "700",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "hades net (emplaced);katyusha;rocket scout tank;rocket st;rocket truck;3C rockets;3C;HE rockets"
+        "ObjectType": "Weapons"
     },
     "Flame Ammo": {
         "Name": "Flame Ammo",
+        "Additional Names": "flame lt;flame tankette",
         "Dev Name": "FlameAmmo",
-        "Damage": "25.0",
-        "DamageType": "IncendiaryHighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "flame lt;flame tankette"
+        "Damage": "25",
+        "DamageType": "Incendiary",
+        "ObjectType": "Weapons"
     },
     "Flame Backpack Ammo": {
         "Name": "Flame Backpack Ammo",
+        "Additional Names": "colonial flame thrower;warden flame thrower",
         "Dev Name": "FlameBackpackAmmo",
-        "Damage": "15.0",
-        "DamageType": "IncendiaryHighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "colonial flame thrower;warden flame thrower"
+        "Damage": "15",
+        "DamageType": "Incendiary",
+        "ObjectType": "Weapons"
     },
     "Havoc Charge Detonator": {
         "Name": "Havoc Charge Detonator",
+        "Additional Names": "havoc;havoc charge",
         "Dev Name": "SatchelChargeT",
-        "Damage": "1950.0",
+        "Damage": "1950",
         "DamageType": "Demolition",
-        "ObjectType": "Weapons",
-        "Additional Names": "havoc;havoc charge"
+        "ObjectType": "Weapons"
     },
-    "Model-7 \u201cEvie\u201d": {
-        "Name": "Model-7 \u201cEvie\u201d",
+    "Model-7 “Evie”": {
+        "Name": "Model-7 “Evie”",
+        "Additional Names": "depth charge",
         "Dev Name": "DepthChargeAmmo",
-        "Damage": "900.0",
+        "Damage": "900",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "depth charge"
+        "ObjectType": "Weapons"
     },
     "E680-S Rudder Lock": {
         "Name": "E680-S Rudder Lock",
+        "Additional Names": "sea mine;water mine;rudderlock;seamine",
         "Dev Name": "WaterMine",
-        "Damage": "1350.0",
+        "Damage": "1350",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "sea mine;water mine;rudderlock;seamine"
+        "ObjectType": "Weapons"
     },
     "E681-B Hullbreaker Mine": {
         "Name": "E681-B Hullbreaker Mine",
+        "Additional Names": "surface mine;small sea mine;small water mine;Hullbreaker;Emissary;Daedalus",
         "Dev Name": "SurfaceWaterMine",
-        "Damage": "650.0",
+        "Damage": "650",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "surface mine;small sea mine;small water mine;Hullbreaker;Emissary;Daedalus"
+        "ObjectType": "Weapons"
     },
     "Moray Torpedo": {
         "Name": "Moray Torpedo",
+        "Additional Names": "colonial sub;colonial submarine;nakki;trident;warden sub;warden submarine;moray;torps;torpedo",
         "Dev Name": "TorpedoAmmo",
-        "Damage": "3550.0",
+        "Damage": "3550",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "colonial sub;colonial submarine;nakki;trident;warden sub;warden submarine;moray;torps;torpedo"
+        "ObjectType": "Weapons"
     },
     "Tenta Torpedo": {
         "Name": "Tenta Torpedo",
+        "Additional Names": "medium torpedo;med torp;medium torp;aircraft torp;air torp;aircraft torpedo;tenta",
         "Dev Name": "AircraftTorpedoAmmo",
-        "Damage": "1500.0",
+        "Damage": "1500",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "medium torpedo;med torp;medium torp;aircraft torp;air torp;aircraft torpedo;warden torpedo bomber;torpedo bomber;M925 Austringer Man-O-War;torp bomber"
+        "ObjectType": "Weapons"
     },
-    "M925 Austringer Man-O-War Moray Torpedo (-30% LV)": {
-        "Name": "M925 Austringer Man-O-War Moray Torpedo (-30% LV)",
-        "Dev Name": "TorpedoAmmo",
-        "Damage": "2458.0",
+    "M925 Austringer Man-O-War Torpedo (-30% LV)": {
+        "Name": "M925 Austringer Man-O-War Torpedo (-30% LV)",
+        "Additional Names": "lv torpedo;lv torp;torpedo bomber;man-o-war;man of war;M925 Austringer Man-O-War Tenta Torpedo;man-o-war torpedo;man of war torpedo;man-o-war tenta;warden torpedo bomber;M925 Austringer Man-O-War;torp bomber;man o war torpedo;man o war",
+        "Dev Name": "AircraftTorpedoAmmo",
+        "Damage": "1050",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "lv torpedo;lv torp;torpedo bomber;man-o-war;man of war"
+        "Mount Dev Name": "AircraftTorpedoWDriver",
+        "ObjectType": "Weapons"
     },
     "Quillback Torpedo": {
         "Name": "Quillback Torpedo",
+        "Additional Names": "minitorpedo;mini torpedo;quillback;small torpedo;minitorp;mini torp;Perdix",
         "Dev Name": "MiniTorpedoAmmo",
-        "Damage": "500.0",
+        "Damage": "500",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "minitorpedo;mini torpedo;quillback;small torpedo;minitorp;mini torp;Perdix"
+        "ObjectType": "Weapons"
     },
     "Incendiary Mortar Shell": {
         "Name": "Incendiary Mortar Shell",
+        "Additional Names": "fire mortar;flame mortar",
         "Dev Name": "MortarAmmoFlame",
-        "Damage": "55.0",
+        "Damage": "55",
         "DamageType": "IncendiaryHighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "fire mortar;flame mortar"
+        "ObjectType": "Weapons"
     },
     "B2 Varsi Anti-Tank Grenade": {
         "Name": "B2 Varsi Anti-Tank Grenade",
+        "Additional Names": "varsi;varsis",
         "Dev Name": "ATLaunchedGrenadeW",
-        "Damage": "425.0",
+        "Damage": "425",
         "DamageType": "AntiTankExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "varsi;varsis"
+        "ObjectType": "Weapons"
     },
-    "Crow\u2019s Foot Mine": {
-        "Name": "Crow\u2019s Foot Mine",
+    "Crow’s Foot Mine": {
+        "Name": "Crow’s Foot Mine",
+        "Additional Names": "ap mine;infantry mine;anti personnel mine",
         "Dev Name": "InfantryMine",
         "Damage": "312.5",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "ap mine;infantry mine;anti personnel mine"
+        "ObjectType": "Weapons"
     },
-    "G40 \u201cSagittarii\u201d (FMG) ammo": {
-        "Name": "G40 \u201cSagittarii\u201d (FMG)",
+    "G40 “Sagittarii” (FMG) ammo": {
+        "Name": "G40 “Sagittarii” (FMG)",
+        "Additional Names": "collie fmg;fmg;field machine gun",
         "Dev Name": "MGAmmo",
-        "Vehicle Dev Name": "FieldMGC",
-        "Mount Dev Name": "FieldMachineGunGunner",
         "Damage": "82.5",
         "DamageType": "HeavyKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "collie fmg;fmg;field machine gun"
+        "Vehicle Dev Name": "FieldMGC",
+        "Mount Dev Name": "FieldMachineGunGunner",
+        "ObjectType": "Weapons"
     },
     "Swallowtail 988/127-2 (FMG) ammo": {
         "Name": "Swallowtail 988/127-2 (FMG)",
+        "Additional Names": "warden fmg",
         "Dev Name": "MGAmmo",
-        "Vehicle Dev Name": "FieldMGW",
-        "Mount Dev Name": "FieldMachineGunGunner",
         "Damage": "82.5",
         "DamageType": "HeavyKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "warden fmg"
+        "Vehicle Dev Name": "FieldMGW",
+        "Mount Dev Name": "FieldMachineGunGunner",
+        "ObjectType": "Weapons"
     },
     "Noble Widow MK. XIV (HTD) ammo": {
         "Name": "Noble Widow MK. XIV (HTD)",
+        "Additional Names": "htd;widow",
         "Dev Name": "ATAmmo",
+        "Damage": "1050",
+        "DamageType": "ArmourPiercing",
         "Vehicle Dev Name": "DestroyerTankW",
         "Mount Dev Name": "DestroyerTankWGunner",
-        "Damage": "1050.0",
-        "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "htd;widow"
+        "ObjectType": "Weapons"
     },
-    "40-45 \u201cSmelter\u201d Heavy Field Gun (HVFAT) ammo": {
-        "Name": "40-45 \u201cSmelter\u201d Heavy Field Gun (HVFAT)",
+    "40-45 “Smelter” Heavy Field Gun (HVFAT) ammo": {
+        "Name": "40-45 “Smelter” Heavy Field Gun (HVFAT)",
+        "Additional Names": "hv40;hv40mm",
         "Dev Name": "LightTankAmmo",
+        "Damage": "810",
+        "DamageType": "Explosive",
         "Vehicle Dev Name": "FieldCannonDamageC",
         "Mount Dev Name": "FieldCannonDamageCGunGunner",
-        "Damage": "810.0",
-        "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "hv40;hv40mm"
+        "ObjectType": "Weapons"
     },
     "Balfour Rampart 68mm (HVFC) ammo": {
         "Name": "Balfour Rampart 68mm (HVFC)",
+        "Additional Names": "hvfat",
         "Dev Name": "ATAmmo",
+        "Damage": "750",
+        "DamageType": "ArmourPiercing",
         "Vehicle Dev Name": "FieldATDamageW",
         "Mount Dev Name": "FieldATDamageWGunner",
-        "Damage": "750.0",
-        "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "hvfat"
+        "ObjectType": "Weapons"
     },
     "Gallagher Outlaw Mk. II (Cruiser) ammo": {
         "Name": "Gallagher Outlaw Mk. II (Cruiser)",
+        "Additional Names": "outlaw",
         "Dev Name": "LightTankAmmo",
+        "Damage": "720",
+        "DamageType": "Explosive",
         "Vehicle Dev Name": "MediumTank2RangeW",
         "Mount Dev Name": "MediumTank2RangeWGunner",
-        "Damage": "720.0",
-        "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "outlaw"
+        "ObjectType": "Weapons"
     },
     "Cullen Predator Mk. III ammo": {
         "Name": "Cullen Predator Mk. III",
+        "Additional Names": "warden sht;sht;predator",
         "Dev Name": "ATLargeAmmo",
-        "Vehicle Dev Name": "SuperTankW",
-        "Mount Dev Name": "SuperTankWGunner",
         "Damage": "2187.5",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "warden sht;sht;predator"
+        "Vehicle Dev Name": "SuperTankW",
+        "Mount Dev Name": "SuperTankWGunner",
+        "ObjectType": "Weapons"
     },
     "Silverhand Lordscar Mk. X ammo": {
         "Name": "Silverhand Lordscar Mk. X",
+        "Additional Names": "lordscar;std",
         "Dev Name": "ATLargeAmmo",
-        "Vehicle Dev Name": "MediumTankATW",
-        "Mount Dev Name": "MediumTankATWGunner",
         "Damage": "1200.5",
         "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "lordscar;std"
+        "Vehicle Dev Name": "MediumTankATW",
+        "Mount Dev Name": "MediumTankATWGunner",
+        "ObjectType": "Weapons"
     },
     "Duncan's Coin (ATR Field Gun) ammo": {
         "Name": "Duncan's Coin (ATR Field Gun)",
+        "Additional Names": "warden anti tank field gun;warden atr field gun",
         "Dev Name": "ATRifleAmmo",
-        "Vehicle Dev Name": "FieldAT2W",
-        "Mount Dev Name": "FieldAT2WGunner",
         "Damage": "234.375",
         "DamageType": "AntiTankKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "warden anti tank field gun;warden atr field gun"
+        "Vehicle Dev Name": "FieldAT2W",
+        "Mount Dev Name": "FieldAT2WGunner",
+        "ObjectType": "Weapons"
     },
-    "945g \u201cStygian Bolt\u201d ammo": {
-        "Name": "945g \u201cStygian Bolt\u201d",
+    "945g “Stygian Bolt” ammo": {
+        "Name": "945g “Stygian Bolt”",
+        "Additional Names": "styg;stygian",
         "Dev Name": "ATLargeAmmo",
+        "Damage": "2625",
+        "DamageType": "ArmourPiercing",
         "Vehicle Dev Name": "LargeFieldATC",
         "Mount Dev Name": "LargeFieldATCGunner",
-        "Damage": "2625.0",
-        "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "styg;stygian"
+        "ObjectType": "Weapons"
     },
     "Balfour Stockade 75mm ammo": {
         "Name": "Balfour Stockade 75mm",
+        "Additional Names": "stockade",
         "Dev Name": "BattleTankAmmo",
-        "Vehicle Dev Name": "LargeFieldCannonW",
-        "Mount Dev Name": "LargeFieldCannonWGunner",
         "Damage": "2362.5",
         "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "stockade"
+        "Vehicle Dev Name": "LargeFieldCannonW",
+        "Mount Dev Name": "LargeFieldCannonWGunner",
+        "ObjectType": "Weapons"
     },
     "Blakerow 871 ammo": {
         "Name": "Blakerow 871",
+        "Additional Names": "Blakerow",
         "Dev Name": "RifleAmmo",
-        "Infantry Weapon Dev Name": "RifleLightW",
         "Damage": "49.95",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "Blakerow"
+        "Infantry Weapon Dev Name": "RifleLightW",
+        "ObjectType": "Weapons"
     },
     "Catara mo.II ammo": {
         "Name": "Catara mo.II",
+        "Additional Names": "catara",
         "Dev Name": "MGAmmo",
-        "Infantry Weapon Dev Name": "AssaultRifleC",
-        "Damage": "44.0",
+        "Damage": "44",
         "DamageType": "HeavyKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "catara"
+        "Infantry Weapon Dev Name": "AssaultRifleC",
+        "ObjectType": "Weapons"
     },
     "Clancy-Raca M4 ammo": {
         "Name": "Clancy-Raca M4",
+        "Additional Names": "Clancy-Raca;warden sniper",
         "Dev Name": "RifleAmmo",
-        "Infantry Weapon Dev Name": "SniperRifleW",
         "Damage": "87.1875",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "Clancy-Raca;warden sniper"
+        "Infantry Weapon Dev Name": "SniperRifleW",
+        "ObjectType": "Weapons"
     },
     "KRR3-792 Auger ammo": {
         "Name": "KRR3-792 Auger",
+        "Additional Names": "Auger;colonial sniper",
         "Dev Name": "RifleAmmo",
-        "Infantry Weapon Dev Name": "SniperRifleC",
         "Damage": "87.1875",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "Auger;colonial sniper"
+        "Infantry Weapon Dev Name": "SniperRifleC",
+        "ObjectType": "Weapons"
     },
-    "\u201cThe Pitch Gun\u201d mc.V ammo": {
-        "Name": "\u201cThe Pitch Gun\u201d mc.V",
+    "“The Pitch Gun” mc.V ammo": {
+        "Name": "“The Pitch Gun” mc.V",
+        "Additional Names": "pitch gun;colonial smg",
         "Dev Name": "SMGAmmo",
-        "Infantry Weapon Dev Name": "SMGC",
         "Damage": "25.3125",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "pitch gun;colonial smg"
+        "Infantry Weapon Dev Name": "SMGC",
+        "ObjectType": "Weapons"
     },
     "Fuscina pi.I ammo": {
         "Name": "Fuscina pi.I",
+        "Additional Names": "fuscina",
         "Dev Name": "RifleAmmo",
-        "Infantry Weapon Dev Name": "RifleLightC",
         "Damage": "49.95",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "fuscina"
+        "Infantry Weapon Dev Name": "RifleLightC",
+        "ObjectType": "Weapons"
     },
     "Malone MK.2 ammo": {
         "Name": "Malone MK.2",
+        "Additional Names": "malone 12.7mm;malone12.7",
         "Dev Name": "MGAmmo",
-        "Infantry Weapon Dev Name": "MGW",
-        "Damage": "44.0",
+        "Damage": "44",
         "DamageType": "HeavyKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "malone 12.7mm;malone12.7"
+        "Infantry Weapon Dev Name": "MGW",
+        "ObjectType": "Weapons"
     },
     "Cascadier 873 ammo": {
         "Name": "Cascadier 873",
+        "Additional Names": "cascadier;burst pistol",
         "Dev Name": "PistolAmmo",
-        "Infantry Weapon Dev Name": "PistolLightW",
         "Damage": "33.3",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "cascadier;burst pistol"
+        "Infantry Weapon Dev Name": "PistolLightW",
+        "ObjectType": "Weapons"
     },
     "Booker Storm Rifle Model 838 ammo": {
         "Name": "Booker Storm Rifle Model 838",
+        "Additional Names": "Hv792;booker",
         "Dev Name": "AssaultRifleAmmo",
-        "Infantry Weapon Dev Name": "AssaultRifleHeavyW",
         "Damage": "52.5",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "Hv792;booker"
+        "Infantry Weapon Dev Name": "AssaultRifleHeavyW",
+        "ObjectType": "Weapons"
     },
     "Volta r.I Repeater ammo": {
         "Name": "Volta r.I Repeater",
+        "Additional Names": "volta",
         "Dev Name": "RifleAmmo",
-        "Infantry Weapon Dev Name": "RifleHeavyC",
         "Damage": "98.4375",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "volta"
+        "Infantry Weapon Dev Name": "RifleHeavyC",
+        "ObjectType": "Weapons"
     },
     "The Hangman 757 ammo": {
         "Name": "The Hangman 757",
+        "Additional Names": "hangman",
         "Dev Name": "RevolverAmmo",
-        "Infantry Weapon Dev Name": "RifleHeavyW",
         "Damage": "97.5",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "hangman"
+        "Infantry Weapon Dev Name": "RifleHeavyW",
+        "ObjectType": "Weapons"
     },
     "Sampo Auto-Rifle 77 (Auto) ammo": {
         "Name": "Sampo Auto-Rifle 77 (Auto)",
+        "Additional Names": "sampo (auto)",
         "Dev Name": "RifleAmmo",
-        "Infantry Weapon Dev Name": "RifleAutomaticW",
-        "Damage": "45.0",
+        "Damage": "45",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "sampo (auto)"
+        "Infantry Weapon Dev Name": "RifleAutomaticW",
+        "ObjectType": "Weapons"
     },
     "No.2B Hawthorne ammo": {
         "Name": "No.2B Hawthorne",
+        "Additional Names": "Howthorne",
         "Dev Name": "RifleAmmo",
-        "Infantry Weapon Dev Name": "RifleShortW",
         "Damage": "49.95",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "Howthorne"
+        "Infantry Weapon Dev Name": "RifleShortW",
+        "ObjectType": "Weapons"
     },
     "228 Satterley Heavy Storm Rifle ammo": {
         "Name": "228 Satterley Heavy Storm Rifle",
+        "Additional Names": "warden burst atr",
         "Dev Name": "ATRifleAmmo",
-        "Infantry Weapon Dev Name": "ATRifleAssaultW",
         "Damage": "140.625",
         "DamageType": "AntiTankKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "warden burst atr"
+        "Infantry Weapon Dev Name": "ATRifleAssaultW",
+        "ObjectType": "Weapons"
     },
     "Booker Greyhound Model 910 ammo": {
         "Name": "Booker Greyhound Model 910",
+        "Additional Names": "warden storm atr;warden auto atr",
         "Dev Name": "ATRifleAmmo",
+        "Damage": "131.25",
+        "DamageType": "AntiTankKinetic",
         "Infantry Weapon Dev Name": "ATRifleAutomaticW",
-        "Damage": "131.25",
-        "DamageType": "AntiTankKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "warden storm atr;warden auto atr"
+        "ObjectType": "Weapons"
     },
-    "\u201cDawn\u201d Ve.II ammo": {
-        "Name": "\u201cDawn\u201d Ve.II",
+    "“Dawn” Ve.II ammo": {
+        "Name": "“Dawn” Ve.II",
+        "Additional Names": "dawn;colonial burst atr",
         "Dev Name": "ATRifleAmmo",
-        "Infantry Weapon Dev Name": "ATRifleLightC",
         "Damage": "131.25",
         "DamageType": "AntiTankKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "dawn;colonial burst atr"
+        "Infantry Weapon Dev Name": "ATRifleLightC",
+        "ObjectType": "Weapons"
     },
     "No.4 The Pillory Scattergun ammo": {
         "Name": "No.4 The Pillory Scattergun",
+        "Additional Names": "Scattergun;warden shotgun;Pillory",
         "Dev Name": "ShotgunAmmo",
-        "Infantry Weapon Dev Name": "ShotgunW",
         "Damage": "78.75",
         "DamageType": "LightKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "Scattergun;warden shotgun;Pillory"
+        "Infantry Weapon Dev Name": "ShotgunW",
+        "ObjectType": "Weapons"
     },
     "Leary Snare Trap 20 ammo": {
         "Name": "Leary Snare Trap 20",
+        "Additional Names": "warden emg;emg;leary snare trap;warden emg unemplaced;emg unemplaced;leary snare trap unemplaced",
         "Dev Name": "AircraftAmmo",
+        "Damage": "97.5",
+        "DamageType": "Shrapnel",
         "Emplacement Dev Name": "EmplacedInfantryW",
         "Mount Dev Name": "EmplacedInfantryWGunner",
+        "ObjectType": "Weapons"
+    },
+    "DAE 1b-2 “Serra” ammo": {
+        "Name": "DAE 1b-2 “Serra”",
+        "Additional Names": "collie emg emplaced;triple emg emplaced;serra emplaced",
+        "Dev Name": "AircraftAmmo",
         "Damage": "97.5",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "warden emg;emg;leary snare trap;warden emg unemplaced;emg unemplaced;leary snare trap unemplaced"
-    },
-    "DAE 1b-2 \u201cSerra\u201d ammo": {
-        "Name": "DAE 1b-2 \u201cSerra\u201d",
-        "Dev Name": "AircraftAmmo",
         "Emplacement Dev Name": "EmplacedInfantryC",
         "Mount Dev Name": "EmplacedInfantryCGunner",
-        "Damage": "97.5",
-        "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "collie emg emplaced;triple emg emplaced;serra emplaced"
+        "ObjectType": "Weapons"
     },
     "Huber Starbreaker 94.5mm ammo": {
         "Name": "Huber Starbreaker 94.5mm",
+        "Additional Names": "starbreaker emplaced",
         "Dev Name": "ATLargeAmmo",
+        "Damage": "2625",
+        "DamageType": "ArmourPiercing",
         "Emplacement Dev Name": "EmplacedATLargeW",
         "Mount Dev Name": "EmplacedATLargeWGunner",
-        "Damage": "2625.0",
-        "DamageType": "ArmourPiercing",
-        "ObjectType": "Weapons",
-        "Additional Names": "starbreaker emplaced"
+        "ObjectType": "Weapons"
     },
-    "DAE 2a-1 \u201cRuptura\u201d ammo": {
-        "Name": "DAE 2a-1 \u201cRuptura\u201d",
+    "DAE 2a-1 “Ruptura” ammo": {
+        "Name": "DAE 2a-1 “Ruptura”",
+        "Additional Names": "ruptura emplaced",
         "Dev Name": "BattleTankAmmo",
-        "Emplacement Dev Name": "EmplacedCannonLargeC",
-        "Mount Dev Name": "EmplacedCannonLargeCGunner",
         "Damage": "2362.5",
         "DamageType": "Explosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "ruptura emplaced"
+        "Emplacement Dev Name": "EmplacedCannonLargeC",
+        "Mount Dev Name": "EmplacedCannonLargeCGunner",
+        "ObjectType": "Weapons"
     },
     "Lamentum mm.IV ammo": {
         "Name": "Lamentum mm.IV",
+        "Additional Names": "lamentum",
         "Dev Name": "MGAmmo",
-        "Tripod Dev Name": "DeployedMGTC",
-        "Mount Dev Name": "MGTC",
         "Damage": "103.125",
         "DamageType": "HeavyKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "lamentum"
+        "Tripod Dev Name": "DeployedMGTC",
+        "Mount Dev Name": "MGTC",
+        "ObjectType": "Weapons"
     },
-    "\u201cTyphon\u201d ra.XII ammo": {
-        "Name": "\u201cTyphon\u201d ra.XII",
+    "“Typhon” ra.XII ammo": {
+        "Name": "“Typhon” ra.XII",
+        "Additional Names": "typhon",
         "Dev Name": "ATRifleAmmo",
+        "Damage": "225",
+        "DamageType": "AntiTankKinetic",
         "Tripod Dev Name": "DeployedATRifleTC",
         "Mount Dev Name": "ATRifleTC",
-        "Damage": "225.0",
-        "DamageType": "AntiTankKinetic",
-        "ObjectType": "Weapons",
-        "Additional Names": "typhon"
+        "ObjectType": "Weapons"
     },
     "Large Ship AI Shell": {
         "Name": "Large Ship AI Shell",
+        "Additional Names": "ship ai;ship ai mortar;large ship ai",
         "Dev Name": "Large Ship AI Shell",
         "Damage": "650.0",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "ship ai;ship ai mortar;large ship ai"
+        "ObjectType": "Weapons"
     },
     "AI Anti-Air Gun Shell": {
         "Name": "AI Anti-Air Gun Shell",
+        "Additional Names": "anti air ai;ai aa gun;aa ai",
         "Dev Name": "AI Anti-Air Gun Shell",
-        "Damage": "2400.0",
+        "Damage": "2400",
         "DamageType": "Shrapnel",
-        "ObjectType": "Weapons",
-        "Additional Names": "anti air ai;ai aa gun;aa ai"
+        "ObjectType": "Weapons"
     },
     "Coastal Gun Shell": {
         "Name": "Coastal Gun Shell",
+        "Additional Names": "coastal ai;coastal gun",
         "Dev Name": "Coastal Gun Shell",
-        "Damage": "900.0",
+        "Damage": "900",
         "DamageType": "HighExplosive",
-        "ObjectType": "Weapons",
-        "Additional Names": "coastal ai;coastal gun"
+        "ObjectType": "Weapons"
     }
 }
