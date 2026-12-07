@@ -1,9 +1,8 @@
 
 import parse
 from fuzzywuzzy import fuzz
-import main
 import utils
-import bot
+import errors
 from fuzzywuzzy import process
 
 
@@ -72,9 +71,9 @@ def fuzzy_match_target_name(name, targets_dictionary = parse.targets_dictionary)
                 good_score_list.append(key)
         if max_score < 65:
             if targets_dictionary != parse.targets_dictionary:
-                raise bot.TargetOfTypeNotFoundError(name)
+                raise errors.TargetOfTypeNotFoundError(name)
             else:
-                raise bot.TargetNotFoundError(name)
+                raise errors.TargetNotFoundError(name)
         if parse.check_if_location_name(name):
             tokens["location_name"] = name
         if len(good_score_list)>1:  #this is INSANELY inefficient and yet I can't find a proper solution to the bug this fixes
@@ -108,7 +107,7 @@ def fuzzy_match_weapon_name(name):
         if score == 100:
             good_score_list.append(key)
     if max_score < 65:
-        raise bot.WeaponNotFoundError(name)
+        raise errors.WeaponNotFoundError(name)
     if len(good_score_list)>1:  #this is INSANELY inefficient and yet I can't find a proper solution to the bug this fixes
                 max_score = 0          #in the amount of time I currently have to work on this so it'll have to do. We're not low on processing time anyway.
                 max_key = None
@@ -147,7 +146,7 @@ def fuzzy_match_any(name):
         if num_perfect>1:
             return fuzzy_perfect_match_any(name)
     if max_score < 75:
-        raise bot.EntityNotFoundError(name)
+        raise errors.EntityNotFoundError(name)
     output = {"max_value":max_value,"type":type}
     return output
 
@@ -162,7 +161,7 @@ def fuzzy_perfect_match_any(name):
             max_value = value
             type = parse.all[max_value]["ObjectType"]
     if max_score < 50:
-        raise bot.EntityNotFoundError(name)
+        raise errors.EntityNotFoundError(name)
     output = {"max_value":max_value,"type":type}
     return output
 
