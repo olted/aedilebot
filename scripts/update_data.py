@@ -158,7 +158,8 @@ SEED_BUNKER_SOURCES = {
     "sc": [None, None, "LRArtillery"],
     "ws": [None, None, "WeatherStation"],
     "fortress": [None, None, "FortGarrisonStation"],
-    "radar": [None, None, "FortLargeRadar"],
+    "radar(small)": ["FortRadarT1", "FortRadarT2", "FortRadarT3"],
+    "radar(large)": [None, None, "FortLargeRadar"],
 }
 
 
