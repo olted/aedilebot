@@ -540,7 +540,7 @@
     },
     "Quillback Torpedo": {
         "Name": "Quillback Torpedo",
-        "Additional Names": "minitorpedo;mini torpedo;quillback;small torpedo;minitorp;mini torp",
+        "Additional Names": "minitorpedo;mini torpedo;quillback;small torpedo;minitorp;mini torp;AF-e “Palaemon” Torpedo;palaemon;palaemon torpedo;colonial light sub torpedo;colonial mini sub torpedo;Hodari Torpedo;hodari;warden light sub torpedo;warden mini sub torpedo",
         "Dev Name": "MiniTorpedoAmmo",
         "Damage": "500",
         "DamageType": "ArmourPiercing",
@@ -986,7 +986,7 @@
     },
     "921 Ogre Rocket": {
         "Name": "921 Ogre Rocket",
-        "Additional Names": "ogre;ogre rocket;921 ogre;aa bt rocket;aa battle tank rocket",
+        "Additional Names": "ogre;ogre rocket;921 ogre;aa bt rocket;aa battle tank rocket;Lance-50 “Lampades” Ogre Rocket;lampades;lampades rocket;colonial aa bt rocket;lampades ogre;Flood Veilcleave Mk. X Ogre Rocket;veilcleave;veilcleave rocket;warden aa bt rocket;veilcleave ogre",
         "Dev Name": "BattleTankAAAmmo",
         "Damage": "800",
         "DamageType": "Shrapnel",
@@ -994,7 +994,7 @@
     },
     "Model-8 “Kappa”": {
         "Name": "Model-8 “Kappa”",
-        "Additional Names": "kappa;mini depth charge;small depth charge",
+        "Additional Names": "kappa;mini depth charge;small depth charge;Type F - “Abyss Trawler” Kappa;abyss trawler;trawler;abyss trawler kappa;colonial sonar boat depth charge;Rinnspeir Reefward Kappa;reefward;reefward kappa;warden sonar boat depth charge",
         "Dev Name": "MiniDepthChargeAmmo",
         "Damage": "400",
         "DamageType": "HighExplosive",
@@ -1032,66 +1032,6 @@
         "DamageType": "HighExplosive",
         "Vehicle Dev Name": "AircraftTorpedoC",
         "Mount Dev Name": "AircraftTorpedoCDriver",
-        "ObjectType": "Weapons"
-    },
-    "AF-e “Palaemon” Torpedo": {
-        "Name": "AF-e “Palaemon” Torpedo",
-        "Additional Names": "palaemon;palaemon torpedo;colonial light sub torpedo;colonial mini sub torpedo",
-        "Dev Name": "MiniTorpedoAmmo",
-        "Damage": "500",
-        "DamageType": "ArmourPiercing",
-        "Vehicle Dev Name": "SubmarineLightC",
-        "Mount Dev Name": "SubmarineLightCTorpedoGunner",
-        "ObjectType": "Weapons"
-    },
-    "Hodari Torpedo": {
-        "Name": "Hodari Torpedo",
-        "Additional Names": "hodari;hodari torpedo;warden light sub torpedo;warden mini sub torpedo",
-        "Dev Name": "MiniTorpedoAmmo",
-        "Damage": "500",
-        "DamageType": "ArmourPiercing",
-        "Vehicle Dev Name": "SubmarineLightW",
-        "Mount Dev Name": "SubmarineLightCTorpedoGunner",
-        "ObjectType": "Weapons"
-    },
-    "Lance-50 “Lampades” Ogre Rocket": {
-        "Name": "Lance-50 “Lampades” Ogre Rocket",
-        "Additional Names": "lampades;lampades rocket;colonial aa bt rocket;lampades ogre",
-        "Dev Name": "BattleTankAAAmmo",
-        "Damage": "800",
-        "DamageType": "Shrapnel",
-        "Vehicle Dev Name": "BattleTankAAC",
-        "Mount Dev Name": "BattleTankAACRocket",
-        "ObjectType": "Weapons"
-    },
-    "Flood Veilcleave Mk. X Ogre Rocket": {
-        "Name": "Flood Veilcleave Mk. X Ogre Rocket",
-        "Additional Names": "veilcleave;veilcleave rocket;warden aa bt rocket;veilcleave ogre",
-        "Dev Name": "BattleTankAAAmmo",
-        "Damage": "800",
-        "DamageType": "Shrapnel",
-        "Vehicle Dev Name": "BattleTankAAW",
-        "Mount Dev Name": "BattleTankAAWRocket",
-        "ObjectType": "Weapons"
-    },
-    "Type F - “Abyss Trawler” Kappa": {
-        "Name": "Type F - “Abyss Trawler” Kappa",
-        "Additional Names": "abyss trawler;trawler;abyss trawler kappa;colonial sonar boat depth charge",
-        "Dev Name": "MiniDepthChargeAmmo",
-        "Damage": "400",
-        "DamageType": "HighExplosive",
-        "Vehicle Dev Name": "LightBoatSonarC",
-        "Mount Dev Name": "LightBoatSonarCDepthChargeGunner",
-        "ObjectType": "Weapons"
-    },
-    "Rinnspeir Reefward Kappa": {
-        "Name": "Rinnspeir Reefward Kappa",
-        "Additional Names": "reefward;reefward kappa;warden sonar boat depth charge",
-        "Dev Name": "MiniDepthChargeAmmo",
-        "Damage": "400",
-        "DamageType": "HighExplosive",
-        "Vehicle Dev Name": "LightBoatSonarW",
-        "Mount Dev Name": "LightBoatSonarWDepthChargeGunner",
         "ObjectType": "Weapons"
     }
 }

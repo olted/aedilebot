@@ -2817,6 +2817,7 @@
         "ObjectType": "Tripods"
     },
     "Deployed Air Raid Siren": {
+        "Name": "Deployed Air Raid Siren",
         "Additional Names": "air raid siren;deployed air raid siren",
         "Dev Name": "DeployedAirSirenT",
         "Health": "1200",
@@ -3336,15 +3337,40 @@
         "StructuralIntegrity": "1",
         "ObjectType": "Structures"
     },
-    "Bridge": {
-        "Name": "Bridge",
+    "Long Bridge": {
+        "Name": "Long Bridge",
+        "Additional Names": "large bridge;big bridge",
         "Dev Name": "DrawbridgeC",
         "Health": "7000",
-        "Mitigation Type": "Tier2BStructure",
+        "Mitigation Type": "Tier3Structure",
         "Cost: Bmat": "350",
         "DecayStartHours": "0",
         "DecayDurationHours": "0",
         "RepairCost": "350",
+        "StructuralIntegrity": "1",
+        "ObjectType": "Structures"
+    },
+    "Two Tier Bridge": {
+        "Name": "Two Tier Bridge",
+        "Dev Name": "DrawbridgeA",
+        "Health": "5600",
+        "Mitigation Type": "Tier3Structure",
+        "Cost: Bmat": "300",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "300",
+        "StructuralIntegrity": "1",
+        "ObjectType": "Structures"
+    },
+    "Double Bridge": {
+        "Name": "Double Bridge",
+        "Dev Name": "DrawbridgeB",
+        "Health": "4200",
+        "Mitigation Type": "Tier3Structure",
+        "Cost: Bmat": "250",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "250",
         "StructuralIntegrity": "1",
         "ObjectType": "Structures"
     },
@@ -3370,19 +3396,6 @@
         "DecayStartHours": "0",
         "DecayDurationHours": "0",
         "RepairCost": "400",
-        "StructuralIntegrity": "1",
-        "ObjectType": "Structures"
-    },
-    "Large Bridge": {
-        "Name": "Large Bridge",
-        "Additional Names": "large bridge;big bridge;concrete bridge",
-        "Dev Name": "DrawbridgeC",
-        "Health": "7000",
-        "Mitigation Type": "Tier2BStructure",
-        "Cost: Bmat": "350",
-        "DecayStartHours": "0",
-        "DecayDurationHours": "0",
-        "RepairCost": "350",
         "StructuralIntegrity": "1",
         "ObjectType": "Structures"
     },
@@ -4207,12 +4220,37 @@
         "StructuralIntegrity": "1",
         "ObjectType": "Structures"
     },
-    "TrainBridge": {
-        "Name": "Train Bridge",
-        "Additional Names": "rail bridge;trainbridge;train bridge",
+    "Train Bridge (Long)": {
+        "Name": "Train Bridge (Long)",
+        "Additional Names": "long rail bridge;trainbridge long;train bridge long;rail bridge long",
         "Dev Name": "TrainBridgeC",
         "Health": "4060",
-        "Mitigation Type": "Tier2BStructure",
+        "Mitigation Type": "Tier3Structure",
+        "Cost: Bmat": "300",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "300",
+        "StructuralIntegrity": "1",
+        "ObjectType": "Structures"
+    },
+    "Train Bridge (Short)": {
+        "Name": "Train Bridge (Short)",
+        "Additional Names": "short rail bridge;trainbridge short;train bridge short;rail bridge short",
+        "Dev Name": "TrainBridgeA",
+        "Health": "3250",
+        "Mitigation Type": "Tier3Structure",
+        "Cost: Bmat": "200",
+        "DecayStartHours": "0",
+        "DecayDurationHours": "0",
+        "RepairCost": "250",
+        "StructuralIntegrity": "1",
+        "ObjectType": "Structures"
+    },
+    "Concrete Bridge": {
+        "Name": "Concrete Bridge",
+        "Dev Name": "ConcreteBridge",
+        "Health": "3250",
+        "Mitigation Type": "Tier3Structure",
         "Cost: Bmat": "300",
         "DecayStartHours": "0",
         "DecayDurationHours": "0",
