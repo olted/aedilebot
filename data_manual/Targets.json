@@ -1679,6 +1679,7 @@
         "ObjectType": "Structures",
         "Dev Name": "ConcreteBridge",
         "Name": "Concrete Bridge",
+        "Additional Names": "conc bridge",
         "Mitigation Type": "Tier3Structure"
     },
     "Maintenance Tunnel": {

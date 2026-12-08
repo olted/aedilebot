@@ -4248,6 +4248,7 @@
     },
     "Concrete Bridge": {
         "Name": "Concrete Bridge",
+        "Additional Names": "conc bridge",
         "Dev Name": "ConcreteBridge",
         "Health": "3250",
         "Mitigation Type": "Tier3Structure",
