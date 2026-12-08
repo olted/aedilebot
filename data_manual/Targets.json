@@ -865,6 +865,7 @@
         "Reload time (pre-reload+reload) (magazine size) (artillery spread?)": "0.5s(4r)(3s)"
     },
     "Deployed Air Raid Siren": {
+        "Name": "Deployed Air Raid Siren",
         "ObjectType": "Tripods",
         "Dev Name": "DeployedAirSirenT",
         "_source": "structures_other",
