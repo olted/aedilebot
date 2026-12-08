@@ -1231,11 +1231,24 @@
         "Name": "Forward Base (Husk) (T1)",
         "Additional Names": "fob husk;encampment husk"
     },
-    "Bridge": {
+    "Long Bridge": {
         "ObjectType": "Structures",
         "Dev Name": "DrawbridgeC",
-        "Name": "Bridge",
-        "Mitigation Type": "Tier2BStructure"
+        "Name": "Long Bridge",
+        "Additional Names": "large bridge;big bridge",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Two Tier Bridge": {
+        "ObjectType": "Structures",
+        "Dev Name": "DrawbridgeA",
+        "Name": "Two Tier Bridge",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Double Bridge": {
+        "ObjectType": "Structures",
+        "Dev Name": "DrawbridgeB",
+        "Name": "Double Bridge",
+        "Mitigation Type": "Tier3Structure"
     },
     "Engineering Center": {
         "ObjectType": "Structures",
@@ -1249,13 +1262,6 @@
         "Dev Name": "Factory",
         "Name": "Factory",
         "Mitigation Type": "Tier3Structure"
-    },
-    "Large Bridge": {
-        "ObjectType": "Structures",
-        "Dev Name": "DrawbridgeC",
-        "Name": "Large Bridge",
-        "Additional Names": "large bridge;big bridge;concrete bridge",
-        "Mitigation Type": "Tier2BStructure"
     },
     "Field Bridge": {
         "ObjectType": "Structures",
@@ -1654,12 +1660,25 @@
         "Additional Names": "wt;watch tower",
         "Mitigation Type": "Tier1Structure"
     },
-    "TrainBridge": {
+    "Train Bridge (Long)": {
         "ObjectType": "Structures",
         "Dev Name": "TrainBridgeC",
-        "Name": "Train Bridge",
-        "Additional Names": "rail bridge;trainbridge;train bridge",
-        "Mitigation Type": "Tier2BStructure"
+        "Name": "Train Bridge (Long)",
+        "Additional Names": "long rail bridge;trainbridge long;train bridge long;rail bridge long",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Train Bridge (Short)": {
+        "ObjectType": "Structures",
+        "Dev Name": "TrainBridgeA",
+        "Name": "Train Bridge (Short)",
+        "Additional Names": "short rail bridge;trainbridge short;train bridge short;rail bridge short",
+        "Mitigation Type": "Tier3Structure"
+    },
+    "Concrete Bridge": {
+        "ObjectType": "Structures",
+        "Dev Name": "ConcreteBridge",
+        "Name": "Concrete Bridge",
+        "Mitigation Type": "Tier3Structure"
     },
     "Maintenance Tunnel": {
         "ObjectType": "Structures",
