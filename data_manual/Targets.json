@@ -1243,6 +1243,7 @@
         "ObjectType": "Structures",
         "Dev Name": "DrawbridgeA",
         "Name": "Two Tier Bridge",
+        "Additional Names": "bridge",
         "Mitigation Type": "Tier3Structure"
     },
     "Double Bridge": {

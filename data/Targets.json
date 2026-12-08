@@ -3352,6 +3352,7 @@
     },
     "Two Tier Bridge": {
         "Name": "Two Tier Bridge",
+        "Additional Names": "bridge",
         "Dev Name": "DrawbridgeA",
         "Health": "5600",
         "Mitigation Type": "Tier3Structure",
