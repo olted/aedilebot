@@ -32,6 +32,9 @@ Control keys start with "_" and are never written to data/:
   weapons: "_source_structure" + "_source_field" give the damage of AI structure
            guns that have no ammo entry. The gun multiplier always comes from a
            link field (Infantry Weapon / Mount / Emplacement / Tripod Dev Name).
+Platform weapon entries (with a link field) that hit exactly like the base entry
+for their ammo (same Dev Name, no link) are folded into it in data/: their Name
+and aliases become aliases of the base entry (see fold_platforms).
 Field values in overrides are strings, as in data/.
 
 To add an entity the bot doesn't have yet (the report lists them), add an
@@ -502,7 +505,55 @@ def make_alias_lookup(targets_entries):
     return by_dev.get
 
 
-def build(src, overrides):
+# Fields that tie a weapon entry to the platform firing it (infantry weapon, vehicle, ship, mount...).
+PLATFORM_LINK_FIELDS = ("Infantry Weapon Dev Name", "Mount Dev Name", "Emplacement Dev Name",
+                        "Tripod Dev Name", "Vehicle Dev Name")
+# Output fields that decide hit counts: a platform entry folds only when all of them match its base.
+FOLD_COMPARE_FIELDS = ("Damage", "DamageType", "Projectiles Per Shot")
+
+
+def split_aliases(text):
+    return [a.strip() for a in (text or "").split(";") if a.strip()]
+
+
+def fold_platforms(weapons, weapon_overrides):
+    """Fold platform entries that hit exactly like their ammo's base entry into that entry.
+
+    A platform entry has a PLATFORM_LINK_FIELDS link; the base entry is the only entry for the same
+    ammo Dev Name with no link (and no _source_structure). When every FOLD_COMPARE_FIELDS value
+    matches, the platform entry is not written: its Name and Additional Names become aliases of the
+    base entry. The override stays in data_manual/, so if the platform's gun multiplier ever changes
+    it becomes its own weapon again. Changes `weapons` in place; returns {platform key: base key}.
+    """
+    def linked(e):
+        return any(e.get(f) for f in PLATFORM_LINK_FIELDS)
+
+    bases = defaultdict(list)
+    for key, e in weapon_overrides.items():
+        if e.get("Dev Name") and not linked(e) and not e.get("_source_structure"):
+            bases[e["Dev Name"]].append(key)
+    folds = {}
+    for key, e in weapon_overrides.items():
+        candidates = bases.get(e.get("Dev Name"), [])
+        if not linked(e) or e.get("_source_structure") or len(candidates) != 1:
+            continue
+        base = candidates[0]
+        if all(same_value(weapons[key].get(f), weapons[base].get(f)) for f in FOLD_COMPARE_FIELDS):
+            folds[key] = base
+    for key, base in folds.items():
+        platform = weapons.pop(key)
+        aliases = split_aliases(weapons[base].get("Additional Names"))
+        seen = {a.lower() for a in aliases}
+        for alias in [platform.get("Name") or key] + split_aliases(platform.get("Additional Names")):
+            if alias.lower() not in seen:
+                aliases.append(alias)
+                seen.add(alias.lower())
+        weapons[base] = ordered({**weapons[base], "Additional Names": ";".join(aliases)})
+    return folds
+
+
+def build(src, overrides, folds=None):
+    """The four data/ files. Pass a dict as `folds` to receive fold_platforms' {platform: base}."""
     aliases_of = make_alias_lookup(overrides["targets"])
     # Aircraft parts go last on purpose: fuzzy matching takes the first best-scoring entry, and
     # people rarely mean a part, so "harpy" should land on the aircraft, not "Harpy Wing".
@@ -511,6 +562,9 @@ def build(src, overrides):
     targets = {key: merge(derive_target(entry, src, aliases_of), entry) for key, entry in entries}
     weapons = {key: merge(derive_weapon(entry, src, overrides.get("config", {})), entry)
                for key, entry in overrides["weapons"].items()}
+    folded = fold_platforms(weapons, overrides["weapons"])
+    if folds is not None:
+        folds.update(folded)
     return {
         "Targets.json": targets,
         "Weapons.json": weapons,
@@ -596,6 +650,8 @@ def validate(data):
         except (TypeError, ValueError):
             return False
 
+    for file in ("Targets.json", "Weapons.json"):  # parse.py reads every entry's Name
+        errors += [f"{file} {key!r}: no Name" for key, e in data[file].items() if not e.get("Name")]
     for key, t in data["Targets.json"].items():
         if not numeric(t.get("Health")):
             errors.append(f"target {key!r}: Health {t.get('Health')!r} is not a number")
@@ -768,7 +824,8 @@ def main(argv=None):
     seeded = overrides is None
     if seeded:
         overrides = seed_overrides(current, src)
-    new = build(src, overrides)
+    folds = {}
+    new = build(src, overrides, folds)
     errors = validate(new)
 
     report = [f"# Data update from `{args.source}`", ""]
@@ -779,6 +836,9 @@ def main(argv=None):
     for name in new:
         report += [f"## {name}", ""] + diff(current[name], new[name]) + [""]
     report += ["## Links", ""] + unlinked_report(src, overrides) + [""]
+    report += (["## Folded platform weapons", "",
+                "Same damage as their ammo's base entry, so written as aliases of it:", ""]
+               + [f"- {key!r} -> {base!r}" for key, base in folds.items()] + [""]) if folds else []
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text("\n".join(report), encoding="utf-8")
 

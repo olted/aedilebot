@@ -228,6 +228,29 @@ def test_aircraft_parts_come_last_so_fuzzy_ties_prefer_whole_targets():
     assert all(t == "Aircraft_Parts" for t in types[first_part:])
 
 
+def test_update_script_folds_platforms_that_hit_like_their_base_ammo():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import update_data
+
+    def weapon(name, damage="100", **fields):
+        return {"Name": name, "Dev Name": fields.pop("dev", "T"), "Damage": damage, "DamageType": "HE", **fields}
+
+    weapons = {
+        "Torpedo": weapon("Torpedo", **{"Additional Names": "torp"}),
+        "Sub Torpedo": weapon("Sub Torpedo", **{"Mount Dev Name": "SubGun", "Additional Names": "sub;TORP"}),
+        "Plane Torpedo (-30% LV)": weapon("Plane Torpedo (-30% LV)", "70", **{"Mount Dev Name": "PlaneGun"}),
+        "Volley Torpedo": weapon("Volley Torpedo", **{"Mount Dev Name": "VGun", "Projectiles Per Shot": "3"}),
+        "Rocket": weapon("Rocket", dev="R", **{"Infantry Weapon Dev Name": "RL"}),  # no base entry
+    }
+    overrides = {k: {f: v for f, v in w.items() if f != "Damage"} for k, w in weapons.items()}
+
+    folds = update_data.fold_platforms(weapons, overrides)
+
+    assert folds == {"Sub Torpedo": "Torpedo"}
+    assert list(weapons) == ["Torpedo", "Plane Torpedo (-30% LV)", "Volley Torpedo", "Rocket"]
+    assert weapons["Torpedo"]["Additional Names"] == "torp;Sub Torpedo;sub"  # "TORP" is already there
+
+
 def test_game_data_is_internally_consistent():
     """Cheap tripwire for a bad data update."""
     columns = {c for row in parse.damages.values() for c in row} - {"Name", "-", "ObjectType"}
