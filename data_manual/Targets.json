@@ -51,7 +51,7 @@
     "BMS - Mineseeker (Small Locomotive)": {
         "ObjectType": "Vehicles",
         "Dev Name": "SmallTrainEngine",
-        "Additional Names": "mineseeker"
+        "Additional Names": "mineseeker;small locomotive;small train engine"
     },
     "BMS - Tinderbox (Fuel Container Car)": {
         "ObjectType": "Vehicles",
@@ -786,7 +786,7 @@
     "BMS Black Bolt": {
         "ObjectType": "Vehicles",
         "Dev Name": "TrainEngine",
-        "Additional Names": "train;locomotive;train head"
+        "Additional Names": "train;locomotive;train head;large locomotive;blackbolt;black bolt"
     },
     "BMS Holdout": {
         "ObjectType": "Vehicles",
@@ -813,68 +813,15 @@
         "Dev Name": "TrainHospital",
         "Additional Names": "medical train car;train hospital;blood tender"
     },
-    "OilTanker": {
-        "ObjectType": "Vehicles",
-        "Name": "OilTanker",
-        "Cost": "-",
-        "Health": "1125",
-        "Armour Health": "0",
-        "Min Base Penetration Chance": "1",
-        "Max Base Penetration Chance": "1",
-        "Mitigation Type": "LightVehicle",
-        "Disable Level": "0.875",
-        "Repair Cost": "100",
-        "Slots": "2"
-    },
     "BMS Stowheel (small shipping container cart)": {
         "ObjectType": "Vehicles",
         "Dev Name": "SmallTrainShipping",
         "Additional Names": "small container cart;container cart"
     },
-    "SmallTrainEngine": {
-        "ObjectType": "Vehicles",
-        "Name": "SmallTrainEngine",
-        "Additional Names": "small gauge train;small train",
-        "Cost": "-",
-        "Health": "1650",
-        "Armour Health": "0",
-        "Min Base Penetration Chance": "1",
-        "Max Base Penetration Chance": "1",
-        "Mitigation Type": "Tier1Tank",
-        "Disable Level": "0.75",
-        "Repair Cost": "100",
-        "Slots": "1"
-    },
     "BMS Roadhouse": {
         "ObjectType": "Vehicles",
         "Dev Name": "TrainCaboose",
         "Additional Names": "caboose"
-    },
-    "SmallTrainDump": {
-        "ObjectType": "Vehicles",
-        "Name": "SmallTrainDump",
-        "Cost": "-",
-        "Health": "900",
-        "Armour Health": "0",
-        "Min Base Penetration Chance": "1",
-        "Max Base Penetration Chance": "1",
-        "Mitigation Type": "Tier1Tank",
-        "Disable Level": "0.75",
-        "Repair Cost": "100",
-        "Slots": "25"
-    },
-    "SmallTrainResourcePlatform": {
-        "ObjectType": "Vehicles",
-        "Name": "SmallTrainResourcePlatform",
-        "Cost": "-",
-        "Health": "900",
-        "Armour Health": "0",
-        "Min Base Penetration Chance": "1",
-        "Max Base Penetration Chance": "1",
-        "Mitigation Type": "Tier1Tank",
-        "Disable Level": "0.75",
-        "Repair Cost": "100",
-        "Slots": "1"
     },
     "BMS - Overseer Sky-Hauler (Large Crane)": {
         "ObjectType": "Vehicles",
@@ -919,16 +866,9 @@
     },
     "Deployed Air Raid Siren": {
         "ObjectType": "Tripods",
-        "Name": "Deployed Air Raid Siren",
-        "Cost": "20",
-        "Health": "1200",
-        "Armour Health": "0",
-        "Min Base Penetration Chance": "1",
-        "Max Base Penetration Chance": "1",
-        "Mitigation Type": "Tier1Tank",
-        "Disable Level": "0",
-        "Repair Cost": "20",
-        "Slots": "3"
+        "Dev Name": "DeployedAirSirenT",
+        "_source": "structures_other",
+        "Additional Names": "air raid siren;deployed air raid siren"
     },
     "Battle Tank Juggernaut": {
         "ObjectType": "Vehicles",
@@ -1293,26 +1233,9 @@
     },
     "Bridge": {
         "ObjectType": "Structures",
-        "Dev Name": "Drawbridge",
+        "Dev Name": "DrawbridgeC",
         "Name": "Bridge",
-        "Health": "4200",
-        "Mitigation Type": "Tier2BStructure",
-        "Rmat cost": "0",
-        "Bmat cost": "250",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "0",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "0",
-        "DecayDurationHours": "0",
-        "RepairCost": "300",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "0",
-        "RamDamageReceivedFlags": "0",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "TRUE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
+        "Mitigation Type": "Tier2BStructure"
     },
     "Engineering Center": {
         "ObjectType": "Structures",
@@ -1344,28 +1267,11 @@
         "Dev Name": "FieldHospital",
         "Name": "Field Hospital"
     },
-    "Fire Pit": {
+    "Fire Pit (T1)": {
         "ObjectType": "Structures",
-        "Dev Name": "FirePit",
-        "Name": "Fire Pit",
-        "Health": "400",
-        "Mitigation Type": "Nomitigation",
-        "Rmat cost": "0",
-        "Bmat cost": "35",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "0",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "24",
-        "DecayDurationHours": "24",
-        "RepairCost": "35",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "0",
-        "RamDamageReceivedFlags": "1",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "FALSE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
+        "Dev Name": "FirePitT1",
+        "Name": "Fire Pit (T1)",
+        "Mitigation Type": "Nomitigation"
     },
     "Field Range (T2 fire pit)": {
         "ObjectType": "Structures",
@@ -1381,26 +1287,9 @@
     },
     "Garage": {
         "ObjectType": "Structures",
-        "Dev Name": "Garage",
+        "Dev Name": "VehicleFactory",
         "Name": "Garage",
-        "Health": "2000",
-        "Mitigation Type": "Tier3Structure",
-        "Rmat cost": "0",
-        "Bmat cost": "400",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "0",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "0",
-        "DecayDurationHours": "0",
-        "RepairCost": "400",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "15",
-        "RamDamageReceivedFlags": "0",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "TRUE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
+        "Mitigation Type": "Tier3Structure"
     },
     "Gate (T1)": {
         "ObjectType": "Structures",
@@ -1483,26 +1372,8 @@
     },
     "Oil Well": {
         "ObjectType": "Structures",
-        "Dev Name": "OilWell",
-        "Name": "Oil Well",
-        "Health": "1000",
-        "Mitigation Type": "Tier2Structure",
-        "Rmat cost": "0",
-        "Bmat cost": "200",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "0",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "0",
-        "DecayDurationHours": "0",
-        "RepairCost": "200",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "15",
-        "RamDamageReceivedFlags": "0",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "FALSE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
+        "Dev Name": "FacilityMineOil",
+        "Name": "Oil Well"
     },
     "Refinery": {
         "ObjectType": "Structures",
@@ -1558,23 +1429,9 @@
     },
     "Navy Pier": {
         "ObjectType": "Structures",
+        "Dev Name": "FieldPier",
         "Name": "Navy Pier",
-        "Additional Names": "pier",
-        "Health": "1500",
-        "Mitigation Type": "Tier2BStructure",
-        "Bmat cost": "0",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "0",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "0",
-        "DecayDurationHours": "0",
-        "StructuralIntegrity": "1",
-        "RamDamageReceivedFlags": "0",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "TRUE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
+        "Additional Names": "pier"
     },
     "Sandbag Wall": {
         "ObjectType": "Structures",
@@ -1583,26 +1440,8 @@
     },
     "Dragon's Teeth": {
         "ObjectType": "Structures",
-        "Dev Name": "Tier3BStructure",
-        "Name": "Dragon's Teeth",
-        "Health": "3000",
-        "Mitigation Type": "Tier3BStructure",
-        "Rmat cost": "0",
-        "Bmat cost": "0",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "3",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "66",
-        "DecayDurationHours": "40",
-        "RepairCost": "30",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "0",
-        "RamDamageReceivedFlags": "1",
-        "bCanBeHarvested": "TRUE",
-        "IsVaultable": "TRUE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
+        "Dev Name": "TankStopSplineT3",
+        "Name": "Dragon's Teeth"
     },
     "Sandbag Cover": {
         "ObjectType": "Structures",
@@ -1623,24 +1462,21 @@
     },
     "Naval Hull Segments": {
         "ObjectType": "Structures",
-        "Dev Name": "ShippingContainer",
+        "Dev Name": "ShipPart1",
         "Name": "Naval Hull Segments",
-        "Additional Names": "hull segment",
-        "Mitigation Type": "Tier2Structure"
+        "Additional Names": "hull segment"
     },
     "Naval Shell Plating": {
         "ObjectType": "Structures",
-        "Dev Name": "ShippingContainer",
+        "Dev Name": "ShipPart2",
         "Name": "Naval Shell Plating",
-        "Additional Names": "shell plating",
-        "Mitigation Type": "Tier2Structure"
+        "Additional Names": "shell plating"
     },
     "Naval Turbine Components": {
         "ObjectType": "Structures",
-        "Dev Name": "ShippingContainer",
+        "Dev Name": "ShipPart3",
         "Name": "Naval Turbine Components",
-        "Additional Names": "turbine Component;turbine",
-        "Mitigation Type": "Tier2Structure"
+        "Additional Names": "turbine Component;turbine"
     },
     "A0E-9 Rocket Booster": {
         "ObjectType": "Structures",
@@ -1703,27 +1539,10 @@
     },
     "Liquid Container": {
         "ObjectType": "Structures",
-        "Dev Name": "FuelContainer",
+        "Dev Name": "LiquidContainer",
         "Name": "Liquid Container",
         "Additional Names": "fuel container",
-        "Health": "1000",
-        "Mitigation Type": "Tier1Structure",
-        "Rmat cost": "0",
-        "Bmat cost": "100",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "0",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "12.000001",
-        "DecayDurationHours": "24",
-        "RepairCost": "100",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "2",
-        "RamDamageReceivedFlags": "0",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "FALSE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
+        "Mitigation Type": "Tier1Structure"
     },
     "Shipyard": {
         "ObjectType": "Structures",
@@ -1747,55 +1566,8 @@
     },
     "Offshore Platform": {
         "ObjectType": "Structures",
-        "Dev Name": "Shipyard",
-        "Name": "Offshore Platform",
-        "Mitigation Type": "Tier3Structure"
-    },
-    "Small Shipping Container": {
-        "ObjectType": "Structures",
-        "Dev Name": "SmallShippingContainer",
-        "Name": "Small Shipping Container",
-        "Health": "1000",
-        "Mitigation Type": "Tier1Structure",
-        "Rmat cost": "0",
-        "Bmat cost": "100",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "0",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "12.000001",
-        "DecayDurationHours": "24",
-        "RepairCost": "100",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "15",
-        "RamDamageReceivedFlags": "0",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "TRUE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
-    },
-    "Depot Crane": {
-        "ObjectType": "Structures",
-        "Dev Name": "DepotCrane",
-        "Name": "Depot Crane",
-        "Health": "1000",
-        "Mitigation Type": "Tier3Structure",
-        "Rmat cost": "0",
-        "Bmat cost": "100",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "0",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "0",
-        "DecayDurationHours": "0",
-        "RepairCost": "100",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "0",
-        "RamDamageReceivedFlags": "0",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "TRUE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
+        "Dev Name": "FacilityMineOilRig",
+        "Name": "Offshore Platform"
     },
     "Storage Box": {
         "ObjectType": "Structures",
@@ -1882,57 +1654,22 @@
         "Additional Names": "wt;watch tower",
         "Mitigation Type": "Tier1Structure"
     },
-    "Wood bridge": {
-        "ObjectType": "Structures",
-        "Dev Name": "WoodBridge",
-        "Name": "Wood bridge",
-        "Health": "1200",
-        "Mitigation Type": "Tier2BStructure",
-        "Rmat cost": "0",
-        "Bmat cost": "150",
-        "Concrete cost": "0",
-        "Shovel digs": "0",
-        "Sandbag cost": "0",
-        "Barbed wire cost": "0",
-        "Metal beam cost": "0",
-        "DecayStartHours": "0",
-        "DecayDurationHours": "0",
-        "RepairCost": "150",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "0",
-        "RamDamageReceivedFlags": "0",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "TRUE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
-    },
     "TrainBridge": {
         "ObjectType": "Structures",
-        "Dev Name": "TrainBridgeA",
+        "Dev Name": "TrainBridgeC",
         "Name": "Train Bridge",
         "Additional Names": "rail bridge;trainbridge;train bridge",
         "Mitigation Type": "Tier2BStructure"
     },
     "Maintenance Tunnel": {
         "ObjectType": "Structures",
-        "Dev Name": "FacilitySupplyStation",
-        "Name": "Maintenance Tunnel",
-        "Additional Names": "maintenance tunnel",
-        "Health": "3000",
-        "Mitigation Type": "Tier2Structure",
-        "DecayStartHours": "38",
-        "DecayDurationHours": "24",
-        "RepairCost": "100",
-        "StructuralIntegrity": "1",
-        "StoredItemCapacity": "1",
-        "RamDamageReceivedFlags": "0",
-        "bCanBeHarvested": "FALSE",
-        "IsVaultable": "TRUE",
-        "bIsDamagedWhileDrivingOver": "FALSE"
+        "Dev Name": "MaintenanceTunnel",
+        "Name": "Maintenance Tunnel"
     },
-    "FacilityPipe": {
+    "Pipeline (FacilityPipe)": {
         "ObjectType": "Structures",
         "Dev Name": "FacilityPipe",
-        "Name": "Facility Pipe",
+        "Name": "Pipeline (FacilityPipe)",
         "Additional Names": "pipe"
     },
     "Liquid Silo": {
@@ -1941,11 +1678,17 @@
         "Name": "Liquid Silo",
         "Additional Names": "oil silo;fuel silo"
     },
-    "FacilityPipeUnderground": {
+    "Pipeline (Underground)": {
         "ObjectType": "Structures",
         "Dev Name": "FacilityPipeUnderground",
-        "Name": "FacilityPipeUnderground",
+        "Name": "Pipeline (Underground)",
         "Additional Names": "underground pipe"
+    },
+    "Pipeline (Transfer Point)": {
+        "ObjectType": "Structures",
+        "Dev Name": "FacilityPipeTransfer",
+        "Name": "Pipeline (Transfer Point)",
+        "Additional Names": "transfer point;pipeline transfer"
     },
     "Railway Track": {
         "ObjectType": "Structures",
@@ -2181,10 +1924,10 @@
         "Dev Name": "CraneRailTrackSpline",
         "Name": "CraneRailTrackSpline"
     },
-    "FacilityPipeOverhead": {
+    "Pipeline (Overhead)": {
         "ObjectType": "Structures",
         "Dev Name": "FacilityPipeOverhead",
-        "Name": "Facility Overhead Pipe"
+        "Name": "Pipeline (Overhead)"
     },
     "Crate Transfer Station": {
         "ObjectType": "Structures",
@@ -2210,10 +1953,10 @@
         "Name": "Liquid Transfer Station Husk",
         "Additional Names": "lts husk"
     },
-    "FacilityPipeValve": {
+    "Pipeline Valve": {
         "ObjectType": "Structures",
         "Dev Name": "FacilityPipeValve",
-        "Name": "Facility Pipe Valve"
+        "Name": "Pipeline Valve"
     },
     "FacilityCatwalkBridge": {
         "ObjectType": "Structures",
