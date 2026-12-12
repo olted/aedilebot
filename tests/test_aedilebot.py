@@ -95,6 +95,12 @@ def test_slash_commands_use_the_same_logic_as_typed_questions():
     assert custom.startswith("It takes") and "after 1 75mm hits" in custom
 
 
+def test_custom_kill_on_multitier_structure_gives_one_result_per_tier():
+    # multitier targets have no single Mitigation Type: weapon1's damage and the leftover health are per tier
+    custom = bot.handle_response_inner("hydra whisper", "safehouse", "q", "custom_kill", 3, "mammon")
+    assert re.fullmatch(r"It takes \d+ \(Tier 1\) \d+ \(Tier 2\) \d+ \(Tier 3\) .+ to kill a Safe House after 3 .+ hits\.", custom), custom
+
+
 def test_multi_projectile_weapon_also_reports_volleys():
     # the Bastard fires 3 White Arrows per trigger pull; hits stay per rocket, volleys = ceil(hits / 3)
     answer = ask("how many bastard to kill a lampades")

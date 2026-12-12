@@ -260,7 +260,24 @@ class DamageCalculator:
             ret_str += self.bunker_string
         return ret_str
     
+    def multitier_custom_kill_calculator(self):
+        # remaining health after weapon1 differs per tier, so work out each tier on its own
+        mitigations = ("Tier1GarrisonHouse", "Tier2GarrisonHouse", "Tier3GarrisonHouse")
+        remaining = [self.health - self.weapon1_hits * self.calculate_damage(m) for m in mitigations]
+        self.weapon = parse.weapons[self.weapon_name2]
+        self.damage_value = float(self.weapon["Damage"])
+        self.damage_type = dict(parse.damages[self.weapon['DamageType']])
+        hits = [calculate_hits_to_reach_health(health, self.calculate_damage(m)) if health > 0 else 0
+                for health, m in zip(remaining, mitigations)]
+        return f"{hits[0]} (Tier 1) {hits[1]} (Tier 2) {hits[2]} (Tier 3)"
+
     def get_custom_kill_calculation(self):
+        if self.target_type == "Multitier_structures":
+            hits_to_kill = self.multitier_custom_kill_calculator()
+            name = f"{utils.clean_capitalize(self.location_name)} ({self.target_name})" if self.location_name else self.target_name
+            return (f"It takes {hits_to_kill} {self.weapon_name2}{volley_note(self.weapon, hits_to_kill)}"
+                    f" to kill a {name} after {self.weapon1_hits} {self.weapon_name} hits.")
+
         remaining_health = self.health - self.weapon1_hits * self.calculate_damage()
         if remaining_health <= 0:
             return self.get_kill_calculation()
